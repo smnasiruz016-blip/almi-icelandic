@@ -22,6 +22,7 @@ import { hasPracticeAccess, lockedCopy } from "@/lib/billing/free-access";
 import { prisma } from "@/lib/prisma";
 import { gradeObjective } from "@/lib/is/grading";
 import { getItemById } from "@/lib/is/items";
+import { isMockItemId } from "@/lib/is/mocks";
 import { isObjectiveTask, isFreeSkill } from "@/lib/is/types";
 import type { ObjectiveAnswer } from "@/lib/is/types";
 
@@ -51,6 +52,10 @@ export type GradeOutcome =
 export async function gradeAttempt(body: AttemptBody, user: PaidUser): Promise<GradeOutcome> {
   const itemId = typeof body.itemId === "string" ? body.itemId : "";
   if (!itemId) return { ok: false, status: 400, error: "Missing itemId" };
+
+  // RR-446: a knowledge-test mock question is marked only by /api/is/mock/submit, as part of its whole form (which reveals
+  // nothing before Finish). Posted here it would be a per-question answer oracle, so it is refused.
+  if (isMockItemId(itemId)) return { ok: false, status: 400, error: "This task belongs to a mock; finish the mock to see results." };
 
   const item = getItemById(itemId);
   if (!item) return { ok: false, status: 404, error: "Unknown item" };

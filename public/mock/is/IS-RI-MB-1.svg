@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-labelledby="t">
+  <title id="t">A kitchen in the morning: a woman makes coffee, a man butters bread, and two children sit at the table eating breakfast. Outside there is snow.</title>
+  <!-- RR-446 · original illustration for the Ritun picture task of Ríkisborgarapróf-style mock B (drawn from the task's words; no real people) -->
+  <rect width="480" height="320" fill="#fdf1dc"/>
+  <rect y="240" width="480" height="80" fill="#d9c3a5"/>
+  <!-- window with snow -->
+  <rect x="300" y="30" width="150" height="110" fill="#dde9f5" stroke="#8d6e63" stroke-width="6"/>
+  <line x1="375" y1="30" x2="375" y2="140" stroke="#8d6e63" stroke-width="5"/>
+  <path d="M303 118 q35 -14 70 0 q35 -14 74 0 v19 h-144z" fill="#ffffff"/>
+  <g fill="#ffffff" stroke="#b0c4d8" stroke-width="1">
+    <circle cx="320" cy="50" r="3"/><circle cx="345" cy="72" r="3"/><circle cx="330" cy="95" r="3"/><circle cx="360" cy="45" r="3"/>
+    <circle cx="395" cy="60" r="3"/><circle cx="420" cy="85" r="3"/><circle cx="435" cy="48" r="3"/><circle cx="405" cy="100" r="3"/>
+  </g>
+  <!-- counter -->
+  <rect x="20" y="150" width="200" height="12" fill="#a1887f"/>
+  <rect x="24" y="162" width="192" height="78" fill="#bcaaa4"/>
+  <!-- coffee maker + cup -->
+  <rect x="40" y="110" width="34" height="40" rx="4" fill="#424242"/>
+  <rect x="46" y="128" width="22" height="20" rx="3" fill="#90caf9" opacity=".8"/>
+  <path d="M86 140 h16 v10 h-16z" fill="#fff" stroke="#555"/>
+  <!-- woman pouring coffee -->
+  <circle cx="110" cy="82" r="14" fill="#c98e6a"/>
+  <path d="M96 78 q14 -20 28 0 v16 h-6 v-10 h-16 v10 h-6z" fill="#6d4c41"/>
+  <rect x="98" y="96" width="24" height="48" rx="8" fill="#e57373"/>
+  <line x1="100" y1="108" x2="80" y2="124" stroke="#c98e6a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M70 118 l12 6 l-3 8 l-12 -5z" fill="#455a64"/>
+  <!-- man buttering bread -->
+  <circle cx="178" cy="84" r="14" fill="#e0ac80"/>
+  <path d="M165 80 q13 -16 26 0z" fill="#3e2723"/>
+  <rect x="166" y="98" width="24" height="46" rx="8" fill="#43a047"/>
+  <line x1="168" y1="112" x2="150" y2="140" stroke="#e0ac80" stroke-width="6" stroke-linecap="round"/>
+  <line x1="188" y1="112" x2="200" y2="140" stroke="#e0ac80" stroke-width="6" stroke-linecap="round"/>
+  <rect x="140" y="140" width="34" height="10" rx="4" fill="#f4d58d"/>
+  <rect x="146" y="137" width="22" height="4" rx="2" fill="#fff59d"/>
+  <line x1="196" y1="142" x2="176" y2="138" stroke="#9e9e9e" stroke-width="3" stroke-linecap="round"/>
+  <!-- table with two children -->
+  <rect x="250" y="208" width="200" height="10" fill="#8d6e63"/>
+  <g stroke="#8d6e63" stroke-width="6"><line x1="262" y1="218" x2="262" y2="262"/><line x1="438" y1="218" x2="438" y2="262"/></g>
+  <circle cx="300" cy="170" r="12" fill="#e8b48a"/>
+  <path d="M288 166 q12 -16 24 0z" fill="#ffb300"/>
+  <rect x="290" y="181" width="20" height="27" rx="6" fill="#5c6bc0"/>
+  <circle cx="390" cy="172" r="11" fill="#c68b62"/>
+  <path d="M379 168 q11 -15 22 0z" fill="#212121"/>
+  <rect x="381" y="182" width="18" height="26" rx="6" fill="#ef6c00"/>
+  <ellipse cx="320" cy="205" rx="16" ry="4" fill="#fff" stroke="#9e9e9e"/>
+  <ellipse cx="368" cy="205" rx="16" ry="4" fill="#fff" stroke="#9e9e9e"/>
+  <rect x="314" y="198" width="12" height="6" rx="2" fill="#f4d58d"/>
+  <path d="M360 200 h16 l-2 5 h-12z" fill="#ffffff" stroke="#9e9e9e"/>
+  <rect x="340" y="190" width="8" height="16" rx="2" fill="#ffffff" stroke="#9e9e9e"/>
+  <line x1="306" y1="190" x2="316" y2="200" stroke="#e8b48a" stroke-width="5" stroke-linecap="round"/>
+  <line x1="384" y1="190" x2="372" y2="200" stroke="#c68b62" stroke-width="5" stroke-linecap="round"/>
+</svg>

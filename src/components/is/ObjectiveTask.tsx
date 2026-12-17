@@ -13,7 +13,8 @@ import type {
   OrderingPayload,
 } from "@/lib/is/types";
 import type { RunnerItem } from "./shared";
-import { TtsAudio } from "./TtsAudio";
+import { PracticeAudio } from "./PracticeAudio";
+import { optionsOf } from "@/lib/is/types";
 
 export function ObjectiveTask({
   item,
@@ -40,15 +41,18 @@ export function ObjectiveTask({
 }
 
 function Stimulus({
+  itemId,
   passage,
   transcript,
 }: {
+  itemId: string;
   passage?: string;
   transcript?: string;
 }) {
   return (
     <>
-      {transcript ? <TtsAudio transcript={transcript} /> : null}
+      {/* RR-446: the pre-rendered Icelandic clip of this item (public/audio/is/practice/<id>.mp3), never the browser speech voice */}
+      {transcript ? <PracticeAudio itemId={itemId} transcript={transcript} /> : null}
       {passage ? (
         <p className="whitespace-pre-wrap rounded-xl border border-almi-bg-peach bg-almi-paper p-4 text-sm text-almi-text">
           {passage}
@@ -71,10 +75,10 @@ function McqTask({
   const [picked, setPicked] = useState<number | null>(null);
   return (
     <div className="space-y-3">
-      <Stimulus passage={p.passage} transcript={p.transcript} />
+      <Stimulus itemId={item.id} passage={p.passage} transcript={p.transcript} />
       <p className="font-medium text-almi-ink">{p.question}</p>
       <div className="space-y-2">
-        {p.options.map((opt, i) => (
+        {optionsOf(item.taskType, p).map((opt, i) => (
           <label
             key={i}
             className={`flex cursor-pointer items-center gap-3 rounded-xl border px-4 py-3 text-sm ${
@@ -118,7 +122,7 @@ function MatchingTask({
   }
   return (
     <div className="space-y-3">
-      <Stimulus passage={p.passage} transcript={p.transcript} />
+      <Stimulus itemId={item.id} passage={p.passage} transcript={p.transcript} />
       <p className="text-sm text-almi-text-muted">{p.instructions}</p>
       <div className="space-y-2">
         {p.left.map((prompt, li) => (
@@ -157,7 +161,11 @@ function ClozeTask({
 }) {
   const p = item.payload as ClozePayload;
   const [picks, setPicks] = useState<Record<number, number>>({});
-  const segments = useMemo(() => p.passage.split(/(\{\{\d+\}\})/g), [p.passage]);
+  // RR-446: a listening cloze may carry its gapped text as the TRANSCRIPT, with no passage (CEFR C1 "Ávarp til
+  // samstarfsfólks"): that gapped transcript is the text to fill in, and the clip speaks it with the keyed words. It used
+  // to throw (undefined.split) and broke C1 Listening.
+  const text = p.passage ?? (p as { transcript?: string }).transcript ?? "";
+  const segments = useMemo(() => text.split(/(\{\{\d+\}\})/g), [text]);
   const optionsById = useMemo(
     () => new Map(p.gaps.map((g) => [g.id, g.options])),
     [p.gaps],

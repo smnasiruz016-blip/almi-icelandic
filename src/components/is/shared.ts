@@ -52,10 +52,8 @@ export interface SubmitResult {
   answer?: ObjectiveAnswer | null;
 }
 
-/** The BCP-47 voice tag for listening audio — Dutch (both tracks). */
-export function ttsLang(): string {
-  return "nl-NL";
-}
+// RR-446: ttsLang() (a Dutch voice tag copied from AlmiDutch) is gone with the browser speech voice. Listening now plays the
+// pre-rendered Icelandic clips (PracticeAudio in practice, PlayOnceFragment in the timed mocks).
 
 /** POST an attempt to the submit API. DB-optional, never throws.
  *

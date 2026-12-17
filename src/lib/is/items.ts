@@ -204,3 +204,27 @@ export function pickPractice(
       : stableShuffle(pool, seed ^ hashSeed(`${exam}:${skill}`));
   return ordered.slice(0, Math.max(0, n));
 }
+
+/**
+ * RR-446 · a learner's practice set: the exam+skill pool in a learner-specific order (seeded by the learner id), walked in
+ * consecutive windows of n by `round` (the day number plus the "Next set" count). Over ⌈pool ÷ n⌉ rounds a learner sees
+ * EVERY item of the pool, so every item and every task type can appear; two learners get different sets. Before, every
+ * page called pickPractice() without a seed and every learner saw the same first items (168 of 420 reachable).
+ */
+export function pickPracticeFor(
+  exam: IcelandicExam,
+  skill: IcelandicSkill,
+  n: number,
+  learnerId: string,
+  round: number,
+): IcelandicItemSeed[] {
+  const pool = stableShuffle(getItems({ exam, skill }), hashSeed(`${learnerId}|${exam}:${skill}`));
+  const size = Math.min(Math.max(0, n), pool.length);
+  if (!size) return [];
+  const r = Math.max(0, Math.floor(round));
+  const start = ((r % pool.length) * size) % pool.length;
+  return Array.from({ length: size }, (_, i) => pool[(start + i) % pool.length]);
+}
+
+/** The day number used as the base practice round: it changes once a day (UTC). */
+export const practiceDay = (now: Date = new Date()) => Math.floor(now.getTime() / 86_400_000);

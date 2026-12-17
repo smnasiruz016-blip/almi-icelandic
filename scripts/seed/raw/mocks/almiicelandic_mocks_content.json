@@ -1,0 +1,1505 @@
+{
+ "version": "AlmiIcelandic mocks v1",
+ "summary": {
+  "RIKISBORGARAPROF_A2": {
+   "counts": {
+    "READING": 20,
+    "LISTENING": 30,
+    "WRITING": 4,
+    "SPEAKING": 8
+   },
+   "balance": {
+    "3": {
+     "a": 17,
+     "b": 17,
+     "c": 16
+    }
+   }
+  }
+ },
+ "items": {
+  "RIKISBORGARAPROF_A2": [
+   {
+    "title": "IS-LE-MA-1",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "READING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lestur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvenær opnar sundlaugin á sunnudögum?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Klukkan níu."
+        },
+        {
+         "id": "b",
+         "text": "Klukkan hálf sjö."
+        },
+        {
+         "id": "c",
+         "text": "Klukkan tíu."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Weekends from 9:00."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvað kostar fyrir tíu ára barn?",
+       "options": [
+        {
+         "id": "a",
+         "text": "300 krónur."
+        },
+        {
+         "id": "b",
+         "text": "1.200 krónur."
+        },
+        {
+         "id": "c",
+         "text": "Ekkert."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Children 0–15 free."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvað þurfa allir að gera áður en þeir fara í laugina?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kaupa sundgleraugu í afgreiðslunni."
+        },
+        {
+         "id": "b",
+         "text": "Skrá sig í afgreiðslunni."
+        },
+        {
+         "id": "c",
+         "text": "Fara í sturtu án sundfata."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Shower without swimwear."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvað er í boði á miðvikudögum?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sundkennsla fyrir fullorðna."
+        },
+        {
+         "id": "b",
+         "text": "Frítt í sund fyrir alla gesti."
+        },
+        {
+         "id": "c",
+         "text": "Sundkennsla fyrir börn."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Adult lessons at 18:00."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvað er lokað í byrjun mars?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Öll sundlaugin og búningsklefarnir."
+        },
+        {
+         "id": "b",
+         "text": "Heiti potturinn."
+        },
+        {
+         "id": "c",
+         "text": "Afgreiðslan."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Hot tub closed 3–10 March."
+      }
+     ],
+     "passages": [
+      {
+       "id": "p1",
+       "title": "Sundlaugin í hverfinu",
+       "body": "Hverfislaugin\n\nOpnunartími\nMánudaga til föstudaga: kl. 6:30–22:00\nLaugardaga og sunnudaga: kl. 9:00–21:00\n\nVerð\nFullorðnir: 1.200 kr.\nBörn 0–15 ára: frítt\nEldri borgarar (67 ára og eldri): 300 kr.\n\nAthugið!\nAllir gestir verða að fara í sturtu án sundfata áður en þeir fara í laugina.\nÁ miðvikudögum er kennt sund fyrir fullorðna kl. 18:00. Skráning í afgreiðslu.\nHeiti potturinn er lokaður vegna viðgerðar frá 3. til 10. mars."
+      }
+     ]
+    }
+   },
+   {
+    "title": "IS-LE-MA-2",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "READING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lestur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Af hverju skrifar Sigga?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hún vill hitta Mariu í búðinni."
+        },
+        {
+         "id": "b",
+         "text": "Hún vill bjóða Mariu í afmælið sitt."
+        },
+        {
+         "id": "c",
+         "text": "Hún vill fá hjálp við að flytja í nýju íbúðina."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Birthday invitation."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvað verður Sigga gömul?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Þrjátíu ára."
+        },
+        {
+         "id": "b",
+         "text": "Þrettán ára."
+        },
+        {
+         "id": "c",
+         "text": "Fjörutíu ára."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Turning thirty."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvenær flutti Sigga á Hringbraut?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Síðasta laugardag."
+        },
+        {
+         "id": "b",
+         "text": "Í mars."
+        },
+        {
+         "id": "c",
+         "text": "Í janúar."
+        }
+       ],
+       "answer": "c",
+       "explanation": "In January."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvað segir Sigga um gjafir?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Það þarf ekki gjöf, en blóm eru vel þegin."
+        },
+        {
+         "id": "b",
+         "text": "Allir eiga að koma með stóra gjöf."
+        },
+        {
+         "id": "c",
+         "text": "Hún vill bara fá peninga í afmælisgjöf."
+        }
+       ],
+       "answer": "a",
+       "explanation": "No gift needed; flowers welcome."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvað á Maria að gera fyrir fimmtudag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kaupa stóra köku fyrir afmælið hennar."
+        },
+        {
+         "id": "b",
+         "text": "Láta Siggu vita hvort hún kemur."
+        },
+        {
+         "id": "c",
+         "text": "Hringja í strætó."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Reply before Thursday."
+      }
+     ],
+     "passages": [
+      {
+       "id": "p1",
+       "title": "Tölvupóstur frá vinkonu",
+       "body": "Hæ Maria!\n\nTakk fyrir síðast, það var gaman að hitta þig í búðinni. Ég á afmæli næsta laugardag og mig langar að bjóða þér í kaffi heima hjá mér. Ég verð þrjátíu ára!\n\nBoðið byrjar klukkan þrjú. Ég bý núna á Hringbraut 45, á annarri hæð. Ég flutti þangað í janúar. Strætó númer 11 stoppar rétt hjá húsinu.\n\nÞú þarft ekki að koma með gjöf. En ef þú vilt, máttu koma með blóm, ég elska blóm. Börnin þín eru líka velkomin.\n\nGeturðu sent mér skilaboð fyrir fimmtudag og sagt mér hvort þú kemur?\n\nKveðja,\nSigga"
+      }
+     ]
+    }
+   },
+   {
+    "title": "IS-HL-MA-1",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hlustun",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Af hverju hringir maðurinn?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Dóttir hans er veik."
+        },
+        {
+         "id": "b",
+         "text": "Hann er sjálfur með hita."
+        },
+        {
+         "id": "c",
+         "text": "Hann vill breyta tíma hjá lækni."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Daughter has fever."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvað er dóttirin gömul?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sjö ára."
+        },
+        {
+         "id": "b",
+         "text": "Tveggja ára."
+        },
+        {
+         "id": "c",
+         "text": "Sex ára."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Six."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvaða tíma tekur hann?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Á morgun klukkan tíu."
+        },
+        {
+         "id": "b",
+         "text": "Í dag klukkan þrjú."
+        },
+        {
+         "id": "c",
+         "text": "Í dag klukkan fjögur."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Today at four."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvað á hann að koma með?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Lyf sem dóttirin tekur."
+        },
+        {
+         "id": "b",
+         "text": "Kennitölu dótturinnar."
+        },
+        {
+         "id": "c",
+         "text": "Vegabréf dótturinnar."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Her ID number."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvert getur hann hringt ef hitinn hækkar í kvöld?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Í 1700."
+        },
+        {
+         "id": "b",
+         "text": "Í 112."
+        },
+        {
+         "id": "c",
+         "text": "Í heilsugæsluna."
+        }
+       ],
+       "answer": "a",
+       "explanation": "1700 (health advice line)."
+      }
+     ],
+     "audioScript": "Kona: Heilsugæslan, góðan daginn.\nKarl: Góðan dag. Ég heiti Tomasz. Dóttir mín er með hita og hálsbólgu síðan í gær. Getum við fengið tíma hjá lækni?\nKona: Hvað er hún gömul?\nKarl: Hún er sex ára.\nKona: Ég á lausan tíma í dag klukkan fjögur eða á morgun klukkan tíu.\nKarl: Í dag klukkan fjögur, takk. Ég er í vinnunni til þrjú.\nKona: Allt í lagi. Komdu með kennitöluna hennar. Ef hitinn hækkar mikið í kvöld getur þú hringt í 1700.",
+     "speakers": [
+      {
+       "role": "Kona",
+       "voice": "female"
+      },
+      {
+       "role": "Karl",
+       "voice": "male"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "IS-HL-MA-2",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hlustun",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvernig verður veðrið á Suðurlandi í dag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hlýtt og rigning."
+        },
+        {
+         "id": "b",
+         "text": "Snjókoma og vindur."
+        },
+        {
+         "id": "c",
+         "text": "Kalt og bjart."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Cold and clear in the south."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvar verður snjókoma?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Fyrir norðan."
+        },
+        {
+         "id": "b",
+         "text": "Á Suðurlandi."
+        },
+        {
+         "id": "c",
+         "text": "Um allt land."
+        }
+       ],
+       "answer": "a",
+       "explanation": "In the north."
+      },
+      {
+       "id": "q3",
+       "stem": "Af hverju á fólk að fara varlega?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Vegna mikils hita."
+        },
+        {
+         "id": "b",
+         "text": "Vegna þoku og myrkurs í borginni."
+        },
+        {
+         "id": "c",
+         "text": "Vegna snjókomu og vinds á vegunum."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Snow and wind on the roads."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvað gerist á morgun sunnanlands?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Það hlýnar og fer að rigna."
+        },
+        {
+         "id": "b",
+         "text": "Það verður meira frost og vindur."
+        },
+        {
+         "id": "c",
+         "text": "Það verður snjókoma."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Warmer, rain."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvernig verður veðrið um helgina?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Milt um allt land."
+        },
+        {
+         "id": "b",
+         "text": "Mjög kalt fyrir norðan."
+        },
+        {
+         "id": "c",
+         "text": "Stormur á Suðurlandi."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Mild everywhere."
+      }
+     ],
+     "audioScript": "Kona: Og nú kemur veðrið. Í dag verður kalt og bjart á Suðurlandi, frost um þrjú stig. Fyrir norðan verður snjókoma og vindur, og fólk á að fara varlega á vegunum. Á morgun hlýnar og fer að rigna sunnanlands. Um helgina verður milt veður um allt land.",
+     "speakers": [
+      {
+       "role": "Kona",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "IS-HL-MA-3",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hlustun",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hver hringir?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Maður frá skólanum."
+        },
+        {
+         "id": "b",
+         "text": "Maður frá bankanum í hverfinu."
+        },
+        {
+         "id": "c",
+         "text": "Maður frá versluninni."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Jón from the shop."
+      },
+      {
+       "id": "q2",
+       "stem": "Um hvað snýst símtalið?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Starfsviðtal."
+        },
+        {
+         "id": "b",
+         "text": "Pöntun á vörum."
+        },
+        {
+         "id": "c",
+         "text": "Kvörtun frá viðskiptavini."
+        }
+       ],
+       "answer": "a",
+       "explanation": "A job interview."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvenær á viðtalið að vera?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Á mánudaginn klukkan tvö."
+        },
+        {
+         "id": "b",
+         "text": "Á þriðjudaginn klukkan tvö."
+        },
+        {
+         "id": "c",
+         "text": "Á þriðjudaginn klukkan tólf."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Tuesday at two."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvað á að taka með?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ferilskrá og skilríki."
+        },
+        {
+         "id": "b",
+         "text": "Prófskírteini og mynd."
+        },
+        {
+         "id": "c",
+         "text": "Bankakort og lykla."
+        }
+       ],
+       "answer": "a",
+       "explanation": "CV and ID."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvað á að gera ef tíminn hentar ekki?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Senda tölvupóst á þriðjudag."
+        },
+        {
+         "id": "b",
+         "text": "Koma á miðvikudaginn í staðinn."
+        },
+        {
+         "id": "c",
+         "text": "Hringja fyrir mánudag."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Call before Monday."
+      }
+     ],
+     "audioScript": "Karl: Halló, þetta er Jón frá Matbúðinni í Skeifunni. Ég er að hringja út af umsókninni þinni um starf á kassa. Okkur langar að bjóða þér í viðtal. Geturðu komið á þriðjudaginn klukkan tvö? Taktu með þér ferilskrá og skilríki. Ef tíminn hentar ekki, hringdu í mig í síma 555 1234 fyrir mánudag. Takk fyrir.",
+     "speakers": [
+      {
+       "role": "Karl",
+       "voice": "male"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "IS-RI-MA-1",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Ritun",
+    "mockForm": "A",
+    "payload": {
+     "task": "Myndlýsing. Á myndinni er fjölskylda á leikvelli á sólríkum degi: pabbi ýtir barni í rólu, mamma situr á bekk og les, og lítill strákur leikur sér með bolta við hundinn sinn. Skrifaðu að minnsta kosti fimm setningar um myndina. (Í prófinu er alvöru mynd.)",
+     "kind": "mynd",
+     "modelAnswer": {
+      "text": "Á myndinni er fjölskylda á leikvelli. Það er sól og gott veður. Pabbinn ýtir litlu barni í rólu. Mamman situr á bekk og les bók. Lítill strákur leikur sér með bolta. Hundurinn hleypur á eftir boltanum. Allir virðast vera glaðir.",
+      "markingPoints": [
+       "at least 5 sentences",
+       "present tense",
+       "who / where / what they do"
+      ]
+     },
+     "wordRange": [
+      30,
+      60
+     ]
+    }
+   },
+   {
+    "title": "IS-RI-MA-2",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Ritun",
+    "mockForm": "A",
+    "payload": {
+     "task": "Skrifaðu stuttan tölvupóst til vinar eða vinkonu. Segðu frá því hvað þú gerðir um helgina. Skrifaðu að minnsta kosti fimm setningar.",
+     "kind": "bréf",
+     "modelAnswer": {
+      "text": "Hæ Anna! Ég átti góða helgi. Á laugardaginn fór ég í sund með börnunum mínum. Síðan borðuðum við pítsu heima. Á sunnudaginn heimsótti ég vinkonu mína í Hafnarfirði. Við fórum í göngutúr við sjóinn. Hvað gerðir þú um helgina? Kveðja, Lina",
+      "markingPoints": [
+       "greeting and closing",
+       "past tense",
+       "at least 5 sentences",
+       "a question to the reader"
+      ]
+     },
+     "wordRange": [
+      35,
+      70
+     ]
+    }
+   },
+   {
+    "title": "IS-TA-MA-1",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Tal",
+    "mockForm": "A",
+    "payload": {
+     "task": "Segðu frá sjálfum/sjálfri þér: hvað heitir þú, hvaðan ertu og hvað hefur þú búið lengi á Íslandi?",
+     "kind": "kynning",
+     "modelAnswer": {
+      "text": "Ég heiti Ahmed og ég er frá Sýrlandi. Ég hef búið á Íslandi í sex ár. Ég bý í Reykjavík með konunni minni og tveimur börnum. Ég vinn á verkstæði.",
+      "markingPoints": [
+       "name",
+       "origin",
+       "time in Iceland",
+       "family or work"
+      ]
+     },
+     "prepSeconds": 30,
+     "speakSeconds": 45
+    }
+   },
+   {
+    "title": "IS-TA-MA-2",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Tal",
+    "mockForm": "A",
+    "payload": {
+     "task": "Segðu frá vinnunni þinni eða náminu þínu. Hvað gerir þú á venjulegum degi?",
+     "kind": "lýsa",
+     "modelAnswer": {
+      "text": "Ég vinn á leikskóla. Ég byrja klukkan átta á morgnana. Ég leik við börnin, hjálpa þeim að borða og fer með þeim út. Ég er búin klukkan fjögur. Mér finnst vinnan skemmtileg.",
+      "markingPoints": [
+       "workplace",
+       "daily actions",
+       "time words",
+       "opinion"
+      ]
+     },
+     "prepSeconds": 30,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "IS-TA-MA-3",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Tal",
+    "mockForm": "A",
+    "payload": {
+     "task": "Þú ert í búð og keyptir skó sem eru of litlir. Hvað segir þú við afgreiðslumanninn?",
+     "kind": "aðstæður",
+     "modelAnswer": {
+      "text": "Góðan dag. Ég keypti þessa skó í gær en þeir eru of litlir. Hér er kvittunin. Get ég skipt þeim fyrir stærri skó?",
+      "markingPoints": [
+       "greeting",
+       "problem",
+       "receipt",
+       "request"
+      ]
+     },
+     "prepSeconds": 30,
+     "speakSeconds": 30
+    }
+   },
+   {
+    "title": "IS-TA-MA-4",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Tal",
+    "mockForm": "A",
+    "payload": {
+     "task": "Hvað finnst þér best við að búa á Íslandi, og hvað er erfiðast?",
+     "kind": "skoðun",
+     "modelAnswer": {
+      "text": "Mér finnst best að Ísland er öruggt land og náttúran er falleg. Það er líka gott fyrir börnin. Það erfiðasta er veturinn, því það er dimmt og kalt. Og íslenskan er líka erfið, en ég er að læra.",
+      "markingPoints": [
+       "something good",
+       "something hard",
+       "reason (því, af því að)"
+      ]
+     },
+     "prepSeconds": 30,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "IS-LE-MB-1",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "READING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lestur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Af hverju er leikskólinn lokaður 14. nóvember?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Það er frídagur á öllu landinu."
+        },
+        {
+         "id": "b",
+         "text": "Kennararnir eru á námskeiði."
+        },
+        {
+         "id": "c",
+         "text": "Það er viðgerð á húsinu."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Staff training day."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvert ætla börnin í næstu viku?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Á bókasafnið."
+        },
+        {
+         "id": "b",
+         "text": "Í sundlaugina."
+        },
+        {
+         "id": "c",
+         "text": "Í dýragarðinn."
+        }
+       ],
+       "answer": "a",
+       "explanation": "The library."
+      },
+      {
+       "id": "q3",
+       "stem": "Af hverju eiga börnin að vera í hlýjum fötum?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Af því að leikskólinn er kaldur á morgnana."
+        },
+        {
+         "id": "b",
+         "text": "Af því að þau ganga á bókasafnið."
+        },
+        {
+         "id": "c",
+         "text": "Af því að það er foreldrafundur."
+        }
+       ],
+       "answer": "b",
+       "explanation": "They walk there."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvað eiga foreldrar að gera við föt barnanna?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Merkja þau með nafni."
+        },
+        {
+         "id": "b",
+         "text": "Þvo þau á leikskólanum."
+        },
+        {
+         "id": "c",
+         "text": "Taka þau heim á hverjum degi."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Label with the child's name."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvenær er foreldrafundurinn?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Föstudaginn 14. nóvember kl. 17."
+        },
+        {
+         "id": "b",
+         "text": "Miðvikudaginn 19. nóvember kl. 7."
+        },
+        {
+         "id": "c",
+         "text": "Miðvikudaginn 19. nóvember kl. 17."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Wed 19 Nov at 17:00."
+      }
+     ],
+     "passages": [
+      {
+       "id": "p1",
+       "title": "Frá leikskólanum",
+       "body": "Kæru foreldrar\n\nFöstudaginn 14. nóvember verður leikskólinn lokaður vegna starfsdags. Þá eru kennararnir á námskeiði.\n\nÍ næstu viku förum við í heimsókn á bókasafnið. Börnin þurfa að vera í hlýjum fötum og stígvélum, því við göngum þangað.\n\nMunið að merkja öll föt með nafni barnsins. Margar húfur og vettlingar finnast í óskilamunum og enginn veit hver á þá.\n\nForeldrafundur verður haldinn miðvikudaginn 19. nóvember kl. 17:00. Boðið verður upp á kaffi.\n\nBestu kveðjur,\nStarfsfólk leikskólans Sólbakka"
+      }
+     ]
+    }
+   },
+   {
+    "title": "IS-LE-MB-2",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "READING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Lestur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvar vann Ana fyrst á Íslandi?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Í bakaríi í Kópavogi."
+        },
+        {
+         "id": "b",
+         "text": "Á hóteli á Suðurlandi."
+        },
+        {
+         "id": "c",
+         "text": "Á kaffihúsi í Reykjavík."
+        }
+       ],
+       "answer": "b",
+       "explanation": "A hotel in the south."
+      },
+      {
+       "id": "q2",
+       "stem": "Klukkan hvað byrjar Ana að vinna?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Klukkan sjö."
+        },
+        {
+         "id": "b",
+         "text": "Klukkan eitt."
+        },
+        {
+         "id": "c",
+         "text": "Klukkan fimm."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Five a.m."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvað gerir Ana eftir hádegi?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hún vinnur annað starf á hóteli."
+        },
+        {
+         "id": "b",
+         "text": "Hún fer á íslenskunámskeið tvisvar í viku."
+        },
+        {
+         "id": "c",
+         "text": "Hún opnar bakaríið."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Icelandic course twice a week."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvernig hjálpar samstarfsfólkið henni?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Það talar portúgölsku við hana."
+        },
+        {
+         "id": "b",
+         "text": "Það talar alltaf íslensku við hana."
+        },
+        {
+         "id": "c",
+         "text": "Það kennir henni að baka íslensk brauð."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Speaks Icelandic to her."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvað langar Önu að gera í framtíðinni?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Flytja aftur til Portúgals."
+        },
+        {
+         "id": "b",
+         "text": "Vinna á hóteli."
+        },
+        {
+         "id": "c",
+         "text": "Opna sitt eigið kaffihús."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Open her own café."
+      }
+     ],
+     "passages": [
+      {
+       "id": "p1",
+       "title": "Ný vinna",
+       "body": "Ana er frá Portúgal. Hún kom til Íslands fyrir fjórum árum. Fyrst vann hún á hóteli á Suðurlandi, en hún vildi búa í bænum. Nú býr hún í Kópavogi og vinnur í bakaríi.\n\nAna byrjar að vinna mjög snemma, klukkan fimm á morgnana. Hún bakar brauð og snúða. Klukkan sjö opnar bakaríið og þá koma fyrstu viðskiptavinirnir. Ana er búin í vinnunni klukkan eitt.\n\nEftir hádegi fer hún á íslenskunámskeið tvisvar í viku. Hún segir að það sé erfitt að læra íslensku, en samstarfsfólkið hennar hjálpar henni og talar alltaf íslensku við hana. Í framtíðinni langar hana að opna sitt eigið kaffihús."
+      }
+     ]
+    }
+   },
+   {
+    "title": "IS-HL-MB-1",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hlustun",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvað er að peysunni?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hún er of stór."
+        },
+        {
+         "id": "b",
+         "text": "Hún er of lítil."
+        },
+        {
+         "id": "c",
+         "text": "Hún er rifin."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Too big."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvenær keypti maðurinn peysuna?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Í gær."
+        },
+        {
+         "id": "b",
+         "text": "Á laugardaginn."
+        },
+        {
+         "id": "c",
+         "text": "Fyrir rúmum mánuði."
+        }
+       ],
+       "answer": "b",
+       "explanation": "On Saturday."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvað vill maðurinn gera?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Fá peningana til baka."
+        },
+        {
+         "id": "b",
+         "text": "Kaupa aðra peysu líka."
+        },
+        {
+         "id": "c",
+         "text": "Skipta peysunni."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Exchange it."
+      },
+      {
+       "id": "q4",
+       "stem": "Af hverju fær hann ekki bláa peysu?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hún er of dýr."
+        },
+        {
+         "id": "b",
+         "text": "Hún er ekki til í minni stærð."
+        },
+        {
+         "id": "c",
+         "text": "Hann vill ekki bláa peysu lengur."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Not in stock in smaller size."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvaða lit tekur hann?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Gráan."
+        },
+        {
+         "id": "b",
+         "text": "Bláan."
+        },
+        {
+         "id": "c",
+         "text": "Svartan."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Grey."
+      }
+     ],
+     "audioScript": "Karl: Góðan daginn. Ég keypti þessa peysu hérna á laugardaginn, en hún er of stór.\nKona: Allt í lagi. Ertu með kvittunina?\nKarl: Já, hér er hún.\nKona: Viltu skipta henni eða fá endurgreitt?\nKarl: Mig langar að skipta. Eigið þið hana í minni stærð, kannski í bláu?\nKona: Því miður er hún ekki til í bláu í minni stærð. En við eigum hana í gráu.\nKarl: Það er fínt. Ég tek gráa.",
+     "speakers": [
+      {
+       "role": "Karl",
+       "voice": "male"
+      },
+      {
+       "role": "Kona",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "IS-HL-MB-2",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hlustun",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Af hverju fer strætó ekki í dag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Vegna verkfalls."
+        },
+        {
+         "id": "b",
+         "text": "Vegna veðurs."
+        },
+        {
+         "id": "c",
+         "text": "Vegna bilunar í vagninum."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Weather."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvert fer strætó númer 57?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Til Selfoss."
+        },
+        {
+         "id": "b",
+         "text": "Til Keflavíkur."
+        },
+        {
+         "id": "c",
+         "text": "Til Akureyrar."
+        }
+       ],
+       "answer": "c",
+       "explanation": "To Akureyri."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvenær er næsta ferð?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Í dag klukkan átta."
+        },
+        {
+         "id": "b",
+         "text": "Á morgun klukkan átta um kvöld."
+        },
+        {
+         "id": "c",
+         "text": "Á morgun klukkan hálf átta."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Tomorrow 7:30."
+      },
+      {
+       "id": "q4",
+       "stem": "Hvað geta farþegar gert við miðann sinn?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Fengið hann endurgreiddan strax."
+        },
+        {
+         "id": "b",
+         "text": "Notað hann á morgun."
+        },
+        {
+         "id": "c",
+         "text": "Ekkert, hann gildir ekki lengur."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Use it tomorrow."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvar fást frekari upplýsingar?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hjá bílstjóranum."
+        },
+        {
+         "id": "b",
+         "text": "Í næstu búð eða sjoppu."
+        },
+        {
+         "id": "c",
+         "text": "Í síma eða á vefnum."
+        }
+       ],
+       "answer": "c",
+       "explanation": "Phone or website."
+      }
+     ],
+     "audioScript": "Kona: Athugið, farþegar. Vegna veðurs fer strætó númer 57 ekki til Akureyrar í dag. Næsta ferð verður á morgun klukkan hálf átta. Farþegar sem eiga miða í dag geta notað hann á morgun. Upplýsingar fást í síma eða á vef Strætó.",
+     "speakers": [
+      {
+       "role": "Kona",
+       "voice": "female"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "IS-HL-MB-3",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "LISTENING",
+    "taskType": "MCQ_SINGLE",
+    "part": "Hlustun",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hvað er í boði á bókasafninu?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Íslenskuspjall."
+        },
+        {
+         "id": "b",
+         "text": "Námskeið í ensku."
+        },
+        {
+         "id": "c",
+         "text": "Bókamarkaður."
+        }
+       ],
+       "answer": "a",
+       "explanation": "Icelandic conversation."
+      },
+      {
+       "id": "q2",
+       "stem": "Hvenær er það?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Á föstudögum klukkan fjögur."
+        },
+        {
+         "id": "b",
+         "text": "Á fimmtudögum klukkan fimm."
+        },
+        {
+         "id": "c",
+         "text": "Á fimmtudögum klukkan tvö."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Thursdays at five."
+      },
+      {
+       "id": "q3",
+       "stem": "Hvað kostar það?",
+       "options": [
+        {
+         "id": "a",
+         "text": "500 krónur."
+        },
+        {
+         "id": "b",
+         "text": "Ekkert."
+        },
+        {
+         "id": "c",
+         "text": "Það kostar bara fyrir fullorðna."
+        }
+       ],
+       "answer": "b",
+       "explanation": "Free."
+      },
+      {
+       "id": "q4",
+       "stem": "Þarf að skrá sig?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nei."
+        },
+        {
+         "id": "b",
+         "text": "Já, á netinu."
+        },
+        {
+         "id": "c",
+         "text": "Já, í síma."
+        }
+       ],
+       "answer": "a",
+       "explanation": "No registration."
+      },
+      {
+       "id": "q5",
+       "stem": "Hvað er fyrir börnin?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sérstakt námskeið."
+        },
+        {
+         "id": "b",
+         "text": "Leikhorn."
+        },
+        {
+         "id": "c",
+         "text": "Bíósýning."
+        }
+       ],
+       "answer": "b",
+       "explanation": "A play corner."
+      }
+     ],
+     "audioScript": "Karl: Bókasafnið í hverfinu býður upp á íslenskuspjall á hverjum fimmtudegi klukkan fimm. Þar getur fólk sem er að læra íslensku hitt sjálfboðaliða og talað saman yfir kaffibolla. Þetta er ókeypis og það þarf ekki að skrá sig. Börn eru velkomin og það er leikhorn fyrir þau. Allir sem vilja æfa sig að tala íslensku eru hjartanlega velkomnir.",
+     "speakers": [
+      {
+       "role": "Karl",
+       "voice": "male"
+      }
+     ],
+     "playCount": 1
+    }
+   },
+   {
+    "title": "IS-RI-MB-1",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Ritun",
+    "mockForm": "B",
+    "payload": {
+     "task": "Myndlýsing. Á myndinni er eldhús á morgnana: kona hellir upp á kaffi, maður smyr brauð, og tvö börn sitja við borðið og borða morgunmat. Úti er snjór. Skrifaðu að minnsta kosti fimm setningar um myndina. (Í prófinu er alvöru mynd.)",
+     "kind": "mynd",
+     "modelAnswer": {
+      "text": "Á myndinni er fjölskylda í eldhúsi. Það er morgunn. Konan hellir upp á kaffi. Maðurinn smyr brauð. Tvö börn sitja við borðið og borða morgunmat. Úti er snjór og kalt. Þau eru að fara í vinnu og skóla.",
+      "markingPoints": [
+       "at least 5 sentences",
+       "present tense",
+       "describes people, place and time"
+      ]
+     },
+     "wordRange": [
+      30,
+      60
+     ]
+    }
+   },
+   {
+    "title": "IS-RI-MB-2",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "WRITING",
+    "taskType": "WRITING_PROMPT",
+    "part": "Ritun",
+    "mockForm": "B",
+    "payload": {
+     "task": "Þú getur ekki mætt í vinnuna á morgun af því að barnið þitt er veikt. Skrifaðu stuttan tölvupóst til yfirmannsins. Skrifaðu að minnsta kosti fimm setningar.",
+     "kind": "bréf",
+     "modelAnswer": {
+      "text": "Góðan dag, Guðrún. Því miður get ég ekki komið í vinnuna á morgun. Sonur minn er veikur með hita. Ég þarf að vera heima með honum. Ég vonast til að koma aftur á fimmtudaginn. Ég læt þig vita ef það breytist. Kveðja, Pavel",
+      "markingPoints": [
+       "greeting and closing",
+       "reason",
+       "when back",
+       "at least 5 sentences"
+      ]
+     },
+     "wordRange": [
+      35,
+      70
+     ]
+    }
+   },
+   {
+    "title": "IS-TA-MB-1",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Tal",
+    "mockForm": "B",
+    "payload": {
+     "task": "Segðu frá fjölskyldunni þinni.",
+     "kind": "kynning",
+     "modelAnswer": {
+      "text": "Ég á eiginmann og tvö börn. Dóttir mín er níu ára og er í skóla. Sonur minn er fjögurra ára og er á leikskóla. Maðurinn minn vinnur í byggingarvinnu. Foreldrar mínir búa enn í heimalandi mínu.",
+      "markingPoints": [
+       "who",
+       "age/school/work",
+       "connected sentences"
+      ]
+     },
+     "prepSeconds": 30,
+     "speakSeconds": 45
+    }
+   },
+   {
+    "title": "IS-TA-MB-2",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Tal",
+    "mockForm": "B",
+    "payload": {
+     "task": "Segðu frá heimilinu þínu og hverfinu þínu.",
+     "kind": "lýsa",
+     "modelAnswer": {
+      "text": "Ég bý í íbúð í Breiðholti. Íbúðin er með tveimur svefnherbergjum. Það er skóli og búð rétt hjá. Mér líkar vel við hverfið af því að það er rólegt og það eru margir leikvellir.",
+      "markingPoints": [
+       "home",
+       "neighbourhood",
+       "opinion with reason"
+      ]
+     },
+     "prepSeconds": 30,
+     "speakSeconds": 60
+    }
+   },
+   {
+    "title": "IS-TA-MB-3",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Tal",
+    "mockForm": "B",
+    "payload": {
+     "task": "Þú ert á pósthúsinu og vilt senda pakka til útlanda. Hvað segir þú?",
+     "kind": "aðstæður",
+     "modelAnswer": {
+      "text": "Góðan daginn. Mig langar að senda þennan pakka til Póllands. Hvað kostar það? Og hvað tekur það langan tíma?",
+      "markingPoints": [
+       "greeting",
+       "what and where",
+       "ask price and time"
+      ]
+     },
+     "prepSeconds": 30,
+     "speakSeconds": 30
+    }
+   },
+   {
+    "title": "IS-TA-MB-4",
+    "exam": "RIKISBORGARAPROF_A2",
+    "skill": "SPEAKING",
+    "taskType": "SPEAKING_PROMPT",
+    "part": "Tal",
+    "mockForm": "B",
+    "payload": {
+     "task": "Hvernig lærir þú íslensku? Hvað hjálpar þér mest?",
+     "kind": "skoðun",
+     "modelAnswer": {
+      "text": "Ég fer á námskeið tvisvar í viku. Ég hlusta líka á útvarpið í bílnum. Það sem hjálpar mér mest er að tala við fólk í vinnunni. Stundum er það erfitt, en fólk er þolinmótt.",
+      "markingPoints": [
+       "methods",
+       "what helps most",
+       "reason"
+      ]
+     },
+     "prepSeconds": 30,
+     "speakSeconds": 60
+    }
+   }
+  ]
+ }
+}
