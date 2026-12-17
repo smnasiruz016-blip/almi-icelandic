@@ -203,7 +203,8 @@ export function ProductiveComposer({
               <span className="text-almi-text-muted">{charCount} characters</span>
             ) : (
               <span className="text-almi-text-muted">
-                {d.minSeconds ? `Aim to speak for at least ${d.minSeconds} seconds.` : "Practise aloud from your notes."}
+                {d.minSeconds ? `Aim to speak for at least ${d.minSeconds} seconds.` : "Practise aloud from your notes."}{" "}
+                Type what you would say: AI feedback grades it as text, not your pronunciation.
               </span>
             )}
           </div>

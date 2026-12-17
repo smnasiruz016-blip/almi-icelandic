@@ -49,7 +49,7 @@ export default async function PracticePage() {
         <h1 className="mt-1 text-3xl font-semibold text-almi-ink">Choose a test</h1>
         <p className="mt-2 max-w-2xl text-sm text-almi-text">
           Reading and Listening are auto-marked and free to practise. Writing and Speaking are graded
-          with honest AI-style feedback against the level&apos;s criteria. Every readout is a practice
+          with honest AI-style feedback against the level&apos;s criteria (speaking answers are typed and graded as text). Every readout is a practice
           estimate — never an official Directorate of Education or Ministry of Justice result.
         </p>
       </header>

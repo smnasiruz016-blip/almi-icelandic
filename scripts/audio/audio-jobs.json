@@ -1,0 +1,1802 @@
+[
+  {
+    "kind": "practice",
+    "title": "Skilaboð frá heilsugæslunni",
+    "name": "14svykp",
+    "out": "public/audio/is/practice/14svykp.mp3",
+    "url": "/audio/is/practice/14svykp.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan dag. Þetta eru skilaboð frá Heilsugæslunni í Mjódd. Þú átt tíma hjá lækni á morgun, þriðjudaginn 5. mars, klukkan tíu að morgni. Mundu að koma tíu mínútum fyrr og hafa með þér skilríki. Ef þú getur ekki komið, hringdu þá í síma fimm sex fjórir, þrír níu, tveir núll. Takk fyrir."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Tilkynning í strætó",
+    "name": "1ub4wkh",
+    "out": "public/audio/is/practice/1ub4wkh.mp3",
+    "url": "/audio/is/practice/1ub4wkh.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Næsta stopp er Hlemmur. Farþegar sem ætla að skipta yfir í leið fjórtán eða leið sex, vinsamlegast farið út hér. Munið að taka allar töskur með ykkur. Strætó heldur svo áfram niður Laugaveg að Lækjartorgi."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Áminning um að sækja barn",
+    "name": "1ruhz",
+    "out": "public/audio/is/practice/1ruhz.mp3",
+    "url": "/audio/is/practice/1ruhz.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Hæ, þetta er kennarinn hjá Emblu í leikskólanum Sólborg. Ég vildi bara minna á að leikskólinn lokar klukkan fimm í dag því starfsfólkið er á fundi. Vinsamlegast sæktu Emblu fyrir klukkan fimm. Takk fyrir og góðan dag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fyrirmæli á vinnustað",
+    "name": "h9vtyw",
+    "out": "public/audio/is/practice/h9vtyw.mp3",
+    "url": "/audio/is/practice/h9vtyw.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Sæl. Áður en þú byrjar í eldhúsinu í dag þarftu að þvo hendurnar vel og setja upp svuntu og hanska. Kælirinn var bilaður í gær en núna er hann í lagi. Byrjaðu á að skera grænmetið og settu það svo í stóru skálina. Ef þú ert í vafa, spurðu mig bara."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Skilaboð frá sveitarfélaginu",
+    "name": "1u0dmt8",
+    "out": "public/audio/is/practice/1u0dmt8.mp3",
+    "url": "/audio/is/practice/1u0dmt8.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Góðan daginn. Þetta er tilkynning frá bænum. Á laugardaginn verður sorphirða á öðrum tíma en venjulega vegna framkvæmda í götunni. Vinsamlegast setjið tunnurnar út fyrir klukkan sjö að morgni. Bláa tunnan fyrir pappír verður tæmd sama dag. Takk fyrir."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Samtal í búð",
+    "name": "1krcjuy",
+    "out": "public/audio/is/practice/1krcjuy.mp3",
+    "url": "/audio/is/practice/1krcjuy.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan dag, get ég aðstoðað?"
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Já, ég er að leita að mjólk."
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Mjólkin er þarna í kælinum til hægri, við hliðina á ostinum."
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Takk. Og hvað kostar hún?"
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Létta mjólkin kostar tvö hundruð krónur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Veðurspá í útvarpi",
+    "name": "tlnbfw",
+    "out": "public/audio/is/practice/tlnbfw.mp3",
+    "url": "/audio/is/practice/tlnbfw.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Og nú er það veðrið. Á morgun verður kalt á höfuðborgarsvæðinu, um það bil tvær gráður. Það verður rigning fram að hádegi en svo léttir til síðdegis. Munið að klæða ykkur vel og hafa með ykkur regnhlíf."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Skilaboð frá tannlækni",
+    "name": "zz0sea",
+    "out": "public/audio/is/practice/zz0sea.mp3",
+    "url": "/audio/is/practice/zz0sea.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Halló, þetta eru skilaboð frá tannlæknastofunni á Laugavegi. Því miður þurfum við að fresta tímanum þínum sem var á fimmtudaginn. Nýi tíminn er á föstudaginn klukkan hálf tvö. Vinsamlegast hringdu til baka ef þessi tími hentar ekki. Takk fyrir."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Tilkynning í sundlaug",
+    "name": "16htk7u",
+    "out": "public/audio/is/practice/16htk7u.mp3",
+    "url": "/audio/is/practice/16htk7u.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Kæru gestir. Sundlaugin lokar eftir hálftíma, klukkan níu. Vinsamlegast farið upp úr lauginni klukkan korter í níu svo þið hafið tíma til að fara í sturtu. Munið að þrífa ykkur vel áður en þið farið. Góða kvöldið."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Skilaboð frá bankanum",
+    "name": "1nhjevo",
+    "out": "public/audio/is/practice/1nhjevo.mp3",
+    "url": "/audio/is/practice/1nhjevo.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Góðan dag. Þetta er tilkynning frá bankanum þínum. Útibúið í Kringlunni verður lokað næstu viku vegna viðgerða. Þú getur notað netbankann eða farið í útibúið í Smáralind á meðan. Hraðbankinn við Kringluna verður þó opinn eins og venjulega. Takk fyrir."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Áminning frá skólanum",
+    "name": "1vnjz6z",
+    "out": "public/audio/is/practice/1vnjz6z.mp3",
+    "url": "/audio/is/practice/1vnjz6z.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Sæl og blessuð. Þetta er tilkynning frá grunnskólanum. Á föstudaginn fara nemendur í fjórða bekk í vettvangsferð í Fjölskyldugarðinn. Vinsamlegast látið börnin hafa nesti og hlý föt með sér. Rútan leggur af stað klukkan níu, svo verið tímanlega í skólanum."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Samtal á kaffihúsi",
+    "name": "7gjzk7",
+    "out": "public/audio/is/practice/7gjzk7.mp3",
+    "url": "/audio/is/practice/7gjzk7.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Hæ, hvað má bjóða þér?"
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Ég ætla að fá einn kaffibolla og eina kanilsnúð, takk."
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Viltu mjólk með kaffinu?"
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Nei takk, bara svart."
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Það gerir sjö hundruð og fimmtíu krónur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Hver gerir hvað á morgun?",
+    "name": "1j3qo56",
+    "out": "public/audio/is/practice/1j3qo56.mp3",
+    "url": "/audio/is/practice/1j3qo56.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í fjölskyldunni eru allir með plön á morgun. Anna ætlar að fara til tannlæknis klukkan níu. Bróðir hennar, Jón, ætlar að vinna í búðinni allan daginn. Mamma þeirra, Sigrún, ætlar að fara í sund með vinkonu sinni eftir hádegi."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Opnunartímar í þjónustuveri",
+    "name": "b736e4",
+    "out": "public/audio/is/practice/b736e4.mp3",
+    "url": "/audio/is/practice/b736e4.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Velkomin. Hér eru opnunartímar okkar. Bókasafnið opnar klukkan tíu á morgnana. Sundlaugin opnar snemma, klukkan sex. Þjónustuver bæjarins opnar klukkan átta. Munið að hafa skilríki með ykkur þegar þið komið."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Innkaupalisti fjölskyldunnar",
+    "name": "1mpr428",
+    "out": "public/audio/is/practice/1mpr428.mp3",
+    "url": "/audio/is/practice/1mpr428.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í dag þurfum við að versla nokkra hluti. Við kaupum brauð í bakaríinu. Svo förum við í apótekið og náum í lyfin hennar ömmu. Að lokum förum við í blómabúðina og kaupum blóm handa mömmu því hún á afmæli."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fyrirlestur um íslenska jarðfræði",
+    "name": "7vja6l",
+    "out": "public/audio/is/practice/7vja6l.mp3",
+    "url": "/audio/is/practice/7vja6l.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan daginn. Í dag ætlum við að skoða hvernig Ísland varð til á flekaskilum Norður-Atlantshafshryggjarins. Ólíkt flestum eldfjöllum heims, sem myndast þar sem einn jarðskorpufleki gengur undir annan, situr Ísland ofan á svokölluðum möttulstrók. Þessi heiti strókur af bráðnu bergi teygir sig upp úr möttlinum og bræðir jarðskorpuna að neðan. Fyrir vikið gliðnar landið um það bil tvo sentimetra á ári, og einmitt þess vegna finnum við bæði virk eldfjöll og hverasvæði nánast hvar sem er á landinu."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Útvarpsviðtal við bókmenntafræðing",
+    "name": "1qk3470",
+    "out": "public/audio/is/practice/1qk3470.mp3",
+    "url": "/audio/is/practice/1qk3470.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Þú hefur rannsakað Íslendingasögurnar í meira en þrjátíu ár. Hvað heldur þú að valdi því að þær höfða enn til lesenda nútímans?"
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Ég held að styrkur þeirra liggi einmitt í því hversu fáorðar þær eru. Höfundarnir lýsa sjaldan tilfinningum persóna beinum orðum; þeir láta okkur ráða þær af athöfnum og fáeinum setningum. Þessi hófstillti frásagnarstíll skilur eftir eyður sem lesandinn fyllir sjálfur, og þess vegna upplifir hver kynslóð sögurnar upp á nýtt. Það er ekki fortíðarþráin sem heldur þeim lifandi, heldur þessi virka þátttaka lesandans."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Tilkynning frá skrifstofu deildar",
+    "name": "1wchg9r",
+    "out": "public/audio/is/practice/1wchg9r.mp3",
+    "url": "/audio/is/practice/1wchg9r.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Athugið eftirfarandi breytingu á prófatöflu. Lokapróf í málvísindum, sem upphaflega var boðað fimmtudaginn tuttugasta og þriðja, hefur verið fært fram til mánudagsins tuttugasta og sjöunda vegna árekstrar við annað próf. Prófið verður áfram haldið í stofu hundrað og tvö í Árnagarði og hefst klukkan níu að morgni. Nemendur sem hafa sótt um lengri próftíma vegna sérþarfa þurfa ekki að endurnýja umsókn sína; hún flyst sjálfkrafa yfir á nýja dagsetningu."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fyrirlestur um sjávarútveg",
+    "name": "agn3bk",
+    "out": "public/audio/is/practice/agn3bk.mp3",
+    "url": "/audio/is/practice/agn3bk.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Þegar kvótakerfið var tekið upp á níunda áratugnum var markmiðið tvíþætt: annars vegar að koma í veg fyrir ofveiði og hins vegar að auka hagkvæmni í greininni. Fiskifræðilega hefur kerfið að mörgu leyti skilað árangri, því stofnar sem áður voru í hættu hafa víða náð sér á strik. Á hinn bóginn hefur það haft óvæntar félagslegar afleiðingar. Þegar veiðiheimildir söfnuðust á færri hendur misstu mörg minni sjávarþorp lífsviðurværi sitt á fáeinum árum. Þannig stöndum við frammi fyrir klassískri togstreitu milli hagkvæmni og byggðajafnvægis."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Umræða nemenda um lokaverkefni",
+    "name": "43ulzo",
+    "out": "public/audio/is/practice/43ulzo.mp3",
+    "url": "/audio/is/practice/43ulzo.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Ég er að skoða hvernig hitastig sjávar við Ísland hefur breyst síðustu hundrað árin og hvaða áhrif það hefur á göngur þorsksins. Ég vinn mikið með mælingar frá Hafrannsóknastofnun."
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Mitt verkefni snýst um beygingu sagnorða í fornu máli og hvernig hún hefur einfaldast í nútímaíslensku. Ég ber saman handrit frá þrettándu öld við nýlega texta."
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": -14,
+        "text": "Ég rannsaka hvernig fjármálakreppan árið tvö þúsund og átta breytti trausti almennings til banka, og styðst við skoðanakannanir sem gerðar voru bæði fyrir og eftir hrunið."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Erindi um íslenska handritamenningu",
+    "name": "vjso9z",
+    "out": "public/audio/is/practice/vjso9z.mp3",
+    "url": "/audio/is/practice/vjso9z.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Það er útbreiddur misskilningur að miðaldahandritin íslensku hafi eingöngu verið rituð í klaustrum af lærðum munkum. Vissulega áttu klaustrin sinn þátt, en stór hluti handritanna varð til á venjulegum sveitabæjum, þar sem heilu fjölskyldurnar tóku þátt í að afrita texta á vetrarkvöldum. Þessi heimilisiðja skýrir að hluta hvers vegna svo mikið af fornum texta varðveittist á Íslandi miðað við önnur Norðurlönd, þar sem ritmenningin var bundnari við kirkju og hirð."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fyrirlestur um jökla og loftslag",
+    "name": "1uwll2n",
+    "out": "public/audio/is/practice/1uwll2n.mp3",
+    "url": "/audio/is/practice/1uwll2n.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Þegar jökull hopar gerist fleira en að ísinn hverfi af yfirborðinu. Undir mörgum íslenskum jöklum leynast eldstöðvar, og þegar farg íssins minnkar léttir þrýstingi af möttlinum fyrir neðan. Rannsóknir benda til þess að þetta geti aukið bráðnun í möttlinum og þar með framleiðslu kviku til lengri tíma litið. Með öðrum orðum: rýrnun jökla vegna hlýnunar gæti, þversagnakennt, ýtt undir aukna eldvirkni á komandi öldum. Þetta er dæmi um hversu samtvinnuð náttúrukerfi landsins eru."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Viðtal við nema í skiptinámi",
+    "name": "1bs4l1i",
+    "out": "public/audio/is/practice/1bs4l1i.mp3",
+    "url": "/audio/is/practice/1bs4l1i.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Hvað hefur komið þér mest á óvart við námið hér við Háskóla Íslands?"
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Satt að segja bjóst ég við að erfiðasti hlutinn yrði veðrið eða myrkrið á veturna. En það sem reyndist mér þyngst var í raun hversu sjálfstætt námið er. Í heimalandi mínu fengum við mun meiri leiðsögn frá kennurunum, en hér er ætlast til þess að maður skipuleggi lestur sinn sjálfur og mæti vel undirbúinn í umræðutíma. Þegar ég náði tökum á því fór mér hins vegar að þykja það afar gefandi."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Yfirlit um íslenska rithöfunda",
+    "name": "1h5z50u",
+    "out": "public/audio/is/practice/1h5z50u.mp3",
+    "url": "/audio/is/practice/1h5z50u.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Fyrst má nefna Halldór Laxness, sem hlaut Nóbelsverðlaunin árið nítján hundruð fimmtíu og fimm og er þekktastur fyrir stórar samfélagsádeilur í skáldsöguformi. Þá kemur Jónas Hallgrímsson, skáld nítjándu aldar, sem er iðulega talinn hafa endurnýjað íslenska ljóðagerð og lagt drjúgan skerf til náttúruvísinda um leið. Loks nefni ég Svövu Jakobsdóttur, sem varð þekkt á síðari hluta tuttugustu aldar fyrir smásögur þar sem hversdagsleikinn rennur saman við hið óraunverulega, oft með beittri ádeilu á stöðu kvenna."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fyrirlestur um endurnýjanlega orku",
+    "name": "1ovo32n",
+    "out": "public/audio/is/practice/1ovo32n.mp3",
+    "url": "/audio/is/practice/1ovo32n.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Ísland er oft nefnt sem fyrirmynd í nýtingu endurnýjanlegrar orku, enda kemur nánast öll raforka landsins frá vatnsafli og jarðvarma. En við megum ekki gleyma því að jarðvarmavirkjun er ekki með öllu án umhverfisáhrifa. Við vinnsluna losnar til dæmis brennisteinsvetni og lítilræði af koltvísýringi, og ef of mikið er sótt í jarðhitasvæði getur þrýstingur þess fallið hraðar en það nær að endurnýjast. Sjálfbær nýting krefst þess því að við göngum ekki hraðar á auðlindina en hún þolir."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Erindi um íslenska tungu og tæknina",
+    "name": "ypxzh",
+    "out": "public/audio/is/practice/ypxzh.mp3",
+    "url": "/audio/is/practice/ypxzh.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Ein stærsta áskorun íslenskunnar á tuttugustu og fyrstu öld er ekki lánsorð úr ensku, eins og margir óttast, heldur svokölluð stafræn tunga. Þegar snjalltæki, raddstýring og leitarvélar skilja ekki íslensku freistast fólk, og einkum ungt fólk, til að skipta yfir í ensku þegar það notar tæknina. Þess vegna hefur verið ráðist í umfangsmikið máltækniverkefni: að byggja upp gagnasöfn og hugbúnað svo að vélar geti lesið, skilið og talað íslensku. Málið lifir ekki af á tilfinningum einum saman; það þarf að virka í tækjunum sem við notum daglega."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Umræða um hópverkefni",
+    "name": "1l3bs1k",
+    "out": "public/audio/is/practice/1l3bs1k.mp3",
+    "url": "/audio/is/practice/1l3bs1k.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Heyrðu, við þurfum að ákveða hvernig við skiptum þessu verkefni á milli okkar. Það er töluvert af heimildum sem þarf að lesa."
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Já, ég var að hugsa það sama. Hvað ef ég tek að mér að taka saman tölfræðigögnin og bý til línuritin, en þú skrifar inngangskaflann og niðurstöðurnar?"
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Það hljómar sanngjarnt, en þá legg ég til að við hittumst á miðvikudaginn til að lesa yfir hvort annars kafla áður en við skilum. Ég vil ekki að við endum með tvo texta sem passa illa saman."
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Frábært, gerum það."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Kynning á námsleiðum",
+    "name": "jmd5uu",
+    "out": "public/audio/is/practice/jmd5uu.mp3",
+    "url": "/audio/is/practice/jmd5uu.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í þjóðfræði leggjum við áherslu á að skoða siði, sagnir og hversdagsmenningu fólks, allt frá gömlum þjóðtrúm til nútímahátíða. Í umhverfis- og auðlindafræði fléttum við saman náttúruvísindi og samfélagsleg sjónarmið til að greina hvernig best sé að nýta auðlindir án þess að ganga á þær. Loks er það tölvunarfræðin, þar sem áherslan er á forritun, reiknirit og hönnun hugbúnaðar, og þar útskrifast nemendur oft beint í störf hjá tæknifyrirtækjum."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Tilkynning um bókasafnið",
+    "name": "1ws2cbh",
+    "out": "public/audio/is/practice/1ws2cbh.mp3",
+    "url": "/audio/is/practice/1ws2cbh.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Kæru nemendur, á próftímabilinu breytist opnunartími Þjóðarbókhlöðunnar. Frá og með næstu viku verður safnið opið til miðnættis alla virka daga og til klukkan sex á laugardögum. Þó viljum við minna á að lesstofurnar á þriðju hæð eru einungis ætlaðar til hljóðláts lestrar; öll hópavinna og samræður skulu fara fram í rýmunum á fyrstu hæð. Þeir sem þurfa að taka frá hópaherbergi geta gert það á heimasíðu safnsins með allt að viku fyrirvara."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fyrirlestur um lýðræðissögu Íslands",
+    "name": "hdh8a5",
+    "out": "public/audio/is/practice/hdh8a5.mp3",
+    "url": "/audio/is/practice/hdh8a5.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Þegar við tölum um Alþingi sem eitt elsta þing heims er rétt að staldra við og skýra hvað í því felst. Alþingi var stofnað á Þingvöllum árið níu hundruð og þrjátíu, en það var ekki þing í nútímaskilningi, með kjörnum fulltrúum og framkvæmdavaldi. Það var fyrst og fremst samkoma goðanna, þar sem lög voru kveðin upp og deilur útkljáðar. Raunverulegt löggjafarvald í þeirri mynd sem við þekkjum í dag varð ekki til fyrr en langtum síðar. Það er því nákvæmara að tala um samfellda þinghefð en um óslitið lýðræði frá landnámsöld."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Hvað heitir þú?",
+    "name": "ghq6fm",
+    "out": "public/audio/is/practice/ghq6fm.mp3",
+    "url": "/audio/is/practice/ghq6fm.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Hæ, ég heiti Kristín. Ég er þrjátíu ára og ég vinn á kaffihúsi í miðbænum."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Klukkan",
+    "name": "1of939w",
+    "out": "public/audio/is/practice/1of939w.mp3",
+    "url": "/audio/is/practice/1of939w.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Klukkan er núna átta að morgni. Ég fæ mér kaffi og brauð."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Í búðinni",
+    "name": "lssnfi",
+    "out": "public/audio/is/practice/lssnfi.mp3",
+    "url": "/audio/is/practice/lssnfi.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Góðan dag. Ég ætla að fá tvö epli og eina mjólk, takk. Það kostar fjögur hundruð krónur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Dagarnir",
+    "name": "1uyuqgh",
+    "out": "public/audio/is/practice/1uyuqgh.mp3",
+    "url": "/audio/is/practice/1uyuqgh.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "María fer í sund á mánudegi. Ólafur spilar fótbolta á miðvikudegi. Sara vinnur á föstudegi."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fjölskyldumynd",
+    "name": "1dxa7cz",
+    "out": "public/audio/is/practice/1dxa7cz.mp3",
+    "url": "/audio/is/practice/1dxa7cz.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Þetta er mamma mín. Hún heitir Guðrún og hún er fimmtíu og tveggja ára. Hún á tvo ketti."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Tilkynning í strætó",
+    "name": "17sgj9c",
+    "out": "public/audio/is/practice/17sgj9c.mp3",
+    "url": "/audio/is/practice/17sgj9c.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Góðan daginn. Strætó númer fjórtán er tíu mínútum of seinn í dag. Næsti vagn kemur klukkan hálf níu. Við biðjumst velvirðingar á þessu."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Skilaboð frá Elínu",
+    "name": "pb87mb",
+    "out": "public/audio/is/practice/pb87mb.mp3",
+    "url": "/audio/is/practice/pb87mb.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Hæ, þetta er Elín. Ég get því miður ekki komið í matarboðið á föstudaginn því ég er að fara til útlanda. Við hittumst bara í næstu viku í staðinn."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Á veitingastað",
+    "name": "17sr7pm",
+    "out": "public/audio/is/practice/17sr7pm.mp3",
+    "url": "/audio/is/practice/17sr7pm.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í gær borðuðum við á veitingastað í miðbænum. Maturinn var mjög góður og þjónninn var vinalegur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Hvað ætla þau að gera?",
+    "name": "rz595h",
+    "out": "public/audio/is/practice/rz595h.mp3",
+    "url": "/audio/is/practice/rz595h.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "María ætlar í sund á laugardaginn. Bróðir hennar, Pétur, ætlar að spila fótbolta með vinum sínum. Mamma þeirra ætlar að baka köku heima."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Leiðin á pósthúsið",
+    "name": "do4q3k",
+    "out": "public/audio/is/practice/do4q3k.mp3",
+    "url": "/audio/is/practice/do4q3k.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Til að komast á pósthúsið: gakktu fyrst beint áfram eftir götunni. Beygðu svo til hægri við bankann. Pósthúsið er þá á vinstri hönd."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Skilaboð frá tannlækni",
+    "name": "hayr7f",
+    "out": "public/audio/is/practice/hayr7f.mp3",
+    "url": "/audio/is/practice/hayr7f.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan daginn. Þetta eru skilaboð frá tannlæknastofunni. Við viljum minna þig á að þú átt tíma hjá okkur á fimmtudaginn klukkan hálf þrjú. Ef þú kemst ekki, vinsamlegast hringdu í okkur fyrir miðvikudag svo við getum boðið öðrum tímann. Takk fyrir og hafðu það gott."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Veðurspá morgundagsins",
+    "name": "118qtsh",
+    "out": "public/audio/is/practice/118qtsh.mp3",
+    "url": "/audio/is/practice/118qtsh.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Á morgun verður skýjað um allt land. Í fyrramálið gæti rignt á Suðurlandi en það léttir til síðdegis. Hiti verður á milli fimm og átta stig. Á Norðurlandi verður þurrt en frekar kalt."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Tilkynning um tafir",
+    "name": "1veqdfj",
+    "out": "public/audio/is/practice/1veqdfj.mp3",
+    "url": "/audio/is/practice/1veqdfj.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Ágætu farþegar. Vegna bilunar mun leið fimm til flugvallarins tefjast um það bil tuttugu mínútur. Þeim sem eru að flýta sér er bent á að taka leið fimmtíu og fimm sem fer frá stæði númer þrjú eftir fimm mínútur. Við biðjumst velvirðingar á töfinni."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Störf fjölskyldunnar",
+    "name": "v9qomw",
+    "out": "public/audio/is/practice/v9qomw.mp3",
+    "url": "/audio/is/practice/v9qomw.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Ég ætla að segja ykkur frá fjölskyldunni minni. Pabbi minn er kokkur og vinnur á veitingastað í miðbænum. Mamma er hjúkrunarfræðingur og vinnur á spítalanum. Systir mín, hún Freyja, er nýbyrjuð sem kennari í grunnskóla."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Símaskilaboð frá Gunnari",
+    "name": "1pdrfl8",
+    "out": "public/audio/is/practice/1pdrfl8.mp3",
+    "url": "/audio/is/practice/1pdrfl8.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Hæ, þetta er Gunnar. Ég ætlaði bara að láta þig vita að ég verð aðeins seinn í kvöldmatinn, kannski korter yfir sjö í staðinn fyrir sjö. Sjáumst þá, bless!"
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Viðtal við sjávarútvegsfræðing",
+    "name": "y88hqi",
+    "out": "public/audio/is/practice/y88hqi.mp3",
+    "url": "/audio/is/practice/y88hqi.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í dag ræðum við við Guðrúnu, sjávarútvegsfræðing, um stöðu fiskistofna. Guðrún, hvernig lítur þetta út? — Jú, staðan er í raun betri en margir halda. Þorskstofninn hefur styrkst jafnt og þétt síðasta áratug, einkum vegna varkárrar veiðistjórnunar þar sem farið er eftir ráðgjöf Hafrannsóknastofnunar. Áskorunin núna er ekki ofveiði heldur hlýnun sjávar, sem færir suma stofna norðar og breytir öllu vistkerfinu. Við þurfum því að hugsa til lengri tíma en áður."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Ákvörðun á deildarfundi",
+    "name": "1jitb2y",
+    "out": "public/audio/is/practice/1jitb2y.mp3",
+    "url": "/audio/is/practice/1jitb2y.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Gott og vel, þá er spurningin hvort við frestum útgáfu nýja kerfisins. Markaðsdeildin vill halda upphaflegu dagsetningunni, en tæknifólkið segir að við þurfum að minnsta kosti tvær vikur í viðbót til að laga villurnar. Ég held að við verðum að hlusta á tæknifólkið í þetta sinn; það þýðir ekkert að gefa út kerfi sem virkar illa. Við frestum því útgáfunni um tvær vikur en tilkynnum viðskiptavinum það strax í dag svo enginn verði hissa."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Veðurfréttir og viðvörun",
+    "name": "1l052gh",
+    "out": "public/audio/is/practice/1l052gh.mp3",
+    "url": "/audio/is/practice/1l052gh.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Og þá að veðrinu. Í kvöld gengur í hvassa suðaustanátt með mikilli rigningu, einkum sunnan- og vestanlands. Veðurstofan hefur gefið út gula viðvörun sem tekur gildi klukkan sex í kvöld og gildir fram á morgun. Vegfarendur eru hvattir til að fara varlega, sérstaklega á fjallvegum þar sem skyggni getur orðið mjög lítið. Á Norðausturlandi verður hins vegar bjart og hægur vindur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fyrirlestur um íslenska tungu",
+    "name": "15h3xm5",
+    "out": "public/audio/is/practice/15h3xm5.mp3",
+    "url": "/audio/is/practice/15h3xm5.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Íslenskan hefur varðveist einstaklega vel í gegnum aldirnar, þannig að nútímafólk getur að miklu leyti lesið forn handrit frá þrettándu öld án mikilla erfiðleika. Ástæðurnar eru margar, meðal annars einangrun landsins og sterk hefð fyrir bóklestri. Á síðustu árum hafa margir þó áhyggjur af auknum áhrifum enskunnar, sérstaklega á máli ungs fólks, og spurt er hvernig best sé að styðja við tungumálið án þess að einangra það."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Skoðanir í umræðuþætti",
+    "name": "1hdqv6x",
+    "out": "public/audio/is/practice/1hdqv6x.mp3",
+    "url": "/audio/is/practice/1hdqv6x.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Fyrst er það Anna: Ég er mjög hlynnt bíllausum dögum. Loftið verður hreinna og fólk fer meira gangandi og hjólandi, sem er hollt. — Næstur er Björn: Mér finnst hugmyndin ganga of langt. Ekki eru allir sem geta hjólað, til dæmis eldra fólk og þeir sem búa langt í burtu. — Og loks Dísa: Í sjálfu sér er ég ekki á móti þessu, en ég held að við þurfum fyrst miklu betri almenningssamgöngur áður en við lokum götunum."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Fyrirlestur um orkuskipti",
+    "name": "1j8fgdb",
+    "out": "public/audio/is/practice/1j8fgdb.mp3",
+    "url": "/audio/is/practice/1j8fgdb.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan dag og verið velkomin á þennan fyrirlestur um orkuskipti. Ísland er í þeirri sérstöðu að nær öll raforka og húshitun kemur nú þegar frá endurnýjanlegum orkugjöfum, vatnsafli og jarðvarma. Áskorunin sem eftir stendur snýr því ekki að rafmagni heldur að samgöngum og fiskiskipaflotanum, sem enn brenna innfluttu jarðefnaeldsneyti. Það er á þessu sviði sem raunveruleg orkuskipti þjóðarinnar munu eiga sér stað á næstu áratugum."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Viðtal um náttúruvernd",
+    "name": "3524wm",
+    "out": "public/audio/is/practice/3524wm.mp3",
+    "url": "/audio/is/practice/3524wm.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Auðvitað styð ég verndun hálendisins, það gerum við öll í orði kveðnu. En við megum ekki gleyma því að sömu ósnortnu víðernin geyma þá orku sem gæti staðið undir grænni atvinnuuppbyggingu um land allt. Spurningin er ekki hvort við eigum að vernda náttúruna, heldur hversu dýru verði."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Frétt um fólksflutninga",
+    "name": "1wmg86d",
+    "out": "public/audio/is/practice/1wmg86d.mp3",
+    "url": "/audio/is/practice/1wmg86d.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í nýrri skýrslu Hagstofunnar kemur fram að aðflutningur fólks til landsins hafi aldrei verið meiri en á síðasta ári. Á sama tíma bendir skýrslan á að brottflutningur íslenskra ríkisborgara hafi einnig aukist lítillega, þótt hann vegi hvergi nærri upp á móti aðflutningnum. Heildaráhrifin eru því veruleg fólksfjölgun."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Ávarp til samstarfsfólks",
+    "name": "1ohcx9v",
+    "out": "public/audio/is/practice/1ohcx9v.mp3",
+    "url": "/audio/is/practice/1ohcx9v.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Kæru samstarfsmenn. Ég vil þakka ykkur öllum fyrir framúrskarandi vinnu á liðnu ári. Þrátt fyrir krefjandi aðstæður tókst okkur að ná markmiðum ársins, og það er ykkur að þakka."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Pallborð sérfræðinga",
+    "name": "51093q",
+    "out": "public/audio/is/practice/51093q.mp3",
+    "url": "/audio/is/practice/51093q.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í pallborðinu tjáðu sig þrír sérfræðingar. Hagfræðingurinn taldi að lækka ætti vexti til að örva fjárfestingu. Umhverfisfræðingurinn lagði áherslu á að binda kolefni með endurheimt votlendis. Félagsfræðingurinn benti á að ójöfnuður færi vaxandi og kallaði eftir styrkari velferðarkerfum."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "A greeting",
+    "name": "1smtsdb",
+    "out": "public/audio/is/practice/1smtsdb.mp3",
+    "url": "/audio/is/practice/1smtsdb.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan daginn! Ég heiti Kári. Ég er kennari."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The time",
+    "name": "19ltzbt",
+    "out": "public/audio/is/practice/19ltzbt.mp3",
+    "url": "/audio/is/practice/19ltzbt.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Klukkan er sjö. Ég vakna og fer á fætur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "At the shop",
+    "name": "qry1nt",
+    "out": "public/audio/is/practice/qry1nt.mp3",
+    "url": "/audio/is/practice/qry1nt.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Ég kaupi mjólk og brauð í búðinni. Það er ódýrt."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The weather",
+    "name": "1hqplp8",
+    "out": "public/audio/is/practice/1hqplp8.mp3",
+    "url": "/audio/is/practice/1hqplp8.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í dag er kalt úti. Það snjóar mikið."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "My brother",
+    "name": "1pwv1tx",
+    "out": "public/audio/is/practice/1pwv1tx.mp3",
+    "url": "/audio/is/practice/1pwv1tx.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Bróðir minn heitir Ari. Hann er sex ára."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The phone number",
+    "name": "1fcox5x",
+    "out": "public/audio/is/practice/1fcox5x.mp3",
+    "url": "/audio/is/practice/1fcox5x.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Síminn minn er fimm, fjórir, þrír, tveir. Hringdu í mig."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Coffee please",
+    "name": "1gj7nr5",
+    "out": "public/audio/is/practice/1gj7nr5.mp3",
+    "url": "/audio/is/practice/1gj7nr5.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Ég vil kaffi, takk. Ekki te."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Living in Akureyri",
+    "name": "1c3r0dt",
+    "out": "public/audio/is/practice/1c3r0dt.mp3",
+    "url": "/audio/is/practice/1c3r0dt.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Ég bý í Akureyri. Ég er tuttugu ára."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Days of the week",
+    "name": "wto7h8",
+    "out": "public/audio/is/practice/wto7h8.mp3",
+    "url": "/audio/is/practice/wto7h8.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Mánudagur, þriðjudagur, miðvikudagur. Vikan byrjar."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Food words",
+    "name": "fvccww",
+    "out": "public/audio/is/practice/fvccww.mp3",
+    "url": "/audio/is/practice/fvccww.mp3",
+    "rate": -12,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Fiskur, brauð og ostur. Þetta er á borðinu."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Ordering coffee",
+    "name": "7r1wja",
+    "out": "public/audio/is/practice/7r1wja.mp3",
+    "url": "/audio/is/practice/7r1wja.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Góðan dag. Get ég fengið einn stóran kaffibolla og eina samloku, takk? Já, að sjálfsögðu. Það gerir sjö hundruð krónur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Asking for directions",
+    "name": "1q2376k",
+    "out": "public/audio/is/practice/1q2376k.mp3",
+    "url": "/audio/is/practice/1q2376k.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Afsakið, hvar er næsti banki? Hann er hérna beint áfram og svo til hægri. Það tekur um fimm mínútur að ganga þangað."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "At the pharmacy",
+    "name": "13fh9ix",
+    "out": "public/audio/is/practice/13fh9ix.mp3",
+    "url": "/audio/is/practice/13fh9ix.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Ég er með höfuðverk og þarf eitthvað við því. Þú getur tekið þessar töflur tvisvar á dag eftir mat. Mundu að drekka nóg af vatni."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weekend trip",
+    "name": "l96i5y",
+    "out": "public/audio/is/practice/l96i5y.mp3",
+    "url": "/audio/is/practice/l96i5y.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Um helgina förum við til Akureyrar. Við keyrum á laugardagsmorgni og gistum eina nótt á hóteli. Á sunnudaginn keyrum við aftur suður."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "A phone call",
+    "name": "yxkzc3",
+    "out": "public/audio/is/practice/yxkzc3.mp3",
+    "url": "/audio/is/practice/yxkzc3.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Halló, þetta er Sigrún. Ég kemst því miður ekki á fundinn í dag því ég er veik. Getum við frestað honum til á morgun?"
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "At the supermarket",
+    "name": "1o82yxn",
+    "out": "public/audio/is/practice/1o82yxn.mp3",
+    "url": "/audio/is/practice/1o82yxn.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Afsakið, hvar finn ég mjólkina? Hún er þarna aftast í búðinni, við hliðina á ostinum. Takk fyrir hjálpina."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Restaurant booking",
+    "name": "1kdwf76",
+    "out": "public/audio/is/practice/1kdwf76.mp3",
+    "url": "/audio/is/practice/1kdwf76.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Góðan dag, ég vil panta borð fyrir fjóra á föstudagskvöld klukkan sjö. Já, það er laust borð þá. Takk fyrir."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Train delay",
+    "name": "1bnp013",
+    "out": "public/audio/is/practice/1bnp013.mp3",
+    "url": "/audio/is/practice/1bnp013.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Athugið, strætó númer sex er tíu mínútum of seinn í dag vegna veðurs. Við biðjumst velvirðingar á töfinni."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "People and hobbies",
+    "name": "6ii6a4",
+    "out": "public/audio/is/practice/6ii6a4.mp3",
+    "url": "/audio/is/practice/6ii6a4.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Ólafur elskar að spila á gítar á kvöldin. Systir hans, Helga, fer alltaf í sund eftir vinnu. Pabbi þeirra les bækur um helgar."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Times and appointments",
+    "name": "dbc4jl",
+    "out": "public/audio/is/practice/dbc4jl.mp3",
+    "url": "/audio/is/practice/dbc4jl.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Á morgun er ég með tannlæknatíma klukkan níu. Klukkan tólf hitti ég vinkonu mína í hádegismat. Um kvöldið, klukkan sjö, fer ég í ræktina."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Bus announcement",
+    "name": "tikb09",
+    "out": "public/audio/is/practice/tikb09.mp3",
+    "url": "/audio/is/practice/tikb09.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan daginn og velkomin um borð. Þessi strætó fer til Hafnarfjarðar og stoppar við öll skýli á leiðinni. Vinsamlegast athugið að næsta stopp er við Kringluna. Munið að ýta á takkann ef þið viljið fara út."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Restaurant order",
+    "name": "9uvaov",
+    "out": "public/audio/is/practice/9uvaov.mp3",
+    "url": "/audio/is/practice/9uvaov.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan daginn, get ég fengið að panta? Ég ætla að fá fiskrétt dagsins og salat með. Svo langar mig í vatnsglas, takk. Nei, ég ætla ekki að fá eftirrétt í dag, ég er ekki mjög svöng."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weather forecast",
+    "name": "1756swh",
+    "out": "public/audio/is/practice/1756swh.mp3",
+    "url": "/audio/is/practice/1756swh.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Og hér er veðrið fyrir morgundaginn. Á höfuðborgarsvæðinu verður skýjað með rigningu síðdegis og hiti í kringum átta stig. Vindur verður hægur af suðri. Á Norðurlandi verður hins vegar bjart og þurrt allan daginn."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Phone message",
+    "name": "13m6iwr",
+    "out": "public/audio/is/practice/13m6iwr.mp3",
+    "url": "/audio/is/practice/13m6iwr.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Hæ, þetta er Björk. Ég ætlaði bara að láta þig vita að fundinum á morgun hefur verið frestað. Hann verður núna á fimmtudaginn klukkan tvö í staðinn fyrir þriðjudaginn. Hringdu í mig ef þetta hentar þér ekki."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "At the pharmacy",
+    "name": "j9do23",
+    "out": "public/audio/is/practice/j9do23.mp3",
+    "url": "/audio/is/practice/j9do23.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Já, þú getur tekið þessar töflur tvisvar á dag, eina á morgnana og eina á kvöldin. Best er að taka þær með mat. Ef þér líður ekki betur eftir þrjá daga skaltu hafa samband við lækninn þinn aftur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Job interview",
+    "name": "1wcvxgo",
+    "out": "public/audio/is/practice/1wcvxgo.mp3",
+    "url": "/audio/is/practice/1wcvxgo.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Takk fyrir að koma í viðtalið. Starfið felst í því að vinna á lager og aðstoða viðskiptavini. Vinnutíminn er frá níu til fimm, mánudaga til föstudaga. Við myndum vilja að þú byrjaðir eftir tvær vikur ef þér líst vel á."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Swimming pool hours",
+    "name": "1cts5k6",
+    "out": "public/audio/is/practice/1cts5k6.mp3",
+    "url": "/audio/is/practice/1cts5k6.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Athugið að sundlaugin opnar klukkan sex á morgnana á virkum dögum og lokar klukkan tíu á kvöldin. Um helgar er opið frá átta til átta. Á rauðum dögum getur opnunartími verið breyttur, svo vinsamlegast athugið heimasíðuna."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lost item",
+    "name": "11c3gld",
+    "out": "public/audio/is/practice/11c3gld.mp3",
+    "url": "/audio/is/practice/11c3gld.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Halló, ég held að ég hafi gleymt regnhlífinni minni í búðinni í gær. Hún er svört með rauðu handfangi. Ég var þarna um fjögurleytið síðdegis. Gætuð þið athugað hvort einhver hafi skilað henni inn?"
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Family weekend",
+    "name": "1bbb36x",
+    "out": "public/audio/is/practice/1bbb36x.mp3",
+    "url": "/audio/is/practice/1bbb36x.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Um helgina höfum við öll eitthvað fyrir stafni. Pabbi ætlar að mála eldhúsið sem hefur beðið lengi. Mamma ætlar að hitta vinkonur sínar í kaffi. Litli bróðir minn ætlar á fótboltaæfingu og ég ætla að læra fyrir prófið mitt."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Daily schedule",
+    "name": "1lu69vm",
+    "out": "public/audio/is/practice/1lu69vm.mp3",
+    "url": "/audio/is/practice/1lu69vm.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Dagurinn minn er nokkuð fastur. Klukkan sjö vakna ég og fæ mér morgunmat. Klukkan níu byrja ég að vinna á skrifstofunni. Í hádeginu, klukkan tólf, borða ég með samstarfsfólki og eftir vinnu, um sex, fer ég í ræktina."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Radio: housing panel",
+    "name": "1c5mt5d",
+    "out": "public/audio/is/practice/1c5mt5d.mp3",
+    "url": "/audio/is/practice/1c5mt5d.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í þættinum í dag ræðum við húsnæðismál ungs fólks. Gestur okkar bendir á að leiguverð hafi hækkað hraðar en laun undanfarin ár, sem geri mörgum erfitt að safna fyrir eigin íbúð. Hann telur að fjölga þurfi litlum, hagkvæmum íbúðum frekar en að treysta eingöngu á að markaðurinn leysi vandann af sjálfu sér."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: sleep habits",
+    "name": "yhnssz",
+    "out": "public/audio/is/practice/yhnssz.mp3",
+    "url": "/audio/is/practice/yhnssz.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í fyrirlestrinum fjallaði sérfræðingurinn um svefnvenjur. Hún sagði að skjánotkun rétt fyrir svefn geti seinkað því að fólk sofni, því bláa ljósið hafi áhrif á líkamsklukkuna. Ráðið sem hún gaf var einfalt: að leggja símann frá sér að minnsta kosti klukkustund fyrir háttatíma og velja frekar rólega iðju."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Interview: small business",
+    "name": "181jdvj",
+    "out": "public/audio/is/practice/181jdvj.mp3",
+    "url": "/audio/is/practice/181jdvj.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í viðtalinu lýsti eigandi lítillar bókabúðar því hvernig hún hélt rekstrinum gangandi þrátt fyrir harða samkeppni við netverslanir. Hún sagði að lykillinn hefði verið að bjóða upp á viðburði, upplestra og persónulega þjónustu sem stórar verslanir gætu ekki keppt við. Þannig varð búðin að nokkurs konar samkomustað í hverfinu fremur en aðeins sölustað."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Announcement: transport change",
+    "name": "1tg88h1",
+    "out": "public/audio/is/practice/1tg88h1.mp3",
+    "url": "/audio/is/practice/1tg88h1.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Athugið að frá og með næstu viku breytist leið strætisvagns númer fjórtán vegna framkvæmda í miðbænum. Vagninn mun ekki stoppa við Ráðhúsið heldur við bókasafnið í staðinn. Farþegar sem þurfa að komast í miðbæinn eru beðnir um að nota leið sex, sem gengur óbreytt. Breytingin gildir í um það bil þrjár vikur."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Debate: screen time in schools",
+    "name": "3r09ux",
+    "out": "public/audio/is/practice/3r09ux.mp3",
+    "url": "/audio/is/practice/3r09ux.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í umræðuþættinum tókust tveir kennarar á um notkun spjaldtölva í skólum. Annar taldi að tæknin gerði kennsluna fjölbreyttari og undirbyggi nemendur fyrir framtíðina. Hinn hafði áhyggjur af því að stöðug skjánotkun drægi úr einbeitingu og samskiptum milli nemenda. Bæði voru þó sammála um að tækin ættu að vera verkfæri en ekki markmið í sjálfu sér."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Podcast: food waste",
+    "name": "1wlb9cx",
+    "out": "public/audio/is/practice/1wlb9cx.mp3",
+    "url": "/audio/is/practice/1wlb9cx.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í hlaðvarpinu ræddi gestur um matarsóun á heimilum. Hún sagði að stór hluti þess matar sem hent er sé enn fullkomlega ætur og að oft sé vandinn skipulagsleysi frekar en skortur á vilja. Einfalt ráð sem hún nefndi var að skrifa innkaupalista áður en farið er í búð og skipuleggja máltíðir vikunnar fyrir fram."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Weather warning",
+    "name": "uhg7u1",
+    "out": "public/audio/is/practice/uhg7u1.mp3",
+    "url": "/audio/is/practice/uhg7u1.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Veðurstofan hefur gefið út gula viðvörun fyrir suðausturland vegna mikillar rigningar og hvassviðris á morgun. Búist er við að vegir geti orðið hálir og skyggni skert. Vegfarendur eru hvattir til að aka varlega og fylgjast með uppfærðum spám. Viðvörunin tekur gildi klukkan sex að morgni."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Museum tour info",
+    "name": "1o68hc9",
+    "out": "public/audio/is/practice/1o68hc9.mp3",
+    "url": "/audio/is/practice/1o68hc9.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Velkomin á safnið. Leiðsögnin í dag hefst klukkan tvö og tekur um það bil fjörutíu og fimm mínútur. Athugið að ljósmyndun án flass er leyfð á neðri hæðinni en bönnuð í sérsýningunni á efri hæð. Í lok leiðsagnarinnar gefst tími fyrir spurningar."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match speakers to opinions",
+    "name": "1xe7cou",
+    "out": "public/audio/is/practice/1xe7cou.mp3",
+    "url": "/audio/is/practice/1xe7cou.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Þrír íbúar tjáðu sig um nýja göngugötu í bænum. Anna sagðist ánægð því nú væri öruggara fyrir börn að leika sér. Björn hafði áhyggjur af því að verslanir misstu viðskiptavini sem kæmu akandi. Dísa benti á að loftgæði hefðu batnað eftir að bílum fækkaði."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Match days to events",
+    "name": "178ina5",
+    "out": "public/audio/is/practice/178ina5.mp3",
+    "url": "/audio/is/practice/178ina5.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Hér er dagskrá menningarhátíðarinnar. Á föstudaginn verður opnunartónleikar á torginu. Á laugardaginn stendur yfir handverksmarkaður allan daginn. Á sunnudaginn lýkur hátíðinni með fjölskyldudagskrá og leiksýningu fyrir börn."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Research funding talk",
+    "name": "p92b9b",
+    "out": "public/audio/is/practice/p92b9b.mp3",
+    "url": "/audio/is/practice/p92b9b.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í erindi sínu fjallaði prófessorinn um það hvernig samkeppnissjóðir hafa breytt vinnubrögðum vísindamanna. Hún benti á að umsóknarferlið sé orðið svo tímafrekt að margir eyði stórum hluta ársins í að skrifa umsóknir fremur en að stunda rannsóknir. Að hennar mati verðlaunar kerfið þá sem kunna að selja hugmyndir sínar fremur en þá sem vinna vandaðasta grunnrannsóknina. Hún lagði þó áherslu á að hún væri ekki andvíg samkeppni sem slíkri, heldur teldi hún jafnvægið hafa raskast. Í lokin kallaði hún eftir stöðugra grunnfjármagni sem gæfi rannsakendum svigrúm til langtímaverkefna."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Tourism debate",
+    "name": "1mpcyjt",
+    "out": "public/audio/is/practice/1mpcyjt.mp3",
+    "url": "/audio/is/practice/1mpcyjt.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í útvarpsþættinum ræddu tveir gestir um vöxt ferðaþjónustunnar. Fyrri gesturinn hélt því fram að greinin hefði bjargað hagkerfinu eftir efnahagshrunið og skapað fjölda starfa um allt land. Sá síðari viðurkenndi það en varaði við því að álag á náttúruperlur og innviði væri komið að þolmörkum. Hann lagði til að tekið yrði upp hóflegt komugjald sem rynni til verndar viðkvæmra svæða. Fyrri gesturinn taldi slíkt gjald geta fælt frá ferðamenn en var þó tilbúinn að skoða það ef tekjunum yrði varið á gagnsæjan hátt. Báðir voru sammála um að stýring, ekki stöðvun, væri lykilatriðið."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Public health lecture",
+    "name": "62zjau",
+    "out": "public/audio/is/practice/62zjau.mp3",
+    "url": "/audio/is/practice/62zjau.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Læknirinn útskýrði í fyrirlestri sínum hvernig forvarnir borga sig margfalt til lengri tíma. Hún sagði að hver króna sem varið væri í lýðheilsu skilaði sér til baka í minni kostnaði við meðferð langvinnra sjúkdóma. Vandinn væri hins vegar sá að ávinningur forvarna komi ekki fram fyrr en eftir mörg ár, á meðan kostnaðurinn falli til strax. Þetta geri stjórnmálamönnum erfitt fyrir að forgangsraða forvörnum þegar kjörtímabil eru stutt. Hún hvatti því til þess að heilbrigðismarkmið yrðu sett til langs tíma og varin fyrir sveiflum í pólitík."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Media literacy",
+    "name": "1tbgn6m",
+    "out": "public/audio/is/practice/1tbgn6m.mp3",
+    "url": "/audio/is/practice/1tbgn6m.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í viðtalinu ræddi fjölmiðlafræðingurinn um áhrif samfélagsmiðla á skoðanamyndun. Hann sagði að reiknirit miðlanna hygli efni sem vekur sterk viðbrögð, og þar með oft því sem er ýkt eða reiðilegt fremur en yfirvegað. Þetta skapi svokallaðar bergmálshellar þar sem fólk heyri einkum sínar eigin skoðanir endurteknar. Hann lagði áherslu á að lausnin fælist ekki í ritskoðun heldur í aukinni miðlalæsi almennings. Fólk þurfi að læra að meta heimildir gagnrýnið og átta sig á því hvernig athygli þess er nýtt í viðskiptalegum tilgangi."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Automation and work",
+    "name": "cyo8mu",
+    "out": "public/audio/is/practice/cyo8mu.mp3",
+    "url": "/audio/is/practice/cyo8mu.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Hagfræðingurinn fjallaði um áhrif sjálfvirkni á vinnumarkaðinn. Hún hafnaði þeirri einföldu mynd að vélar eyði einfaldlega störfum, og benti á að tæknibyltingar sögunnar hafi jafnan skapað ný störf um leið og önnur hurfu. Áhyggjuefnið nú væri fremur hraðinn á breytingunum og hvort menntakerfið næði að fylgja eftir. Hún taldi að störf myndu ekki hverfa heldur umbreytast, þannig að æ fleiri verkefni krefðust samvinnu manns og vélar. Lykillinn að farsælli aðlögun væri stöðug endurmenntun svo starfsfólk gæti fært sig milli greina eftir því sem eftirspurn breyttist."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Arts funding",
+    "name": "1whl5y0",
+    "out": "public/audio/is/practice/1whl5y0.mp3",
+    "url": "/audio/is/practice/1whl5y0.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í pallborðsumræðum var deilt um opinberan stuðning við listir. Einn þátttakandi hélt því fram að listir ættu að standa undir sér á markaði eins og hver önnur starfsemi. Annar mótmælti því harðlega og sagði að menningarlegt gildi yrði ekki mælt í seldum miðum einum saman. Hann benti á að smáþjóð þyrfti opinberan stuðning til að viðhalda fjölbreyttri listsköpun sem markaðurinn einn myndi aldrei bera. Þriðji þátttakandinn reyndi að finna millileið og lagði til að stuðningur yrði veittur en með skýrari kröfum um að ná til breiðari hóps áhorfenda."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Housing market report",
+    "name": "l3com0",
+    "out": "public/audio/is/practice/l3com0.mp3",
+    "url": "/audio/is/practice/l3com0.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í fréttaskýringu var farið yfir stöðuna á húsnæðismarkaði. Sérfræðingurinn útskýrði að framboð á nýjum íbúðum hefði ekki haldið í við fólksfjölgun undanfarin ár, sem hefði ýtt undir verðhækkanir. Hann sagði að byggingaraðilar hefðu að miklu leyti einbeitt sér að dýrari eignum þar sem framlegð væri meiri, á meðan skortur væri einkum á hagkvæmu húsnæði fyrir ungt fólk og tekjulægri hópa. Að hans mati þyrfti samræmt átak sveitarfélaga og ríkis til að auka framboð í þeim flokki. Hann varaði við því að án slíkra aðgerða myndi ójöfnuður á markaði halda áfram að aukast."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Glacier research",
+    "name": "1j9r2jd",
+    "out": "public/audio/is/practice/1j9r2jd.mp3",
+    "url": "/audio/is/practice/1j9r2jd.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í viðtali sagði jöklafræðingur frá niðurstöðum langtímamælinga á íslenskum jöklum. Hún útskýrði að jöklarnir hefðu hopað verulega á síðustu áratugum og að rúmmál þeirra minnkaði ár frá ári. Hún tók þó fram að hraði bráðnunarinnar væri ekki jafn milli ára, því veðurfar hvers sumars réði miklu um ástandið. Þrátt fyrir árlegar sveiflur væri heildarþróunin ótvíræð og í takt við hlýnun jarðar. Hún benti á að bráðnun jöklanna hefði ekki aðeins umhverfisleg áhrif heldur einnig menningarleg, því landslagið sem þjóðin þekkir sé að breytast fyrir augum hennar."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Speakers and views",
+    "name": "1a3gtpy",
+    "out": "public/audio/is/practice/1a3gtpy.mp3",
+    "url": "/audio/is/practice/1a3gtpy.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Í umræðuþætti um framtíð landsbyggðarinnar tóku þrír þátttakendur til máls. Halla lagði áherslu á að fjarvinna gæti gjörbreytt búsetumynstri og gert fólki kleift að vinna hvar sem er. Björn taldi að engin fjarvinna dygði ef grunnþjónusta á borð við heilsugæslu og skóla væri ekki tryggð í heimabyggð. Sigrún beindi sjónum að menningarlífi og sagði að lifandi listir og viðburðir væru forsenda þess að ungt fólk vildi setjast að utan höfuðborgarinnar."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Energy sources",
+    "name": "1r4ztyd",
+    "out": "public/audio/is/practice/1r4ztyd.mp3",
+    "url": "/audio/is/practice/1r4ztyd.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í kynningu um orkukerfi landsins fór verkfræðingurinn yfir helstu orkugjafa. Hann sagði að vatnsafl væri undirstaða raforkuframleiðslunnar og hefði þann kost að hægt væri að stýra því eftir eftirspurn. Jarðvarma lýsti hann sem stöðugum grunni sem nýttist bæði til rafmagns og húshitunar allan ársins hring. Vindorku nefndi hann sem vaxandi möguleika en benti á að hún væri sveiflukennd og háð veðri. Að lokum sagði hann að samspil þessara gjafa yrði lykillinn að öruggu orkukerfi."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "IS-HL-MA-1",
+    "name": "199pnev",
+    "out": "public/audio/is/practice/199pnev.mp3",
+    "url": "/audio/is/practice/199pnev.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Heilsugæslan, góðan daginn."
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan dag. Ég heiti Tomasz. Dóttir mín er með hita og hálsbólgu síðan í gær. Getum við fengið tíma hjá lækni?"
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Hvað er hún gömul?"
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Hún er sex ára."
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Ég á lausan tíma í dag klukkan fjögur eða á morgun klukkan tíu."
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Í dag klukkan fjögur, takk. Ég er í vinnunni til þrjú."
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Allt í lagi. Komdu með kennitöluna hennar. Ef hitinn hækkar mikið í kvöld getur þú hringt í 1700."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "IS-HL-MA-2",
+    "name": "19jp93u",
+    "out": "public/audio/is/practice/19jp93u.mp3",
+    "url": "/audio/is/practice/19jp93u.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Og nú kemur veðrið. Í dag verður kalt og bjart á Suðurlandi, frost um þrjú stig. Fyrir norðan verður snjókoma og vindur, og fólk á að fara varlega á vegunum. Á morgun hlýnar og fer að rigna sunnanlands. Um helgina verður milt veður um allt land."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "IS-HL-MA-3",
+    "name": "19toust",
+    "out": "public/audio/is/practice/19toust.mp3",
+    "url": "/audio/is/practice/19toust.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Halló, þetta er Jón frá Matbúðinni í Skeifunni. Ég er að hringja út af umsókninni þinni um starf á kassa. Okkur langar að bjóða þér í viðtal. Geturðu komið á þriðjudaginn klukkan tvö? Taktu með þér ferilskrá og skilríki. Ef tíminn hentar ekki, hringdu í mig í síma 555 1234 fyrir mánudag. Takk fyrir."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "IS-HL-MB-1",
+    "name": "mdc1uq",
+    "out": "public/audio/is/practice/mdc1uq.mp3",
+    "url": "/audio/is/practice/mdc1uq.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Góðan daginn. Ég keypti þessa peysu hérna á laugardaginn, en hún er of stór."
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Allt í lagi. Ertu með kvittunina?"
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Já, hér er hún."
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Viltu skipta henni eða fá endurgreitt?"
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Mig langar að skipta. Eigið þið hana í minni stærð, kannski í bláu?"
+      },
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Því miður er hún ekki til í bláu í minni stærð. En við eigum hana í gráu."
+      },
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Það er fínt. Ég tek gráa."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "IS-HL-MB-2",
+    "name": "m3cg5r",
+    "out": "public/audio/is/practice/m3cg5r.mp3",
+    "url": "/audio/is/practice/m3cg5r.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GudrunNeural",
+        "pitch": 0,
+        "text": "Athugið, farþegar. Vegna veðurs fer strætó númer 57 ekki til Akureyrar í dag. Næsta ferð verður á morgun klukkan hálf átta. Farþegar sem eiga miða í dag geta notað hann á morgun. Upplýsingar fást í síma eða á vef Strætó."
+      }
+    ]
+  },
+  {
+    "kind": "mock",
+    "title": "IS-HL-MB-3",
+    "name": "ltcugs",
+    "out": "public/audio/is/practice/ltcugs.mp3",
+    "url": "/audio/is/practice/ltcugs.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "is-IS-GunnarNeural",
+        "pitch": 0,
+        "text": "Bókasafnið í hverfinu býður upp á íslenskuspjall á hverjum fimmtudegi klukkan fimm. Þar getur fólk sem er að læra íslensku hitt sjálfboðaliða og talað saman yfir kaffibolla. Þetta er ókeypis og það þarf ekki að skrá sig. Börn eru velkomin og það er leikhorn fyrir þau. Allir sem vilja æfa sig að tala íslensku eru hjartanlega velkomnir."
+      }
+    ]
+  }
+]

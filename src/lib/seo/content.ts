@@ -68,7 +68,7 @@ const CITIZENSHIP_HEDGE =
 const MISSION_LINE =
   "25% of AlmiIcelandic proceeds fund the Shamool Foundation's social mission.";
 const CTA_LINE =
-  "Reading and Listening practice is free. Try Writing and Speaking free for 48 hours, no card, with one AI-scored answer of each; unlimited AI feedback and the full timed mock are $12/month after, cancel anytime.";
+  "Reading and Listening practice is free. Try Writing and Speaking free for 48 hours, no card, with one AI-scored answer of each; unlimited AI feedback and the timed mocks are $12/month after, cancel anytime.";
 
 function levelForSubject(subjectSlug: string): ExamMeta {
   // The CEFR ladder is the honest, general practice target for Icelandic-taught
@@ -291,7 +291,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
       {
         heading: "Honest readiness, not a fake score",
         body: [
-          `Reading and Listening are auto-marked to a clear per-skill band — Clear or Borderline — against the real criteria. Writing and Speaking get AI feedback labelled an estimate. ${READINESS_LINE}`,
+          `Reading and Listening are auto-marked to a clear per-skill band — Clear or Borderline — against the real criteria. Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text). ${READINESS_LINE}`,
           CTA_LINE,
         ],
       },

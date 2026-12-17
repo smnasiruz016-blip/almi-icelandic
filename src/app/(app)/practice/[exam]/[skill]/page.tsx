@@ -10,14 +10,16 @@ import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { examBySlug, SKILL_LABELS } from "@/lib/is/registry";
 import { isFreeSkill } from "@/lib/is/types";
 import type { IcelandicSkill } from "@/lib/is/types";
-import { pickPractice, stableItemId } from "@/lib/is/items";
+import { pickPracticeFor, practiceDay, stableItemId } from "@/lib/is/items";
 import { PracticeRunner } from "@/components/is/PracticeRunner";
 import { ProductiveComposer } from "@/components/is/ProductiveComposer";
 
 export default async function SkillRunnerPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ exam: string; skill: string }>;
+  searchParams: Promise<{ set?: string }>;
 }) {
   const user = await requireUser();
   const { exam: examSlug, skill: skillParam } = await params;
@@ -36,7 +38,10 @@ export default async function SkillRunnerPage({
   const label = SKILL_LABELS[skill];
   const objective = isFreeSkill(skill);
   const locked = !objective && !hasPracticeAccess(user);
-  const items = locked ? [] : pickPractice(exam.exam, skill, objective ? 8 : 4);
+  // RR-446: a set of its own for each learner, changing daily and on "Next set" (pickPracticeFor), so every item and every
+  // task type of the bank can appear. Before, every learner saw the same first items (168 of 420 reachable).
+  const setNo = Math.min(999, Math.max(0, Number.parseInt((await searchParams).set ?? "0", 10) || 0));
+  const items = locked ? [] : pickPracticeFor(exam.exam, skill, objective ? 8 : 4, user.id, practiceDay() + setNo);
   const aiKind = skill === "WRITING" || skill === "SPEAKING" ? skill : undefined;
 
   return (
@@ -64,6 +69,7 @@ export default async function SkillRunnerPage({
         </div>
       ) : objective ? (
         <PracticeRunner
+          key={`${practiceDay()}-${setNo}`}
           examName={exam.name}
           skill={skill}
           goalCefr={exam.goalCefr}
@@ -81,6 +87,7 @@ export default async function SkillRunnerPage({
         />
       ) : (
         <ProductiveComposer
+          key={`${practiceDay()}-${setNo}`}
           examName={exam.name}
           skill={skill}
           items={items.map((it) => ({
@@ -95,6 +102,15 @@ export default async function SkillRunnerPage({
           }))}
         />
       )}
+
+      {items.length > 0 ? (
+        <Link
+          href={`/practice/${exam.slug}/${skillParam}?set=${setNo + 1}`}
+          className="inline-block text-sm font-semibold text-almi-coral hover:underline"
+        >
+          Next set →
+        </Link>
+      ) : null}
 
       <p className="text-xs text-almi-text-muted">
         Original to AlmiIcelandic. Every readout is a practice estimate, not an official Directorate

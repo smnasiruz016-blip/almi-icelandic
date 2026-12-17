@@ -1,0 +1,1231 @@
+{
+  "/audio/is/practice/118qtsh.mp3": {
+    "kind": "practice",
+    "title": "Veðurspá morgundagsins",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 12.4,
+    "bytes": 75116
+  },
+  "/audio/is/practice/11c3gld.mp3": {
+    "kind": "practice",
+    "title": "Lost item",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 12.8,
+    "bytes": 77276
+  },
+  "/audio/is/practice/13fh9ix.mp3": {
+    "kind": "practice",
+    "title": "At the pharmacy",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 7.4,
+    "bytes": 45164
+  },
+  "/audio/is/practice/13m6iwr.mp3": {
+    "kind": "practice",
+    "title": "Phone message",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 12.9,
+    "bytes": 77852
+  },
+  "/audio/is/practice/14svykp.mp3": {
+    "kind": "practice",
+    "title": "Skilaboð frá heilsugæslunni",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 22.2,
+    "bytes": 134156
+  },
+  "/audio/is/practice/15h3xm5.mp3": {
+    "kind": "practice",
+    "title": "Fyrirlestur um íslenska tungu",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 23.4,
+    "bytes": 141068
+  },
+  "/audio/is/practice/16htk7u.mp3": {
+    "kind": "practice",
+    "title": "Tilkynning í sundlaug",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 16.2,
+    "bytes": 97724
+  },
+  "/audio/is/practice/1756swh.mp3": {
+    "kind": "practice",
+    "title": "Weather forecast",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 13.4,
+    "bytes": 80876
+  },
+  "/audio/is/practice/178ina5.mp3": {
+    "kind": "practice",
+    "title": "Match days to events",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 13.7,
+    "bytes": 82604
+  },
+  "/audio/is/practice/17sgj9c.mp3": {
+    "kind": "practice",
+    "title": "Tilkynning í strætó",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 10.7,
+    "bytes": 65036
+  },
+  "/audio/is/practice/17sr7pm.mp3": {
+    "kind": "practice",
+    "title": "Á veitingastað",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 6.4,
+    "bytes": 38972
+  },
+  "/audio/is/practice/181jdvj.mp3": {
+    "kind": "practice",
+    "title": "Interview: small business",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 19.4,
+    "bytes": 116732
+  },
+  "/audio/is/practice/199pnev.mp3": {
+    "kind": "mock",
+    "title": "IS-HL-MA-1",
+    "voices": [
+      "is-IS-GudrunNeural",
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 7,
+    "rate": -8,
+    "durationSec": 38.2,
+    "bytes": 230060
+  },
+  "/audio/is/practice/19jp93u.mp3": {
+    "kind": "mock",
+    "title": "IS-HL-MA-2",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 18.1,
+    "bytes": 109244
+  },
+  "/audio/is/practice/19ltzbt.mp3": {
+    "kind": "practice",
+    "title": "The time",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 3.4,
+    "bytes": 21260
+  },
+  "/audio/is/practice/19toust.mp3": {
+    "kind": "mock",
+    "title": "IS-HL-MA-3",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 25.6,
+    "bytes": 154460
+  },
+  "/audio/is/practice/1a3gtpy.mp3": {
+    "kind": "practice",
+    "title": "Speakers and views",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 26.4,
+    "bytes": 158924
+  },
+  "/audio/is/practice/1bbb36x.mp3": {
+    "kind": "practice",
+    "title": "Family weekend",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.2,
+    "bytes": 86060
+  },
+  "/audio/is/practice/1bnp013.mp3": {
+    "kind": "practice",
+    "title": "Train delay",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 7.3,
+    "bytes": 44156
+  },
+  "/audio/is/practice/1bs4l1i.mp3": {
+    "kind": "practice",
+    "title": "Viðtal við nema í skiptinámi",
+    "voices": [
+      "is-IS-GudrunNeural",
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 2,
+    "rate": 0,
+    "durationSec": 26.7,
+    "bytes": 161084
+  },
+  "/audio/is/practice/1c3r0dt.mp3": {
+    "kind": "practice",
+    "title": "Living in Akureyri",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 3.1,
+    "bytes": 19388
+  },
+  "/audio/is/practice/1c5mt5d.mp3": {
+    "kind": "practice",
+    "title": "Radio: housing panel",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 17.4,
+    "bytes": 104924
+  },
+  "/audio/is/practice/1cts5k6.mp3": {
+    "kind": "practice",
+    "title": "Swimming pool hours",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.3,
+    "bytes": 86636
+  },
+  "/audio/is/practice/1dxa7cz.mp3": {
+    "kind": "practice",
+    "title": "Fjölskyldumynd",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 6.9,
+    "bytes": 41852
+  },
+  "/audio/is/practice/1fcox5x.mp3": {
+    "kind": "practice",
+    "title": "The phone number",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 4.7,
+    "bytes": 29036
+  },
+  "/audio/is/practice/1gj7nr5.mp3": {
+    "kind": "practice",
+    "title": "Coffee please",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 3.0,
+    "bytes": 18524
+  },
+  "/audio/is/practice/1h5z50u.mp3": {
+    "kind": "practice",
+    "title": "Yfirlit um íslenska rithöfunda",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 30.0,
+    "bytes": 180668
+  },
+  "/audio/is/practice/1hdqv6x.mp3": {
+    "kind": "practice",
+    "title": "Skoðanir í umræðuþætti",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 24.3,
+    "bytes": 146252
+  },
+  "/audio/is/practice/1hqplp8.mp3": {
+    "kind": "practice",
+    "title": "The weather",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 3.3,
+    "bytes": 20540
+  },
+  "/audio/is/practice/1j3qo56.mp3": {
+    "kind": "practice",
+    "title": "Hver gerir hvað á morgun?",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 16.1,
+    "bytes": 96860
+  },
+  "/audio/is/practice/1j8fgdb.mp3": {
+    "kind": "practice",
+    "title": "Fyrirlestur um orkuskipti",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 24.9,
+    "bytes": 150140
+  },
+  "/audio/is/practice/1j9r2jd.mp3": {
+    "kind": "practice",
+    "title": "Glacier research",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 31.8,
+    "bytes": 191180
+  },
+  "/audio/is/practice/1jitb2y.mp3": {
+    "kind": "practice",
+    "title": "Ákvörðun á deildarfundi",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 25.9,
+    "bytes": 155900
+  },
+  "/audio/is/practice/1kdwf76.mp3": {
+    "kind": "practice",
+    "title": "Restaurant booking",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 8.6,
+    "bytes": 52076
+  },
+  "/audio/is/practice/1krcjuy.mp3": {
+    "kind": "practice",
+    "title": "Samtal í búð",
+    "voices": [
+      "is-IS-GudrunNeural",
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 5,
+    "rate": -8,
+    "durationSec": 18.0,
+    "bytes": 108812
+  },
+  "/audio/is/practice/1l052gh.mp3": {
+    "kind": "practice",
+    "title": "Veðurfréttir og viðvörun",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 22.4,
+    "bytes": 135020
+  },
+  "/audio/is/practice/1l3bs1k.mp3": {
+    "kind": "practice",
+    "title": "Umræða um hópverkefni",
+    "voices": [
+      "is-IS-GudrunNeural",
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 4,
+    "rate": 0,
+    "durationSec": 31.9,
+    "bytes": 191756
+  },
+  "/audio/is/practice/1lu69vm.mp3": {
+    "kind": "practice",
+    "title": "Daily schedule",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 15.0,
+    "bytes": 90812
+  },
+  "/audio/is/practice/1mpcyjt.mp3": {
+    "kind": "practice",
+    "title": "Tourism debate",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 34.2,
+    "bytes": 206012
+  },
+  "/audio/is/practice/1mpr428.mp3": {
+    "kind": "practice",
+    "title": "Innkaupalisti fjölskyldunnar",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.7,
+    "bytes": 88940
+  },
+  "/audio/is/practice/1nhjevo.mp3": {
+    "kind": "practice",
+    "title": "Skilaboð frá bankanum",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 19.3,
+    "bytes": 116300
+  },
+  "/audio/is/practice/1o68hc9.mp3": {
+    "kind": "practice",
+    "title": "Museum tour info",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 15.4,
+    "bytes": 93116
+  },
+  "/audio/is/practice/1o82yxn.mp3": {
+    "kind": "practice",
+    "title": "At the supermarket",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 7.7,
+    "bytes": 46748
+  },
+  "/audio/is/practice/1of939w.mp3": {
+    "kind": "practice",
+    "title": "Klukkan",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 4.5,
+    "bytes": 27884
+  },
+  "/audio/is/practice/1ohcx9v.mp3": {
+    "kind": "practice",
+    "title": "Ávarp til samstarfsfólks",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 10.4,
+    "bytes": 62732
+  },
+  "/audio/is/practice/1ovo32n.mp3": {
+    "kind": "practice",
+    "title": "Fyrirlestur um endurnýjanlega orku",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.1,
+    "bytes": 169580
+  },
+  "/audio/is/practice/1pdrfl8.mp3": {
+    "kind": "practice",
+    "title": "Símaskilaboð frá Gunnari",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 10.8,
+    "bytes": 65180
+  },
+  "/audio/is/practice/1pwv1tx.mp3": {
+    "kind": "practice",
+    "title": "My brother",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 3.3,
+    "bytes": 20540
+  },
+  "/audio/is/practice/1q2376k.mp3": {
+    "kind": "practice",
+    "title": "Asking for directions",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 8.6,
+    "bytes": 51932
+  },
+  "/audio/is/practice/1qk3470.mp3": {
+    "kind": "practice",
+    "title": "Útvarpsviðtal við bókmenntafræðing",
+    "voices": [
+      "is-IS-GudrunNeural",
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 2,
+    "rate": 0,
+    "durationSec": 32.8,
+    "bytes": 197228
+  },
+  "/audio/is/practice/1r4ztyd.mp3": {
+    "kind": "practice",
+    "title": "Energy sources",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 27.7,
+    "bytes": 166844
+  },
+  "/audio/is/practice/1ruhz.mp3": {
+    "kind": "practice",
+    "title": "Áminning um að sækja barn",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.4,
+    "bytes": 86924
+  },
+  "/audio/is/practice/1smtsdb.mp3": {
+    "kind": "practice",
+    "title": "A greeting",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 4.5,
+    "bytes": 27740
+  },
+  "/audio/is/practice/1tbgn6m.mp3": {
+    "kind": "practice",
+    "title": "Media literacy",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 31.9,
+    "bytes": 192044
+  },
+  "/audio/is/practice/1tg88h1.mp3": {
+    "kind": "practice",
+    "title": "Announcement: transport change",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.3,
+    "bytes": 110252
+  },
+  "/audio/is/practice/1u0dmt8.mp3": {
+    "kind": "practice",
+    "title": "Skilaboð frá sveitarfélaginu",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 19.2,
+    "bytes": 115724
+  },
+  "/audio/is/practice/1ub4wkh.mp3": {
+    "kind": "practice",
+    "title": "Tilkynning í strætó",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.4,
+    "bytes": 86924
+  },
+  "/audio/is/practice/1uwll2n.mp3": {
+    "kind": "practice",
+    "title": "Fyrirlestur um jökla og loftslag",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 27.9,
+    "bytes": 167996
+  },
+  "/audio/is/practice/1uyuqgh.mp3": {
+    "kind": "practice",
+    "title": "Dagarnir",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 7.7,
+    "bytes": 46604
+  },
+  "/audio/is/practice/1veqdfj.mp3": {
+    "kind": "practice",
+    "title": "Tilkynning um tafir",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 16.1,
+    "bytes": 97148
+  },
+  "/audio/is/practice/1vnjz6z.mp3": {
+    "kind": "practice",
+    "title": "Áminning frá skólanum",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 17.5,
+    "bytes": 105644
+  },
+  "/audio/is/practice/1wchg9r.mp3": {
+    "kind": "practice",
+    "title": "Tilkynning frá skrifstofu deildar",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 26.4,
+    "bytes": 158780
+  },
+  "/audio/is/practice/1wcvxgo.mp3": {
+    "kind": "practice",
+    "title": "Job interview",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.8,
+    "bytes": 89516
+  },
+  "/audio/is/practice/1whl5y0.mp3": {
+    "kind": "practice",
+    "title": "Arts funding",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 32.0,
+    "bytes": 192332
+  },
+  "/audio/is/practice/1wlb9cx.mp3": {
+    "kind": "practice",
+    "title": "Podcast: food waste",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 17.4,
+    "bytes": 105068
+  },
+  "/audio/is/practice/1wmg86d.mp3": {
+    "kind": "practice",
+    "title": "Frétt um fólksflutninga",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.0,
+    "bytes": 108524
+  },
+  "/audio/is/practice/1ws2cbh.mp3": {
+    "kind": "practice",
+    "title": "Tilkynning um bókasafnið",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 25.7,
+    "bytes": 154604
+  },
+  "/audio/is/practice/1xe7cou.mp3": {
+    "kind": "practice",
+    "title": "Match speakers to opinions",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 16.1,
+    "bytes": 97292
+  },
+  "/audio/is/practice/3524wm.mp3": {
+    "kind": "practice",
+    "title": "Viðtal um náttúruvernd",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 16.0,
+    "bytes": 96716
+  },
+  "/audio/is/practice/3r09ux.mp3": {
+    "kind": "practice",
+    "title": "Debate: screen time in schools",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 20.2,
+    "bytes": 122204
+  },
+  "/audio/is/practice/43ulzo.mp3": {
+    "kind": "practice",
+    "title": "Umræða nemenda um lokaverkefni",
+    "voices": [
+      "is-IS-GudrunNeural",
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 3,
+    "rate": 0,
+    "durationSec": 31.5,
+    "bytes": 189452
+  },
+  "/audio/is/practice/51093q.mp3": {
+    "kind": "practice",
+    "title": "Pallborð sérfræðinga",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 18.1,
+    "bytes": 109244
+  },
+  "/audio/is/practice/62zjau.mp3": {
+    "kind": "practice",
+    "title": "Public health lecture",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 32.2,
+    "bytes": 193916
+  },
+  "/audio/is/practice/6ii6a4.mp3": {
+    "kind": "practice",
+    "title": "People and hobbies",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 9.5,
+    "bytes": 57548
+  },
+  "/audio/is/practice/7gjzk7.mp3": {
+    "kind": "practice",
+    "title": "Samtal á kaffihúsi",
+    "voices": [
+      "is-IS-GudrunNeural",
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 5,
+    "rate": -8,
+    "durationSec": 16.0,
+    "bytes": 96860
+  },
+  "/audio/is/practice/7r1wja.mp3": {
+    "kind": "practice",
+    "title": "Ordering coffee",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 10.4,
+    "bytes": 62876
+  },
+  "/audio/is/practice/7vja6l.mp3": {
+    "kind": "practice",
+    "title": "Fyrirlestur um íslenska jarðfræði",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 28.7,
+    "bytes": 172604
+  },
+  "/audio/is/practice/9uvaov.mp3": {
+    "kind": "practice",
+    "title": "Restaurant order",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 12.3,
+    "bytes": 74540
+  },
+  "/audio/is/practice/agn3bk.mp3": {
+    "kind": "practice",
+    "title": "Fyrirlestur um sjávarútveg",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 32.0,
+    "bytes": 192476
+  },
+  "/audio/is/practice/b736e4.mp3": {
+    "kind": "practice",
+    "title": "Opnunartímar í þjónustuveri",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 17.2,
+    "bytes": 103916
+  },
+  "/audio/is/practice/cyo8mu.mp3": {
+    "kind": "practice",
+    "title": "Automation and work",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 33.3,
+    "bytes": 200396
+  },
+  "/audio/is/practice/dbc4jl.mp3": {
+    "kind": "practice",
+    "title": "Times and appointments",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 9.4,
+    "bytes": 56972
+  },
+  "/audio/is/practice/do4q3k.mp3": {
+    "kind": "practice",
+    "title": "Leiðin á pósthúsið",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 9.6,
+    "bytes": 58268
+  },
+  "/audio/is/practice/fvccww.mp3": {
+    "kind": "practice",
+    "title": "Food words",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 3.7,
+    "bytes": 22988
+  },
+  "/audio/is/practice/ghq6fm.mp3": {
+    "kind": "practice",
+    "title": "Hvað heitir þú?",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 5.7,
+    "bytes": 35084
+  },
+  "/audio/is/practice/h9vtyw.mp3": {
+    "kind": "practice",
+    "title": "Fyrirmæli á vinnustað",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 17.2,
+    "bytes": 104060
+  },
+  "/audio/is/practice/hayr7f.mp3": {
+    "kind": "practice",
+    "title": "Skilaboð frá tannlækni",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 17.1,
+    "bytes": 103340
+  },
+  "/audio/is/practice/hdh8a5.mp3": {
+    "kind": "practice",
+    "title": "Fyrirlestur um lýðræðissögu Íslands",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 30.3,
+    "bytes": 182396
+  },
+  "/audio/is/practice/j9do23.mp3": {
+    "kind": "practice",
+    "title": "At the pharmacy",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 11.7,
+    "bytes": 70652
+  },
+  "/audio/is/practice/jmd5uu.mp3": {
+    "kind": "practice",
+    "title": "Kynning á námsleiðum",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 26.2,
+    "bytes": 157628
+  },
+  "/audio/is/practice/l3com0.mp3": {
+    "kind": "practice",
+    "title": "Housing market report",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 34.6,
+    "bytes": 208316
+  },
+  "/audio/is/practice/l96i5y.mp3": {
+    "kind": "practice",
+    "title": "Weekend trip",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 9.7,
+    "bytes": 58700
+  },
+  "/audio/is/practice/lssnfi.mp3": {
+    "kind": "practice",
+    "title": "Í búðinni",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 7.7,
+    "bytes": 46748
+  },
+  "/audio/is/practice/ltcugs.mp3": {
+    "kind": "mock",
+    "title": "IS-HL-MB-3",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 21.9,
+    "bytes": 132284
+  },
+  "/audio/is/practice/m3cg5r.mp3": {
+    "kind": "mock",
+    "title": "IS-HL-MB-2",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 17.6,
+    "bytes": 106076
+  },
+  "/audio/is/practice/mdc1uq.mp3": {
+    "kind": "mock",
+    "title": "IS-HL-MB-1",
+    "voices": [
+      "is-IS-GudrunNeural",
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 7,
+    "rate": -8,
+    "durationSec": 32.9,
+    "bytes": 198092
+  },
+  "/audio/is/practice/p92b9b.mp3": {
+    "kind": "practice",
+    "title": "Research funding talk",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 33.4,
+    "bytes": 200972
+  },
+  "/audio/is/practice/pb87mb.mp3": {
+    "kind": "practice",
+    "title": "Skilaboð frá Elínu",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 9.7,
+    "bytes": 58556
+  },
+  "/audio/is/practice/qry1nt.mp3": {
+    "kind": "practice",
+    "title": "At the shop",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 3.8,
+    "bytes": 23708
+  },
+  "/audio/is/practice/rz595h.mp3": {
+    "kind": "practice",
+    "title": "Hvað ætla þau að gera?",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 9.5,
+    "bytes": 57836
+  },
+  "/audio/is/practice/tikb09.mp3": {
+    "kind": "practice",
+    "title": "Bus announcement",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 13.5,
+    "bytes": 81452
+  },
+  "/audio/is/practice/tlnbfw.mp3": {
+    "kind": "practice",
+    "title": "Veðurspá í útvarpi",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 14.3,
+    "bytes": 86348
+  },
+  "/audio/is/practice/uhg7u1.mp3": {
+    "kind": "practice",
+    "title": "Weather warning",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 17.2,
+    "bytes": 103916
+  },
+  "/audio/is/practice/v9qomw.mp3": {
+    "kind": "practice",
+    "title": "Störf fjölskyldunnar",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 14.4,
+    "bytes": 87068
+  },
+  "/audio/is/practice/vjso9z.mp3": {
+    "kind": "practice",
+    "title": "Erindi um íslenska handritamenningu",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 25.1,
+    "bytes": 151004
+  },
+  "/audio/is/practice/wto7h8.mp3": {
+    "kind": "practice",
+    "title": "Days of the week",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -12,
+    "durationSec": 4.7,
+    "bytes": 28604
+  },
+  "/audio/is/practice/y88hqi.mp3": {
+    "kind": "practice",
+    "title": "Viðtal við sjávarútvegsfræðing",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 29.7,
+    "bytes": 178508
+  },
+  "/audio/is/practice/yhnssz.mp3": {
+    "kind": "practice",
+    "title": "Lecture: sleep habits",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 17.1,
+    "bytes": 103484
+  },
+  "/audio/is/practice/ypxzh.mp3": {
+    "kind": "practice",
+    "title": "Erindi um íslenska tungu og tæknina",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 30.9,
+    "bytes": 186140
+  },
+  "/audio/is/practice/yxkzc3.mp3": {
+    "kind": "practice",
+    "title": "A phone call",
+    "voices": [
+      "is-IS-GunnarNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 8.0,
+    "bytes": 48764
+  },
+  "/audio/is/practice/zz0sea.mp3": {
+    "kind": "practice",
+    "title": "Skilaboð frá tannlækni",
+    "voices": [
+      "is-IS-GudrunNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 17.5,
+    "bytes": 105500
+  }
+}

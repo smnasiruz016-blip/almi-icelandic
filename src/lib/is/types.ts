@@ -47,6 +47,15 @@ export const PRODUCTIVE_TASK_TYPES: IcelandicTaskType[] = [
   "SPEAKING_PROMPT",
 ];
 
+/** RR-446: 8 TRUE_FALSE items carry no `options` (only the statement); their prompt says "true (Rétt) or false
+ *  (Rangt)" and every key agrees with Rétt = 0, Rangt = 1 (checked by hand against each text). They used to crash
+ *  practice (undefined.map). This is a display default only: the stored content is unchanged. */
+export const TRUE_FALSE_DEFAULT_OPTIONS = ["Rétt", "Rangt"] as const;
+export function optionsOf(taskType: IcelandicTaskType, payload: { options?: string[] } | null | undefined): string[] {
+  if (Array.isArray(payload?.options)) return payload.options;
+  return taskType === "TRUE_FALSE" ? [...TRUE_FALSE_DEFAULT_OPTIONS] : [];
+}
+
 export function isObjectiveTask(t: IcelandicTaskType): boolean {
   return OBJECTIVE_TASK_TYPES.includes(t);
 }

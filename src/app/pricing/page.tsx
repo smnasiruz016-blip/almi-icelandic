@@ -8,12 +8,12 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiIcelandic Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and speaking, full-length practice, and honest readiness estimates for Ríkisborgarapróf, the University of Iceland entrance exam and the CEFR levels.",
+    "AlmiIcelandic Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and typed speaking answers, timed mocks, and honest readiness estimates for Ríkisborgarapróf, the University of Iceland entrance exam and the CEFR levels.",
 };
 
 const FEATURES = [
-  "Honest AI feedback on writing and speaking",
-  "Full-length timed mock across all skills, in exam order",
+  "Honest AI feedback on writing and speaking (speaking answers are typed and graded as text)",
+  "Timed mocks with a countdown: two Ríkisborgarapróf-style practice tests in exam order and a short timed mock for each other exam",
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
   "All three tracks — Ríkisborgarapróf (citizenship, A2), the University of Iceland entrance exam, and CEFR levels A1–C1",
   "100% original material — never copied from official exam papers",
@@ -35,7 +35,7 @@ export default async function PricingPage({
         <div className="text-center">
           <h1 className="text-4xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month.</h1>
           <p className="mt-3 text-base text-almi-text-muted">
-            One subscription. Honest AI feedback and full-length practice. Cancel anytime.
+            One subscription. Honest AI feedback and timed mocks. Cancel anytime.
           </p>
         </div>
 

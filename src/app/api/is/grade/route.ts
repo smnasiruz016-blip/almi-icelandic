@@ -14,6 +14,7 @@ import { prisma } from "@/lib/prisma";
 import { getAnthropicClient, recordCost } from "@/lib/ai/anthropic-client";
 import { MODELS } from "@/lib/ai/models";
 import { getItemById } from "@/lib/is/items";
+import { getMockProductiveById } from "@/lib/is/mocks";
 // ONE prompt assembly, shared with anything that needs to reason about this grader.
 // Rebuilding it elsewhere would prove a grader that does not ship.
 import { buildGradePrompt, parseFeedback } from "@/lib/is/productive-prompt";
@@ -95,7 +96,9 @@ export async function POST(req: Request): Promise<NextResponse> {
   if (!itemId) {
     return NextResponse.json({ ok: false, error: "Missing itemId" }, { status: 400 });
   }
-  const item = getItemById(itemId);
+  // RR-446: a Ríkisborgarapróf mock's Ritun/Tal task is in the mock pack, not the practice bank; it is loaded the same
+  // way (by id, server-side, never from the body) and graded with the same limits.
+  const item = getItemById(itemId) ?? getMockProductiveById(itemId);
   if (!item) {
     return NextResponse.json({ ok: false, error: "Unknown item" }, { status: 404 });
   }

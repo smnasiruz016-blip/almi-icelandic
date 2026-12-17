@@ -56,7 +56,7 @@ export default async function AccountPage({
       )}
       {params.saved && (
         <div className="rounded-xl border border-almi-teal/30 bg-almi-teal/10 px-4 py-3 text-sm text-almi-ink">
-          Saved. Your practice and full mock now run at the exam you chose.
+          Saved. Your practice now runs at the exam you chose.
         </div>
       )}
       {params.needexam && (
@@ -111,7 +111,7 @@ export default async function AccountPage({
           <p className="mt-3 text-sm text-almi-text-muted">
             Reading and Listening practice is free. For your first 48 hours (no card), Writing and
             Speaking are open too, with one AI-scored answer of each. Unlimited AI feedback and the
-            full timed mock unlock for $12/month, cancel anytime.
+            timed mocks unlock for $12/month, cancel anytime.
           </p>
         )}
       </section>
@@ -144,7 +144,7 @@ export default async function AccountPage({
         <h2 className="text-lg font-semibold text-almi-ink">Which exam are you preparing for?</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
           Pick the Ríkisborgarapróf (citizenship, A2), the University of Iceland entrance exam, or a
-          general CEFR level (A1–C1). This sets the default for your practice and full mock. You can
+          general CEFR level (A1–C1). This sets the default for your practice. You can
           change it any time.
         </p>
         <form action={setExam} className="mt-4 flex flex-wrap items-center gap-3">
