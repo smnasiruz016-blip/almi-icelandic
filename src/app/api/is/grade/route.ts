@@ -15,6 +15,7 @@ import { getAnthropicClient, recordCost } from "@/lib/ai/anthropic-client";
 import { MODELS } from "@/lib/ai/models";
 import { getItemById } from "@/lib/is/items";
 import { getMockProductiveById } from "@/lib/is/mocks";
+import { MIN_GRADE_CHARS, gradableLength } from "@/lib/is/word-count";
 // ONE prompt assembly, shared with anything that needs to reason about this grader.
 // Rebuilding it elsewhere would prove a grader that does not ship.
 import { buildGradePrompt, parseFeedback } from "@/lib/is/productive-prompt";
@@ -76,7 +77,8 @@ export async function POST(req: Request): Promise<NextResponse> {
   }
 
   const response = (body.response ?? "").trim();
-  if (response.length < 20) {
+  // RR-458b D2: the floor counts real words only (as almi-danish #22), so "— — — — — — — — — — —" never reaches the AI
+  if (gradableLength(response) < MIN_GRADE_CHARS) {
     return NextResponse.json(
       { ok: false, error: "Write a fuller answer before requesting feedback." },
       { status: 400 },

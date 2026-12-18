@@ -25,7 +25,8 @@
 //  D10 ACCESS   the mock page and its marking route check hasPaidAccess; practice /api/is/submit refuses pack items
 //  D11 TIMES    Hlustun 20, Lestur 25, Ritun 30, Tal 10 (practice timing); every HÍ/CEFR part has its own minutes
 //  D12 CLOCK    the runner shows a countdown (role="timer"), ends a part when it reaches 0, and the last part's end
-//               submits the mock; the mock route is posted once, with the whole form
+//               submits the mock; the mock route is posted once, with the whole form (RR-458: through the pure clock in
+//               lib/is/mock-clock.ts, whose behaviour gate rr458-mock-clock drives step by step)
 //  D13 RESULT   raw results per part ("x of N"); "on track for a pass" / "not yet" only against the stated practice line,
 //               never a grade and never "you passed"
 //  D14 AI       writing/speaking answers go to the existing AI grader (gradeProductive → /api/is/grade), which loads a
@@ -241,7 +242,11 @@ function check(w: World): string[] {
       if (sent.includes(key)) f.push(`D9 NO LEAK   ${it.title}: the mock page would send ${key}`);
   }
   // D10
-  if (!/hasPaidAccess\(user\)/.test(fileOf(w, FORM_PAGE)?.[1] ?? "")) f.push("D10 ACCESS   the mock page does not check hasPaidAccess");
+  // RR-458: the page asks mockAccess(user) (lib/is/mock-access.ts, which is hasPaidAccess) and runs the mock only when "open"
+  const pageCode = code(fileOf(w, FORM_PAGE)?.[1] ?? "");
+  const accessCode = code(fileOf(w, "src/lib/is/mock-access.ts")?.[1] ?? "");
+  if (!/mockAccess\(user\)/.test(pageCode) || !/access === "open" \? \(\s*<MockFormRunner/.test(pageCode) || !/return hasPaidAccess\(user\) \? "open" : "subscription-needed"/.test(accessCode))
+    f.push("D10 ACCESS   the mock page does not check hasPaidAccess");
   const route = w.files.get("src/app/api/is/mock/submit/route.ts") ?? "";
   if (!/hasPaidAccess\(user\)/.test(route)) f.push("D10 ACCESS   /api/is/mock/submit does not check hasPaidAccess");
   const ga = w.files.get("src/lib/is/grade-attempt.ts") ?? "";
@@ -255,9 +260,13 @@ function check(w: World): string[] {
   if (!/seconds:\s*s\.minutes\s*\*\s*60\b/.test(rc)) f.push("D11 TIMES    a part's clock is not its minutes");
   // D12
   if (!/role="timer"/.test(rc)) f.push("D12 CLOCK    the runner shows no countdown (role=\"timer\")");
-  if (!/now\s*>=\s*endsAt\)\s*endStep\(\)/.test(rc)) f.push("D12 CLOCK    the part does not end on its own when the clock reaches 0");
-  if (!/if \(last\) \{\s*void finish\(\);/.test(rc)) f.push("D12 CLOCK    ending the last part does not submit the mock");
-  if ((rc.match(/fetch\("\/api\/is\/mock\/submit"/g) ?? []).length !== 1 || !/form:\s*form\.slug,\s*answers:\s*answersRef\.current/.test(rc)) f.push("D12 CLOCK    the mock is not posted once with the whole form");
+  // RR-458: the clock is the pure machine in lib/is/mock-clock.ts (driven step by step by gate rr458-mock-clock); here the
+  // runner must use it, move on after "Time is up", and mark the mock when the last part closes
+  const clk = code(fileOf(w, "src/lib/is/mock-clock.ts")?.[1] ?? "");
+  if (!/useReducer\(reducer,/.test(rc) || !/makeReducer\(steps\)/.test(rc) || !/a\.now >= s\.endsAt \? \{ \.\.\.s, now: a\.now, phase: "timeup" \}/.test(clk) || !/phase !== "timeup"[^\n]*\n[^\n]*dispatch\(\{ t: "end-part"/.test(rc))
+    f.push("D12 CLOCK    the part does not end on its own when the clock reaches 0");
+  if (!/s\.idx >= last\s*\?\s*\{ \.\.\.s, phase: "marking"/.test(clk) || !/phase === "marking" && !startState\) void finish\(\)/.test(rc)) f.push("D12 CLOCK    ending the last part does not submit the mock");
+  if ((rc.match(/fetch\("\/api\/is\/mock\/submit"/g) ?? []).length !== 1 || !/form:\s*form\.slug,\s*answers:\s*stRef\.current\.answers/.test(rc)) f.push("D12 CLOCK    the mock is not posted once with the whole form");
   // D13
   if (!/\{right\} of \{ms\.length\}/.test(review)) f.push("D13 RESULT   the review does not show \"x of N\" per part");
   if (!/form\.practiceLine && ms\.length \? <OnTrack yes=\{right >= Math\.ceil\(ms\.length \* PRACTICE_LINE\.objectiveShare\)\}/.test(review)) f.push("D13 RESULT   an objective part is not worded against the practice line");
@@ -353,9 +362,10 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   minutes: ["D11", (w) => { w.forms[0].sections[0].minutes = 30; }],
   "part-clock": ["D11", (w) => patch(w, RUNNER, (s) => s.replace("seconds: s.minutes * 60", "seconds: 600"))],
   "no-timer": ["D12", (w) => patch(w, RUNNER, (s) => s.replace('role="timer"', 'role="status"'))],
-  "no-auto-end": ["D12", (w) => patch(w, RUNNER, (s) => s.replace("now >= endsAt) endStep()", "now >= endsAt) setNow(0)"))],
-  "no-auto-submit": ["D12", (w) => patch(w, RUNNER, (s) => s.replace("if (last) {\n      void finish();", "if (last) {\n      setPhase(\"intro\");"))],
-  "per-item-post": ["D12", (w) => patch(w, RUNNER, (s) => s.replace("body: JSON.stringify({ form: form.slug, answers: answersRef.current })", "body: JSON.stringify({ itemId: items[0].id })"))],
+  "no-auto-end": ["D12", (w) => patch(w, "src/lib/is/mock-clock.ts", (s) => s.replace('a.now >= s.endsAt ? { ...s, now: a.now, phase: "timeup" }', 'false ? { ...s, now: a.now, phase: "timeup" }'))],
+  "no-auto-submit": ["D12", (w) => patch(w, RUNNER, (s) => s.replace('phase === "marking" && !startState) void finish()', 'phase === "marking" && !startState) void 0'))],
+  "per-item-post": ["D12", (w) => patch(w, RUNNER, (s) => s.replace("body: JSON.stringify({ form: form.slug, answers: stRef.current.answers })", "body: JSON.stringify({ itemId: items[0].id })"))],
+  "page-door": ["D10", (w) => patch(w, FORM_PAGE, (s) => s.replace('access === "open" ? (', 'true ? ('))],
   verdict: ["D13", (w) => patch(w, RUNNER, (s) => s.replace("your raw results</p>", "your raw results</p><p>{marks.length > 20 ? \"You passed\" : \"You failed\"}</p>"))],
   "no-line": ["D13", (w) => patch(w, RUNNER, (s) => s.replace("right >= Math.ceil(ms.length * PRACTICE_LINE.objectiveShare)", "right >= 1"))],
   "pass-word": ["D13", (w) => patch(w, RUNNER, (s) => s.replace('"on track for a pass" : "not yet"', '"PASS" : "FAIL"'))],

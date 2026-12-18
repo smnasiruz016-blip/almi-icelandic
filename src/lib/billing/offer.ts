@@ -10,6 +10,8 @@
  * scripts/gates/offer-48h.mjs holds this file, the checkout and every customer-facing line to it (RED if any drifts).
  */
 export const TASTE_HOURS = 48;
+/** RR-458 · the one price, as the offer line says it (the mock's "subscription needed" card quotes this constant). */
+export const PRICE_MONTHLY = "$12/month";
 export const OFFER_LINE = "Try free for 48 hours, no card. Then $12/month. Cancel anytime.";
 export const UNLOCK_LABEL = "Unlock for $12/month";
 export const TASTE_OVER_TITLE = "Your free 48 hours are over";

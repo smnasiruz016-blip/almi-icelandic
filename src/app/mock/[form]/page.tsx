@@ -5,7 +5,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
-import { hasPaidAccess } from "@/lib/billing/plans";
+import { mockAccess } from "@/lib/is/mock-access";
+import { MockLockedCard } from "@/components/is/MockLockedCard";
 import { LISTEN_READ_SECONDS, MOCK_FORMS, PRACTICE_LINE, mockFormBySlug, mockItemsOf, toClientItem } from "@/lib/is/mocks";
 import { MockFormRunner } from "@/components/is/MockFormRunner";
 
@@ -24,6 +25,7 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
   const form = mockFormBySlug((await params).form);
   if (!form) notFound();
   const user = await getCurrentUser();
+  const access = mockAccess(user);
   const items = mockItemsOf(form);
   const total = form.sections.reduce((n, s) => n + s.minutes, 0);
   const citizenship = form.practiceLine;
@@ -73,23 +75,11 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
         ) : null}
 
         <div className="mt-8">
-          {!user ? (
-            <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
-              <p className="font-semibold text-almi-ink">Sign in to sit the mock</p>
-              <p className="mt-1 text-sm text-almi-text">The mock tests are part of AlmiIcelandic at $12/month. Cancel anytime.</p>
-              <div className="mt-4 flex flex-wrap gap-3">
-                <Link href="/login" className="rounded-full bg-almi-coral px-5 py-2 font-semibold text-almi-ink">Log in</Link>
-                <Link href="/pricing" className="rounded-full border border-almi-bg-peach px-5 py-2 font-semibold text-almi-ink">See pricing</Link>
-              </div>
-            </div>
-          ) : !hasPaidAccess(user) ? (
-            <div className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
-              <p className="font-semibold text-almi-ink">The mock tests are part of the $12/month plan</p>
-              <p className="mt-1 text-sm text-almi-text">They are not part of the free 48 hours. Unlock them, with every practice skill, for $12/month.</p>
-              <Link href="/pricing" className="mt-4 inline-block rounded-full bg-almi-coral px-5 py-2 font-semibold text-almi-ink">Unlock for $12/month</Link>
-            </div>
-          ) : (
+          {/* RR-458: mockAccess() is the paid-access check, the same one /api/is/mock/submit makes */}
+          {access === "open" ? (
             <MockFormRunner form={form} items={items.map(toClientItem)} readSeconds={LISTEN_READ_SECONDS} />
+          ) : (
+            <MockLockedCard access={access} />
           )}
         </div>
       </main>
