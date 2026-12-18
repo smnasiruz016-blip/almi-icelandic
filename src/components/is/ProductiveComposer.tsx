@@ -20,6 +20,8 @@ import {
   type ProductiveItem,
   type AiFeedback,
 } from "./shared";
+// RR-458b D1/D2: the writing target is in words (BAND_UNIT) and counted with the word rule; the AI floor counts real words.
+import { BAND_UNIT, CITIZENSHIP_WRITING_RULE, MIN_GRADE_CHARS, countWords, isGradable } from "@/lib/is/word-count";
 
 const RATINGS = ["CLEAR", "BORDERLINE", "BELOW"] as const;
 const RATING_LABEL: Record<string, string> = {
@@ -83,7 +85,7 @@ export function ProductiveComposer({
   const d = useMemo(() => readDisplay(item), [item]);
   const writing = isWritingType(item.taskType);
   const isLast = step === items.length - 1;
-  const canGrade = text.trim().length >= 20;
+  const canGrade = isGradable(text);
 
   async function getFeedback() {
     if (aiBusy || saved || !canGrade) return;
@@ -144,8 +146,8 @@ export function ProductiveComposer({
     );
   }
 
-  const charCount = text.trim().length;
-  const inBand = d.charBand ? charCount >= d.charBand.min && charCount <= d.charBand.max : true;
+  const wordCount = countWords(text);
+  const inBand = d.charBand ? wordCount >= d.charBand.min && wordCount <= d.charBand.max : true;
 
   return (
     <div className="space-y-5">
@@ -197,10 +199,11 @@ export function ProductiveComposer({
           <div className="mt-1 flex flex-wrap justify-between gap-2 text-xs">
             {writing && d.charBand ? (
               <span className={inBand ? "text-almi-teal" : "text-almi-text-muted"}>
-                {charCount} characters · target {d.charBand.min}–{d.charBand.max}
+                {wordCount} words · target {d.charBand.min}–{d.charBand.max} {BAND_UNIT}
+                {item.exam === "RIKISBORGARAPROF_A2" ? ` · ${CITIZENSHIP_WRITING_RULE}` : ""}
               </span>
             ) : writing ? (
-              <span className="text-almi-text-muted">{charCount} characters</span>
+              <span className="text-almi-text-muted">{wordCount} words</span>
             ) : (
               <span className="text-almi-text-muted">
                 {d.minSeconds ? `Aim to speak for at least ${d.minSeconds} seconds.` : "Practise aloud from your notes."}{" "}
@@ -241,6 +244,12 @@ export function ProductiveComposer({
         <div className="rounded-xl bg-almi-teal/15 px-4 py-3 text-sm font-semibold text-almi-teal">
           Saved. This is your own practice estimate — an honest self-rating, not an official result.
         </div>
+      )}
+
+      {!saved && !selfRate && text.trim() && !canGrade && (
+        <p className="text-xs text-almi-text-muted">
+          Write a fuller answer to get AI feedback: at least {MIN_GRADE_CHARS} characters of real words (dashes and dots do not count).
+        </p>
       )}
 
       <div className="flex flex-wrap gap-3">
