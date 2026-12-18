@@ -21,6 +21,7 @@ import { PRACTICE_LINE } from "@/lib/is/mock-shared";
 import type { PlayState } from "@/lib/is/play-once";
 import { PlayOnceFragment } from "./PlayOnceFragment";
 import { gradeProductive, type AiFeedback } from "./shared";
+import { countWords } from "@/lib/is/word-count";
 
 type Phase = "intro" | "running" | "marking" | "done";
 type AiResult = { status: "graded"; feedback: AiFeedback } | { status: "unavailable" } | { status: "error"; message: string } | { status: "short" } | { status: "empty" };
@@ -238,7 +239,7 @@ function countOf(list: MockClientItem[]): string {
   return q ? `${q} questions` : `${t} tasks`;
 }
 
-const words = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
+const words = countWords; // RR-456: a word must contain a letter or a digit
 
 function ProductiveTask({ it, text, disabled, onText }: { it: MockClientItem; text: string; disabled: boolean; onText: (t: string) => void }) {
   const speaking = it.skill === "SPEAKING";
