@@ -81,7 +81,7 @@ export async function createCheckoutSession(input: {
     customer: customerId,
     line_items: [{ price: input.priceId, quantity: 1 }],
     subscription_data: {
-      ...trialForNewCheckout(), // RR-397: a new checkout charges $12 now, then monthly
+      ...trialForNewCheckout(), // RR-397: a new checkout charges $15 now, then monthly
       metadata: { userId: input.userId, plan: planLabel, product: "almi-icelandic" },
     },
     metadata: { userId: input.userId, plan: planLabel, product: "almi-icelandic" },

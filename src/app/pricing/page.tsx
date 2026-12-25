@@ -8,7 +8,7 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiIcelandic Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and typed speaking answers, timed mocks, and honest readiness estimates for Ríkisborgarapróf, the University of Iceland entrance exam and the CEFR levels.",
+    "AlmiIcelandic Pro — try free for 48 hours, no card. Then $15/month. Cancel anytime. Honest AI feedback on writing and typed speaking answers, timed mocks, and honest readiness estimates for Ríkisborgarapróf, the University of Iceland entrance exam and the CEFR levels.",
 };
 
 const FEATURES = [
@@ -33,7 +33,7 @@ export default async function PricingPage({
     <div className="flex flex-1 flex-col bg-almi-bg">
       <main className="mx-auto w-full max-w-5xl flex-1 px-6 py-12">
         <div className="text-center">
-          <h1 className="text-4xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month.</h1>
+          <h1 className="text-4xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $15/month.</h1>
           <p className="mt-3 text-base text-almi-text-muted">
             One subscription. Honest AI feedback and timed mocks. Cancel anytime.
           </p>
@@ -54,7 +54,7 @@ export default async function PricingPage({
         <div className="mx-auto mt-10 grid max-w-md gap-6">
           <PlanCard
             name="Pro"
-            price="$12"
+            price="$15"
             period="/month"
             blurb="One subscription. Cancel anytime."
             features={FEATURES}
@@ -66,7 +66,7 @@ export default async function PricingPage({
         </div>
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
-          No card for the free 48 hours. When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
+          No card for the free 48 hours. When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.
         </p>
       </main>
     </div>

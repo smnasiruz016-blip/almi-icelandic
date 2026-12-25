@@ -224,7 +224,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "no-resume": ["C6", (w) => wrap(w, (r) => (s: Any, a: Any) => (a.t === "found" ? s : r(s, a)))],
   "no-result": ["C7", (w) => { w.grade = (f, a) => ({ ...mocks.gradeMockObjective(f, a), marks: [] }); }],
   "free-gets-runner": ["C8", (w) => { const a = w.access!; w.access = (u) => (u ? "open" : a(u)); }],
-  "price-drift": ["C8", (w) => { const c = w.card!; w.card = (a) => c(a).replace(/\$12\/month/g, "$10/month"); }],
+  "price-drift": ["C8", (w) => { const c = w.card!; w.card = (a) => c(a).replace(/\$15\/month/g, "$10/month"); }],
   "no-access-check": ["C8", (w) => { w.access = null; }],
 };
 
