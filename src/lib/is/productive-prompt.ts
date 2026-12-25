@@ -85,7 +85,7 @@ export function buildGradePrompt(
   const system = [
     `You are an experienced Icelandic-language examiner for ${examName}.`,
     levelInstruction(cefr ?? undefined),
-    `You give an HONEST practice readiness estimate against the task's own criteria — this is a study aid, never an official Directorate of Education or Ministry of Justice result, and you never claim otherwise.`,
+    `You give an HONEST practice readiness estimate against the task's own criteria — this is a study aid, never an official University of Iceland or Ministry of Justice result, and you never claim otherwise.`,
     isSpeaking
       ? `This is a SPEAKING task; the learner has typed the answer they would say aloud, so judge content, structure, range and appropriacy, not pronunciation.`
       : `This is a WRITING task; judge task fulfilment, coherence, range and accuracy at ${levelPhrase}.`,

@@ -30,7 +30,7 @@ const PROMISES = [
   {
     title: "Honest readiness, not a fake score",
     detail:
-      "Objective Reading and Listening are auto-marked to a clear readiness band. Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text). We never invent an official Directorate of Education or Ministry result.",
+      "Objective Reading and Listening are auto-marked to a clear readiness band. Writing and Speaking get AI feedback labelled an estimate (speaking answers are typed and graded as text). We never invent an official University of Iceland or Ministry result.",
   },
   {
     title: "100% original material",
@@ -47,7 +47,7 @@ const PROMISES = [
 const PRICING_LINES = [
   "Full access to Writing & Speaking AI-evaluation modules across all three tracks (speaking answers are typed and graded as text)",
   "Free, unlimited auto-marked Reading and Listening practice",
-  "AI analysis modelled on the real task formats and criteria — always an estimate, never an official Directorate of Education result",
+  "AI analysis modelled on the real task formats and criteria — always an estimate, never an official University of Iceland result",
   "Timed mocks with a countdown: two Ríkisborgarapróf-style practice tests (Hlustun, Lestur, Ritun, Tal) with model answers, and a short timed mock for each other exam",
   "Flat $15/month with one-click cancellation inside your account",
 ] as const;
@@ -55,7 +55,7 @@ const PRICING_LINES = [
 const FAQ = [
   {
     q: "Which Icelandic exams does AlmiIcelandic cover?",
-    a: "Three tracks. Ríkisborgarapróf: the Icelandic-language test for citizenship, at A2, across Reading, Listening, Writing and Speaking — overseen by the Ministry of Justice and delivered by the Directorate of Education and School Services (Miðstöð menntunar og skólaþjónustu). The University of Iceland (Háskóli Íslands) Icelandic entrance exam, for admission to Icelandic-taught programmes. And the general CEFR ladder, A1 to C1, for self-study. You pick your exam in your account, and your practice and timed mocks run for it.",
+    a: "Three tracks. Ríkisborgarapróf: the Icelandic-language test for citizenship, at A2, across Reading, Listening, Writing and Speaking — overseen by the Ministry of Justice and run by the University of Iceland (Háskóli Íslands). The University of Iceland's own Icelandic entrance exam, for admission to Icelandic-taught programmes. And the general CEFR ladder, A1 to C1, for self-study. You pick your exam in your account, and your practice and timed mocks run for it.",
   },
   {
     q: "Is Ríkisborgarapróf what I need for Icelandic citizenship?",
@@ -71,7 +71,7 @@ const FAQ = [
   },
   {
     q: "Is the practice copied from a real exam?",
-    a: "No. Every text, audio transcript, writing task and speaking prompt is original, written from scratch to mirror the real task types. We never copy or reproduce official Directorate of Education or Ministry material.",
+    a: "No. Every text, audio transcript, writing task and speaking prompt is original, written from scratch to mirror the real task types. We never copy or reproduce official University of Iceland or Ministry material.",
   },
   {
     q: "How much does AlmiIcelandic cost?",
@@ -177,8 +177,8 @@ export default function Home() {
           <h2 className="text-center text-3xl font-semibold text-almi-ink">An honest estimate, not a fake score</h2>
           <p className="mt-5 text-base text-almi-text">
             The real exams are set and marked by their official bodies — the Ministry of Justice and the
-            Directorate of Education and School Services for Ríkisborgarapróf, and the University of Iceland for
-            its entrance exam — so anyone promising you a precise official result from practice is guessing.
+            University of Iceland for Ríkisborgarapróf, and the University of Iceland for its own
+            entrance exam — so anyone promising you a precise official result from practice is guessing.
             AlmiIcelandic does the honest thing instead: we estimate your readiness from your practice and show
             it plainly — a per-skill band (Clear or Borderline) against each exam's real criteria.
           </p>
@@ -199,8 +199,8 @@ export default function Home() {
           <h2 className="mt-4 text-3xl font-semibold text-almi-ink">Ríkisborgarapróf — the A2 test for citizenship. Start here.</h2>
           <p className="mt-4 text-base text-almi-text">
             Passing Ríkisborgarapróf, the Icelandic-language test at A2, is the language requirement for
-            Icelandic citizenship — overseen by the Ministry of Justice and delivered by the Directorate of
-            Education and School Services. Practise the four skills and get an honest read on whether you're
+            Icelandic citizenship — overseen by the Ministry of Justice and run by the University of
+            Iceland (Háskóli Íslands). Practise the four skills and get an honest read on whether you're
             ready. There are also residency and other conditions, and rules change, so always confirm the
             current requirement with Útlendingastofnun (the Directorate of Immigration). We help you prepare
             fairly — never to shortcut the process.

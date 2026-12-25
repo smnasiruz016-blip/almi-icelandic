@@ -114,7 +114,7 @@ export function PracticeRunner({
         )}
         <p className="text-xs text-almi-text-muted">
           This is a practice estimate against the level&apos;s criteria, not an official
-          Directorate of Education result.
+          University of Iceland result.
         </p>
         <button
           type="button"

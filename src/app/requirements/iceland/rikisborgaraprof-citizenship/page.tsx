@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: "What Icelandic level do I need for citizenship?",
-    a: "The language requirement for Icelandic citizenship is Ríkisborgarapróf, an Icelandic-language test set at CEFR A2 across Reading, Listening, Writing and Speaking. The exam is overseen by the Ministry of Justice and delivered by the Directorate of Education and School Services (Miðstöð menntunar og skólaþjónustu). Passing it demonstrates the language proof — the rest of the application is decided separately.",
+    a: "The language requirement for Icelandic citizenship is Ríkisborgarapróf, an Icelandic-language test set at CEFR A2 across Reading, Listening, Writing and Speaking. The exam is overseen by the Ministry of Justice and run by the University of Iceland (Háskóli Íslands). Passing it demonstrates the language proof — the rest of the application is decided separately.",
   },
   {
     q: "Is passing Ríkisborgarapróf enough for citizenship?",
@@ -37,7 +37,7 @@ const FAQ = [
   },
   {
     q: "How does AlmiIcelandic help?",
-    a: "AlmiIcelandic is honest practice, not the official exam. You practise the four language skills (Reading, Listening, Writing, Speaking) at A2 and get a per-skill readiness band (Clear or Borderline) against the real task criteria — an estimate to guide your prep, never an official Directorate of Education or Ministry of Justice result.",
+    a: "AlmiIcelandic is honest practice, not the official exam. You practise the four language skills (Reading, Listening, Writing, Speaking) at A2 and get a per-skill readiness band (Clear or Borderline) against the real task criteria — an estimate to guide your prep, never an official University of Iceland or Ministry of Justice result.",
   },
 ] as const;
 
@@ -79,7 +79,7 @@ export default function Page() {
           <p className="mt-3 text-base text-almi-text">
             The Icelandic-language requirement for citizenship is <strong>Ríkisborgarapróf</strong>, a test set at CEFR{" "}
             <strong>A2</strong> across Reading, Listening, Writing and Speaking. It is overseen by the Ministry of Justice
-            and delivered by the Directorate of Education and School Services (<em>Miðstöð menntunar og skólaþjónustu</em>).
+            and run by the University of Iceland (<em>Háskóli Íslands</em>).
             Here&apos;s an honest read on what it covers, and how to prepare for it fairly.
           </p>
         </header>
@@ -92,6 +92,12 @@ export default function Page() {
           <p className="text-xs text-almi-text-muted">
             All four skills are assessed at A2. This is general information about the language requirement, not advice
             about your citizenship application.
+          </p>
+          <p className="text-xs text-almi-text-muted">
+            Who runs the test:{" "}
+            <a href="https://stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-11-16-samid-vid-haskola-islands-um-islenskuprof-vegna-umsokna-um-rikisborgararett/" target="_blank" rel="noopener noreferrer" className="text-almi-coral-text underline">Ministry of Justice, 16 November 2026</a>{" "}and{" "}
+            <a href="https://island.is/s/midstod-menntunar-og-skolathjonustu/islenskuprof-vegna-rikisborgararettar" target="_blank" rel="noopener noreferrer" className="text-almi-coral-text underline">island.is, the test page</a>
+            . Checked on 25 December 2026.
           </p>
         </section>
 
@@ -112,7 +118,7 @@ export default function Page() {
             Preparation has the same shape whichever your circumstances: get comfortable with the four language skills —
             Reading (Lestur), Listening (Hlustun), Writing (Ritun) and Speaking (Tal) — at A2. AlmiIcelandic lets you
             practise all of them and shows an honest per-skill readiness band (Clear or Borderline) against the real task
-            criteria — an estimate to guide your prep, never an official Directorate of Education or Ministry of Justice
+            criteria — an estimate to guide your prep, never an official University of Iceland or Ministry of Justice
             result. We help you prepare fairly; we don&apos;t claim to shortcut the process.
           </p>
         </section>
