@@ -48,8 +48,8 @@ export default function IcelandicExamsHub() {
         </h1>
         <p className="mt-3 max-w-2xl text-base text-almi-text">
           The three routes to Icelandic for citizenship, study and everyday proficiency: the
-          Ríkisborgarapróf (overseen by the Ministry of Justice, delivered by the Directorate of
-          Education and School Services), the University of Iceland entrance exam, and the general
+          Ríkisborgarapróf (overseen by the Ministry of Justice, run by the University of
+          Iceland), the University of Iceland entrance exam, and the general
           CEFR ladder. Each tests Reading, Listening, Writing and Speaking. Pick a level for an honest
           readiness estimate — never a fabricated official result.
         </p>

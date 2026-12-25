@@ -62,9 +62,9 @@ const CEFR_B2 = CEFR_EXAMS.find((e) => e.exam === "CEFR_B2")!;        // Iceland
 
 // Shared honest fragments -----------------------------------------------------
 const READINESS_LINE =
-  "AlmiIcelandic gives you an honest readiness estimate — a per-skill band (Clear or Borderline) against each exam's real criteria — never an invented official Directorate of Education or Ministry result.";
+  "AlmiIcelandic gives you an honest readiness estimate — a per-skill band (Clear or Borderline) against each exam's real criteria — never an invented official University of Iceland or Ministry result.";
 const CITIZENSHIP_HEDGE =
-  "Passing Ríkisborgarapróf, the Icelandic-language test at A2, is the language requirement for Icelandic citizenship — it is overseen by the Ministry of Justice and delivered by the Directorate of Education and School Services (Miðstöð menntunar og skólaþjónustu). There are also residency and other conditions for naturalisation, and the rules change, so we don't state a fixed number of years or a fixed step — always confirm the current requirement with Útlendingastofnun (the Directorate of Immigration). We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
+  "Passing Ríkisborgarapróf, the Icelandic-language test at A2, is the language requirement for Icelandic citizenship — it is overseen by the Ministry of Justice and run by the University of Iceland (Háskóli Íslands). There are also residency and other conditions for naturalisation, and the rules change, so we don't state a fixed number of years or a fixed step — always confirm the current requirement with Útlendingastofnun (the Directorate of Immigration). We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
 const MISSION_LINE =
   "25% of AlmiIcelandic proceeds fund the Shamool Foundation's social mission.";
 const CTA_LINE =
@@ -254,7 +254,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
   const path = `/exams/${exam.slug}`;
   const isCitizenship = exam.track === "CITIZENSHIP";
   const isUniversity = exam.track === "UNIVERSITY";
-  const citizenshipLine = ` It is the Icelandic-language test for citizenship, at A2, overseen by the Ministry of Justice and delivered by the Directorate of Education and School Services (Miðstöð menntunar og skólaþjónustu), covering Reading, Listening, Writing and Speaking.`;
+  const citizenshipLine = ` It is the Icelandic-language test for citizenship, at A2, overseen by the Ministry of Justice and run by the University of Iceland (Háskóli Íslands), covering Reading, Listening, Writing and Speaking.`;
   const universityLine = ` It is the University of Iceland (Háskóli Íslands) Icelandic entrance route for admission to Icelandic-taught programmes, assessing the four language skills at a higher level.`;
   const cefrLine = ` It sits on the general CEFR ladder and assesses Reading (Lestur), Listening (Hlustun), Writing (Ritun) and Speaking (Tal).`;
   const trackLine = isCitizenship ? citizenshipLine : isUniversity ? universityLine : cefrLine;

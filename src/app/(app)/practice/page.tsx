@@ -2,7 +2,7 @@
 // A2), University (University of Iceland entrance exam) and General Icelandic
 // (CEFR A1–C1). Each card routes to /practice/<slug>. Reading + Listening are
 // free to taste; Writing, Speaking and the timed mock are Pro. Every readout is a
-// practice estimate — never an official Directorate of Education or Ministry of
+// practice estimate — never an official University of Iceland or Ministry of
 // Justice result.
 
 import Link from "next/link";
@@ -50,7 +50,7 @@ export default async function PracticePage() {
         <p className="mt-2 max-w-2xl text-sm text-almi-text">
           Reading and Listening are auto-marked and free to practise. Writing and Speaking are graded
           with honest AI-style feedback against the level&apos;s criteria (speaking answers are typed and graded as text). Every readout is a practice
-          estimate — never an official Directorate of Education or Ministry of Justice result.
+          estimate — never an official University of Iceland or Ministry of Justice result.
         </p>
       </header>
 
@@ -58,8 +58,8 @@ export default async function PracticePage() {
         <h2 className="text-lg font-semibold text-almi-ink">Citizenship — Ríkisborgarapróf (A2)</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
           The Icelandic language test for citizenship: A2 across Reading, Listening, Writing and
-          Speaking. Overseen by the Ministry of Justice and delivered by the Directorate of Education
-          and School Services (Miðstöð menntunar og skólaþjónustu). Passing is the language
+          Speaking. Overseen by the Ministry of Justice and run by the University of Iceland
+          (Háskóli Íslands). Passing is the language
           requirement — confirm the current residency requirement with Útlendingastofnun.
         </p>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
