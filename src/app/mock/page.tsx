@@ -19,7 +19,7 @@ export default function MockListPage() {
         <p className="mt-3 text-sm text-almi-text">
           Timed mocks with a visible countdown; when it reaches zero your answers are submitted. Listening clips play once.
           Speaking answers are typed and graded as text. At the end you see your raw result with the right answers. All
-          material is original AlmiIcelandic content. The mocks are part of the $12/month plan; they are practice tests in the
+          material is original AlmiIcelandic content. The mocks are part of the $15/month plan; they are practice tests in the
           style of the real ones, not real results.
         </p>
         <div className="mt-8 space-y-4">

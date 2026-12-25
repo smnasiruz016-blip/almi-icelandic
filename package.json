@@ -8,7 +8,7 @@
     "dev": "next dev",
     "gate:health": "node scripts/seo/health-gate.mjs",
     "gate:webhook-product": "tsx scripts/gates/webhook-product.test.mts",
-    "build": "node scripts/seo/health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && tsx scripts/items/item-id-collision-gate.mts && tsx scripts/items/answer-distribution-gate.mts && node scripts/seo/countries-axis-gate.mjs && node scripts/seo/uniqueness-gate.mjs && node scripts/items/real-entity-gate.mjs && tsx scripts/items/rule7-gate.mts && tsx scripts/gates/rr446-mock.mts && tsx scripts/gates/rr446-practice.mts && tsx scripts/gates/rr446-render.tsx && tsx scripts/gates/rr456-word-rule.mts && tsx scripts/gates/rr458-mock-clock.mts && tsx scripts/gates/rr458-words.mts && prisma generate && tsx scripts/gates/webhook-product.test.mts && prisma migrate deploy && next build",
+    "build": "node scripts/seo/health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && tsx scripts/items/item-id-collision-gate.mts && tsx scripts/items/answer-distribution-gate.mts && node scripts/seo/countries-axis-gate.mjs && node scripts/seo/uniqueness-gate.mjs && node scripts/items/real-entity-gate.mjs && tsx scripts/items/rule7-gate.mts && tsx scripts/gates/rr446-mock.mts && tsx scripts/gates/rr446-practice.mts && tsx scripts/gates/rr446-render.tsx && tsx scripts/gates/rr456-word-rule.mts && tsx scripts/gates/rr458-mock-clock.mts && tsx scripts/gates/rr458-words.mts && prisma generate && tsx scripts/gates/webhook-product.test.mts && tsx scripts/gates/price-15.mts && prisma migrate deploy && next build",
     "start": "next start",
     "postinstall": "prisma generate",
     "gate:item-id": "tsx scripts/items/item-id-collision-gate.mts",

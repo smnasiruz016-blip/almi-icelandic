@@ -68,7 +68,7 @@ const CITIZENSHIP_HEDGE =
 const MISSION_LINE =
   "25% of AlmiIcelandic proceeds fund the Shamool Foundation's social mission.";
 const CTA_LINE =
-  "Reading and Listening practice is free. Try Writing and Speaking free for 48 hours, no card, with one AI-scored answer of each; unlimited AI feedback and the timed mocks are $12/month after, cancel anytime.";
+  "Reading and Listening practice is free. Try Writing and Speaking free for 48 hours, no card, with one AI-scored answer of each; unlimited AI feedback and the timed mocks are $15/month after, cancel anytime.";
 
 function levelForSubject(subjectSlug: string): ExamMeta {
   // The CEFR ladder is the honest, general practice target for Icelandic-taught
