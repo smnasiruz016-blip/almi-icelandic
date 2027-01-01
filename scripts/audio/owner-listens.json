@@ -3,21 +3,21 @@
  "clips": {
   "y0003": {
    "text": "B",
-   "sha": "7c6ad59ebf6957e4",
+   "sha": "6dced08c24f8ea65",
    "heardBySoftware": "fé",
    "evidence": "written: fé"
   },
   "y0004": {
    "text": "D",
-   "sha": "d1890aac2e9b3ae0",
+   "sha": "1ff23e1a6879b873",
    "heardBySoftware": "fé",
    "evidence": "written: fé"
   },
   "y0005": {
    "text": "Ð",
-   "sha": "7644f4c26f17b148",
-   "heardBySoftware": "það",
-   "evidence": "written: það"
+   "sha": "de206c45c227985d",
+   "heardBySoftware": "ef",
+   "evidence": "written: ef"
   },
   "y0007": {
    "text": "É",
@@ -25,29 +25,17 @@
    "heardBySoftware": "ég",
    "evidence": "written: ég"
   },
-  "y0009": {
-   "text": "G",
-   "sha": "11d5b29bd0f404ef",
-   "heardBySoftware": "í",
-   "evidence": "written: í"
-  },
-  "y0010": {
-   "text": "H",
-   "sha": "32f66c4b5be398bc",
-   "heardBySoftware": "ha",
-   "evidence": "written: ha"
-  },
   "y0011": {
    "text": "I",
    "sha": "cbd502d47d169732",
    "heardBySoftware": "í",
    "evidence": "written: í"
   },
-  "y0013": {
-   "text": "J",
-   "sha": "3309793b043be976",
-   "heardBySoftware": "í",
-   "evidence": "written: í"
+  "y0015": {
+   "text": "L",
+   "sha": "dddda2e9c5f74d5e",
+   "heardBySoftware": "öll",
+   "evidence": "written: öll"
   },
   "y0018": {
    "text": "O",
@@ -55,17 +43,11 @@
    "heardBySoftware": "og",
    "evidence": "written: og"
   },
-  "y0022": {
-   "text": "S",
-   "sha": "b23078e83fd18f9d",
-   "heardBySoftware": "vissir",
-   "evidence": "written: vissir"
-  },
-  "y0023": {
-   "text": "T",
-   "sha": "1e19f6e057e64184",
-   "heardBySoftware": "þig",
-   "evidence": "written: þig"
+  "y0021": {
+   "text": "R",
+   "sha": "d8dad131a2c72543",
+   "heardBySoftware": "erf",
+   "evidence": "written: erf"
   },
   "y0024": {
    "text": "U",
@@ -73,17 +55,23 @@
    "heardBySoftware": "ið",
    "evidence": "written: ið"
   },
-  "y0027": {
-   "text": "X",
-   "sha": "b8b47969cc5433a8",
-   "heardBySoftware": "eins",
-   "evidence": "written: eins"
-  },
   "y0028": {
    "text": "Y",
-   "sha": "0e130bbeb79ab163",
-   "heardBySoftware": "í",
-   "evidence": "written: í"
+   "sha": "f92b9dd23c8b6cfb",
+   "heardBySoftware": "ufsilan",
+   "evidence": "written: ufsilan"
+  },
+  "y0029": {
+   "text": "Ý",
+   "sha": "789b511957974aad",
+   "heardBySoftware": "uppsilon í",
+   "evidence": "written: uppsilon í"
+  },
+  "y0030": {
+   "text": "Þ",
+   "sha": "e7904c1e482d3b69",
+   "heardBySoftware": "þor",
+   "evidence": "written: þor"
   },
   "y0034": {
    "text": "hæ",
@@ -103,6 +91,12 @@
    "heardBySoftware": "níu",
    "evidence": "written: níu; 0.51 s, rendered again 0.49 s; against tíu: clip +10.3, its own recording -5.3; against Nýju: clip +2.3, its own recording +2.2 TOO NEAR"
   },
+  "y0058": {
+   "text": "Hæ! H, Æ.",
+   "sha": "59762ad12af3aff9",
+   "heardBySoftware": "hæ há æ",
+   "evidence": "written: hæ há æ"
+  },
   "y0061": {
    "text": "Fimm, sex, sjö.",
    "sha": "4bf866b91bd34974",
@@ -115,45 +109,45 @@
    "heardBySoftware": "velkomin",
    "evidence": "written: velkomin"
   },
+  "y0080": {
+   "text": "Halló. Hina Qureshi.",
+   "sha": "a4cde389428663fe",
+   "heardBySoftware": "halló hina kúrusi",
+   "evidence": "written: halló hina kúrusi"
+  },
   "y0086": {
    "text": "A, Á, O, Ó, U, Ú.",
-   "sha": "4f204452992d9aac",
+   "sha": "65c0968d57f9b11a",
    "heardBySoftware": "a á og ó ú",
    "evidence": "written: a á og ó ú"
   },
   "y0087": {
    "text": "E, É, Æ, Ö, I, Í.",
-   "sha": "fec5073d9fec4956",
+   "sha": "de49e899bb5075f0",
    "heardBySoftware": "e ég æ öi í",
    "evidence": "written: e ég æ öi í"
   },
   "y0088": {
    "text": "Þ, Ð, D, T, B, P.",
-   "sha": "94b7b5819bf50078",
-   "heardBySoftware": "þurfti til til píu pí",
-   "evidence": "written: þurfti til til píu pí"
+   "sha": "c1ded11e007b7f97",
+   "heardBySoftware": "þorn t t b p",
+   "evidence": "written: þorn t t b p"
   },
   "y0089": {
    "text": "F, V, G, K, H, J.",
-   "sha": "6c0b736a4aef88d8",
-   "heardBySoftware": "þig veki kei",
-   "evidence": "written: þig veki kei"
+   "sha": "c58427d845605ee6",
+   "heardBySoftware": "f vafgi k há joð",
+   "evidence": "written: f vafgi k há joð"
   },
   "y0090": {
    "text": "L, M, S, X, Y, Ý.",
-   "sha": "19d0672e0812e968",
-   "heardBySoftware": "liminn sex í í",
-   "evidence": "written: liminn sex í í"
-  },
-  "y0091": {
-   "text": "Halló! Einar: e, i, enn, a, err.",
-   "sha": "211147a780e60bdd",
-   "heardBySoftware": "halló einar ír",
-   "evidence": "written: halló einar ír"
+   "sha": "6692654ea5f9804d",
+   "heardBySoftware": "lmsx uxilon uxilon í",
+   "evidence": "written: lmsx uxilon uxilon í"
   },
   "y0098": {
    "text": "Gott kvöld! Hlustaðu: A, Á, B.",
-   "sha": "f96942eb8e935c1c",
+   "sha": "64480e419c3723df",
    "heardBySoftware": "gott kvöld hlustaðu á á",
    "evidence": "written: gott kvöld hlustaðu á á"
   },
@@ -193,11 +187,23 @@
    "heardBySoftware": "ekki",
    "evidence": "written: ekki; 0.53 s, rendered again 0.53 s; against drekk: clip +8.0, its own recording -3.2; against Ækki: clip +8.5, its own recording +6.7 TOO NEAR"
   },
+  "y0203": {
+   "text": "Yusuf er fimm ára.",
+   "sha": "cf58eba305d21385",
+   "heardBySoftware": "jú sú fer fimm ára",
+   "evidence": "written: jú sú fer fimm ára"
+  },
+  "y0209": {
+   "text": "Barnið heitir Yusuf.",
+   "sha": "0356a641bdbc9240",
+   "heardBySoftware": "barnið heitir júsúf",
+   "evidence": "written: barnið heitir júsúf; 1.26 s, rendered again 1.25 s; against Barnið heiti Yusuf.: clip +2.5, its own recording +0.9 TOO NEAR"
+  },
   "y0212": {
    "text": "Sonur hennar heitir Yusuf.",
-   "sha": "0eb00d5c4d315052",
-   "heardBySoftware": "sonur hennar heitir ísif",
-   "evidence": "written: sonur hennar heitir ísif"
+   "sha": "b0d50ed8b17c141a",
+   "heardBySoftware": "sonur hennar heitir júsúr",
+   "evidence": "written: sonur hennar heitir júsúr"
   },
   "y0226": {
    "text": "Nei, ekki ennþá. En þú?",
@@ -207,9 +213,9 @@
   },
   "y0227": {
    "text": "Ég á son. Hann heitir Yusuf.",
-   "sha": "e47b7c387d7fb4d0",
-   "heardBySoftware": "ég á son hann heitir ísif",
-   "evidence": "written: ég á son hann heitir ísif"
+   "sha": "6271cbfde8403fc4",
+   "heardBySoftware": "ég á son hann heitir júsúr",
+   "evidence": "written: ég á son hann heitir júsúr"
   },
   "y0231": {
    "text": "Konan mín heitir Rania.",
@@ -217,17 +223,17 @@
    "heardBySoftware": "kona mín heitir rani",
    "evidence": "written: kona mín heitir rani"
   },
+  "y0232": {
+   "text": "Rania og Yusuf. Takk, Khalid!",
+   "sha": "77d69063d937db43",
+   "heardBySoftware": "ranía og júsúf takk kaleit",
+   "evidence": "written: ranía og júsúf takk kaleit"
+  },
   "y1034": {
    "text": "Maðurinn minn er rafvirki. En þú, Khalid?",
    "sha": "728ae6587ea6dbf5",
    "heardBySoftware": "maðurinn minnir afverki en þú kalit",
    "evidence": "written: maðurinn minnir afverki en þú kalit"
-  },
-  "y0285": {
-   "text": "Halló! Hvað heitir þú?",
-   "sha": "ec34c0ae51461415",
-   "heardBySoftware": "halló hvað heitir þú",
-   "evidence": "written: halló hvað heitir þú; 2.21 s, rendered again 2.21 s; against Halló! Hvað heiti þú?: clip +8.3, its own recording +5.6 TOO NEAR; against Hattló. Hvað heiti þú: clip +17.9, its own recording +6.6"
   },
   "y0293": {
    "text": "Ég er rafvirki. Ég vinn hjá fyrirtæki.",
@@ -240,12 +246,6 @@
    "sha": "4cd15d52396227e3",
    "heardBySoftware": "ég bý í reykjavík",
    "evidence": "written: ég bý í reykjavík; 0.98 s, rendered again 0.97 s; against Ég býr í Reykjavík.: clip +5.5, its own recording -4.4; against Ég býi Reykjavík: clip +9.3, its own recording +7.9 TOO NEAR"
-  },
-  "y0301": {
-   "text": "Halló! Hvað heitir þú?",
-   "sha": "c08df426186d78ee",
-   "heardBySoftware": "halló hvað heitir þú",
-   "evidence": "written: halló hvað heitir þú; 2.21 s, rendered again 2.21 s; against Halló! Hvað heiti þú?: clip +8.3, its own recording +5.1 TOO NEAR; against Hadló. Hvað heiti þú: clip +12.9, its own recording +9.7 TOO NEAR"
   },
   "y0306": {
    "text": "morgunn",

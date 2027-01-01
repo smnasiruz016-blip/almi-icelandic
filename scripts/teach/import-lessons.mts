@@ -10,6 +10,7 @@
 //   2. python scripts/audio/render-teach.py
 //   3. python scripts/audio/ear-check.py --keep          then, for what it could not confirm: python scripts/audio/short-clips.py
 //   4. run this again → the bundle is written, only when EVERY clip passed
+import { forVoice } from "../audio/voice-spelling";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { TEACH, TEACH_PITCH, TEACH_RATE, TEACH_VOICES, WORD_RATE, namedUnits, talkVoice } from "../../src/lib/teach/product";
@@ -122,6 +123,8 @@ const clip = (t: Target, where: string, role = "F1", word = false) => {
     if (take.rate) line.rate = take.rate;
     if (take.say) line.say = take.say;
   }
+  // letter names and the words the voice says wrongly: one list for every clip (scripts/audio/voice-spelling.json)
+  const spelled = forVoice(line.say ?? t.text); if (spelled !== t.text) line.say = spelled;
 };
 for (const l of lessons) {
   l.words.forEach((t) => clip(t, `${l.id}.words.${t.id}`, "F1", true)); l.grammar.forEach((g) => g.examples.forEach((t, i) => clip(t, `${l.id}.grammar.${g.id}.examples[${i}]`)));
@@ -149,13 +152,14 @@ const bundle: TeachBundle = { packVersion: man.packVersion, importedAt: new Date
 const bad = [...validateTeach(bundle, TEACH, { needAudio: false }), ...checkDeclared(declared, lessons), ...checkWords(bundle, bundle.declared!), ...checkTested(bundle), ...checkEnglish({ lessons, placement, policy })];
 if (bad.length) { console.error(bad.slice(0, 120).join("\n")); die(`${bad.length} problem(s); nothing was written`); }
 
-const A = join(OUT, "scripts/teach/audio"), renders = opt<Record<string, { file: string; seconds: number }>>(join(A, "renders.json")) ?? {};
+const A = join(OUT, "scripts/teach/audio"), renders = opt<Record<string, { file: string; seconds: number; asked?: Line[] }>>(join(A, "renders.json")) ?? {};
 const ear = opt<{ clips: Record<string, { pass: boolean; sha?: string; lengthOk?: boolean; lines: { text: string; pass: boolean }[] }> }>(join(A, "ear-check.json"));
 // Clips no software check could confirm (a vowel alone gives it nothing to go by): each is named here with its text and its exact file, and waits for the owner's ear.
 const OWN = opt<{ clips: Record<string, { text: string; sha: string }> }>(join(process.cwd(), "scripts/audio/owner-listens.json"))?.clips ?? {};
 if (Object.keys(OWN).length > 110) die("more than 110 clips wait for the owner's ear: render them again instead"); // the job asks for a list of EVERY clip that will not pass; the number is what was left, and may only go down
 for (const { id, lines } of jobs.values()) {
   const r = renders[id], c = ear?.clips[id]; const mine = c && OWN[id]?.sha === c.sha && OWN[id].text === c.lines[0].text && c.lengthOk;
+  if (r?.asked && JSON.stringify(r.asked) !== JSON.stringify(lines)) continue; // recorded before its spelling, speed or voice was changed
   if (r && c && (mine || (c.pass && c.lines[0].pass)) && c.lines.length === 1 && c.lines[0].text === lines[0].text && existsSync(join(OUT, "public/teach/audio", r.file))) bundle.audio[id] = { file: r.file, text: lines[0].text, seconds: r.seconds, earCheck: "PASS" };
 }
 const ready = Object.keys(bundle.audio).length;

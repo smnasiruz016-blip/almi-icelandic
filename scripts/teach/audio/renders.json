@@ -4,14 +4,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "D",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "dé"
    }
   ],
   "file": "y0004.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.51,
+  "seconds": 0.62,
   "pieces": [
    ".audio-pieces/y0004/00.wav"
   ]
@@ -21,7 +22,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "A",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "a"
    }
   ],
   "file": "y0001.mp3",
@@ -38,7 +40,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Á",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "á"
    }
   ],
   "file": "y0002.mp3",
@@ -55,14 +58,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "B",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "bé"
    }
   ],
   "file": "y0003.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.53,
+  "seconds": 0.62,
   "pieces": [
    ".audio-pieces/y0003/00.wav"
   ]
@@ -72,7 +76,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "E",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "e"
    }
   ],
   "file": "y0006.mp3",
@@ -89,14 +94,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "F",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "eff"
    }
   ],
   "file": "y0008.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.43,
+  "seconds": 0.65,
   "pieces": [
    ".audio-pieces/y0008/00.wav"
   ]
@@ -106,7 +112,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "É",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "é"
    }
   ],
   "file": "y0007.mp3",
@@ -123,14 +130,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Ð",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "eð"
    }
   ],
   "file": "y0005.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.44,
+  "seconds": 0.59,
   "pieces": [
    ".audio-pieces/y0005/00.wav"
   ]
@@ -140,14 +148,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "G",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ge"
    }
   ],
   "file": "y0009.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.41,
+  "seconds": 0.58,
   "pieces": [
    ".audio-pieces/y0009/00.wav"
   ]
@@ -157,14 +166,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "H",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "há"
    }
   ],
   "file": "y0010.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.34,
+  "seconds": 0.62,
   "pieces": [
    ".audio-pieces/y0010/00.wav"
   ]
@@ -174,7 +184,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "I",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "i"
    }
   ],
   "file": "y0011.mp3",
@@ -191,7 +202,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Í",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "í"
    }
   ],
   "file": "y0012.mp3",
@@ -208,14 +220,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "K",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ká"
    }
   ],
   "file": "y0014.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.38,
+  "seconds": 0.63,
   "pieces": [
    ".audio-pieces/y0014/00.wav"
   ]
@@ -225,14 +238,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "J",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "joð"
    }
   ],
   "file": "y0013.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.42,
+  "seconds": 0.72,
   "pieces": [
    ".audio-pieces/y0013/00.wav"
   ]
@@ -242,14 +256,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "L",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ell"
    }
   ],
   "file": "y0015.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.45,
+  "seconds": 0.59,
   "pieces": [
    ".audio-pieces/y0015/00.wav"
   ]
@@ -259,14 +274,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "M",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "emm"
    }
   ],
   "file": "y0016.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.47,
+  "seconds": 0.55,
   "pieces": [
    ".audio-pieces/y0016/00.wav"
   ]
@@ -276,14 +292,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "N",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "enn"
    }
   ],
   "file": "y0017.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.37,
+  "seconds": 0.45,
   "pieces": [
    ".audio-pieces/y0017/00.wav"
   ]
@@ -293,7 +310,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "O",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "o"
    }
   ],
   "file": "y0018.mp3",
@@ -310,14 +328,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "P",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "pé"
    }
   ],
   "file": "y0020.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.51,
+  "seconds": 0.63,
   "pieces": [
    ".audio-pieces/y0020/00.wav"
   ]
@@ -327,7 +346,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Ó",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ó"
    }
   ],
   "file": "y0019.mp3",
@@ -344,14 +364,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "R",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "err"
    }
   ],
   "file": "y0021.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.44,
+  "seconds": 0.54,
   "pieces": [
    ".audio-pieces/y0021/00.wav"
   ]
@@ -361,7 +382,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "U",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "u"
    }
   ],
   "file": "y0024.mp3",
@@ -378,14 +400,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "T",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "té"
    }
   ],
   "file": "y0023.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.44,
+  "seconds": 0.61,
   "pieces": [
    ".audio-pieces/y0023/00.wav"
   ]
@@ -395,14 +418,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "S",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ess"
    }
   ],
   "file": "y0022.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.51,
+  "seconds": 0.62,
   "pieces": [
    ".audio-pieces/y0022/00.wav"
   ]
@@ -412,7 +436,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Ú",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ú"
    }
   ],
   "file": "y0025.mp3",
@@ -429,14 +454,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "X",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ex"
    }
   ],
   "file": "y0027.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.48,
+  "seconds": 0.6,
   "pieces": [
    ".audio-pieces/y0027/00.wav"
   ]
@@ -446,14 +472,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Y",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ufsilon"
    }
   ],
   "file": "y0028.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.44,
+  "seconds": 0.8,
   "pieces": [
    ".audio-pieces/y0028/00.wav"
   ]
@@ -463,14 +490,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "V",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "vaff"
    }
   ],
   "file": "y0026.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.57,
+  "seconds": 0.71,
   "pieces": [
    ".audio-pieces/y0026/00.wav"
   ]
@@ -480,14 +508,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Ý",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ufsilon ý"
    }
   ],
   "file": "y0029.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.43,
+  "seconds": 1.07,
   "pieces": [
    ".audio-pieces/y0029/00.wav"
   ]
@@ -497,7 +526,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Æ",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "æ"
    }
   ],
   "file": "y0031.mp3",
@@ -514,7 +544,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Ö",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ö"
    }
   ],
   "file": "y0032.mp3",
@@ -531,14 +562,15 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "Þ",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "þorn"
    }
   ],
   "file": "y0030.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 0.42,
+  "seconds": 0.44,
   "pieces": [
    ".audio-pieces/y0030/00.wav"
   ]
@@ -548,7 +580,8 @@
    {
     "voice": "is-IS-GudrunNeural",
     "text": "halló",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "haló"
    }
   ],
   "file": "y0033.mp3",
@@ -972,14 +1005,15 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "Hæ! H, Æ."
+    "text": "Hæ! H, Æ.",
+    "say": "Hæ! há, æ."
    }
   ],
   "file": "y0058.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 1.98,
+  "seconds": 2.25,
   "pieces": [
    ".audio-pieces/y0058/00.wav"
   ]
@@ -1150,14 +1184,15 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "Halló! Takk."
+    "text": "Halló! Takk.",
+    "say": "Haló! Takk."
    }
   ],
   "file": "y0068.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 2.05,
+  "seconds": 2.06,
   "pieces": [
    ".audio-pieces/y0068/00.wav"
   ]
@@ -1330,14 +1365,15 @@
     "voice": "is-IS-GunnarNeural",
     "text": "Halló!",
     "pitch": "-12Hz",
-    "rate": "-6%"
+    "rate": "-6%",
+    "say": "Haló."
    }
   ],
   "file": "y0079.mp3",
   "voices": [
    "is-IS-GunnarNeural"
   ],
-  "seconds": 0.58,
+  "seconds": 0.55,
   "pieces": [
    ".audio-pieces/y0079/00.wav"
   ]
@@ -1348,14 +1384,15 @@
     "voice": "is-IS-GudrunNeural",
     "text": "Halló. Hina Qureshi.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Haló. Hina Qureshi."
    }
   ],
   "file": "y0080.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 2.32,
+  "seconds": 2.33,
   "pieces": [
    ".audio-pieces/y0080/00.wav"
   ]
@@ -1454,7 +1491,8 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "A, Á, O, Ó, U, Ú."
+    "text": "A, Á, O, Ó, U, Ú.",
+    "say": "a, á, o, ó, u, ú."
    }
   ],
   "file": "y0086.mp3",
@@ -1470,14 +1508,15 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "Þ, Ð, D, T, B, P."
+    "text": "Þ, Ð, D, T, B, P.",
+    "say": "þorn, eð, dé, té, bé, pé."
    }
   ],
   "file": "y0088.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 1.56,
+  "seconds": 2.72,
   "pieces": [
    ".audio-pieces/y0088/00.wav"
   ]
@@ -1486,7 +1525,8 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "E, É, Æ, Ö, I, Í."
+    "text": "E, É, Æ, Ö, I, Í.",
+    "say": "e, é, æ, ö, i, í."
    }
   ],
   "file": "y0087.mp3",
@@ -1502,14 +1542,15 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "F, V, G, K, H, J."
+    "text": "F, V, G, K, H, J.",
+    "say": "eff, vaff, ge, ká, há, joð."
    }
   ],
   "file": "y0089.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 1.55,
+  "seconds": 2.86,
   "pieces": [
    ".audio-pieces/y0089/00.wav"
   ]
@@ -1518,14 +1559,15 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "L, M, S, X, Y, Ý."
+    "text": "L, M, S, X, Y, Ý.",
+    "say": "ell, emm, ess, ex, ufsilon, ufsilon ý."
    }
   ],
   "file": "y0090.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 1.54,
+  "seconds": 3.0,
   "pieces": [
    ".audio-pieces/y0090/00.wav"
   ]
@@ -1550,14 +1592,15 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "Halló! Einar: e, i, enn, a, err."
+    "text": "Halló! Einar: e, i, enn, a, err.",
+    "say": "Haló! Einar: e, i, enn, a, err."
    }
   ],
   "file": "y0091.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 3.67,
+  "seconds": 3.68,
   "pieces": [
    ".audio-pieces/y0091/00.wav"
   ]
@@ -1648,14 +1691,15 @@
     "voice": "is-IS-GudrunNeural",
     "text": "Gott kvöld! Hlustaðu: A, Á, B.",
     "pitch": "-14Hz",
-    "rate": "-6%"
+    "rate": "-6%",
+    "say": "Gott kvöld! Hlustaðu: a, á, bé."
    }
   ],
   "file": "y0098.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 3.58,
+  "seconds": 3.67,
   "pieces": [
    ".audio-pieces/y0098/00.wav"
   ]
@@ -3436,14 +3480,15 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "Yusuf er fimm ára."
+    "text": "Yusuf er fimm ára.",
+    "say": "Júsúf er fimm ára."
    }
   ],
   "file": "y0203.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 1.24,
+  "seconds": 1.27,
   "pieces": [
    ".audio-pieces/y0203/00.wav"
   ]
@@ -3533,14 +3578,16 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "Barnið heitir Yusuf."
+    "text": "Barnið heitir Yusuf.",
+    "rate": "-10%",
+    "say": "Barnið heitir Júsúf."
    }
   ],
   "file": "y0209.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 1.23,
+  "seconds": 1.42,
   "pieces": [
    ".audio-pieces/y0209/00.wav"
   ]
@@ -3581,14 +3628,15 @@
   "asked": [
    {
     "voice": "is-IS-GudrunNeural",
-    "text": "Sonur hennar heitir Yusuf."
+    "text": "Sonur hennar heitir Yusuf.",
+    "say": "Sonur hennar heitir Júsúf."
    }
   ],
   "file": "y0212.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 1.54,
+  "seconds": 1.6,
   "pieces": [
    ".audio-pieces/y0212/00.wav"
   ]
@@ -3827,14 +3875,15 @@
     "voice": "is-IS-GunnarNeural",
     "text": "Ég á son. Hann heitir Yusuf.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Ég á son. Hann heitir Júsúf."
    }
   ],
   "file": "y0227.mp3",
   "voices": [
    "is-IS-GunnarNeural"
   ],
-  "seconds": 2.36,
+  "seconds": 2.39,
   "pieces": [
    ".audio-pieces/y0227/00.wav"
   ]
@@ -3917,14 +3966,15 @@
     "voice": "is-IS-GudrunNeural",
     "text": "Rania og Yusuf. Takk, Khalid!",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Rania og Júsúf. Takk, Khalid!"
    }
   ],
   "file": "y0232.mp3",
   "voices": [
    "is-IS-GudrunNeural"
   ],
-  "seconds": 3.12,
+  "seconds": 3.14,
   "pieces": [
    ".audio-pieces/y0232/00.wav"
   ]
@@ -4848,14 +4898,15 @@
     "voice": "is-IS-GunnarNeural",
     "text": "Halló! Hvað heitir þú?",
     "pitch": "-12Hz",
-    "rate": "-6%"
+    "rate": "-20%",
+    "say": "Haló! Hvað heitir þú?"
    }
   ],
   "file": "y0285.mp3",
   "voices": [
    "is-IS-GunnarNeural"
   ],
-  "seconds": 2.34,
+  "seconds": 2.69,
   "pieces": [
    ".audio-pieces/y0285/00.wav"
   ]
@@ -5138,14 +5189,15 @@
     "voice": "is-IS-GunnarNeural",
     "text": "Halló! Hvað heitir þú?",
     "pitch": "-12Hz",
-    "rate": "-6%"
+    "rate": "-20%",
+    "say": "Haló! Hvað heitir þú?"
    }
   ],
   "file": "y0301.mp3",
   "voices": [
    "is-IS-GunnarNeural"
   ],
-  "seconds": 2.34,
+  "seconds": 2.69,
   "pieces": [
    ".audio-pieces/y0301/00.wav"
   ]
@@ -12735,14 +12787,15 @@
     "voice": "is-IS-GunnarNeural",
     "text": "Halló.",
     "pitch": "-12Hz",
-    "rate": "-6%"
+    "rate": "-6%",
+    "say": "Haló."
    }
   ],
   "file": "y0753.mp3",
   "voices": [
    "is-IS-GunnarNeural"
   ],
-  "seconds": 0.58,
+  "seconds": 0.55,
   "pieces": [
    ".audio-pieces/y0753/00.wav"
   ]
@@ -13206,14 +13259,15 @@
     "voice": "is-IS-GunnarNeural",
     "text": "Halló, þetta er Einar. Á hvaða hæð er íbúðin?",
     "pitch": "-12Hz",
-    "rate": "-6%"
+    "rate": "-6%",
+    "say": "Haló, þetta er Einar. Á hvaða hæð er íbúðin?"
    }
   ],
   "file": "y0779.mp3",
   "voices": [
    "is-IS-GunnarNeural"
   ],
-  "seconds": 3.77,
+  "seconds": 3.74,
   "pieces": [
    ".audio-pieces/y0779/00.wav"
   ]

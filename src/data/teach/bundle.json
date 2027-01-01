@@ -32353,19 +32353,19 @@
   "y0003": {
    "file": "y0003.mp3",
    "text": "B",
-   "seconds": 0.53,
+   "seconds": 0.62,
    "earCheck": "PASS"
   },
   "y0004": {
    "file": "y0004.mp3",
    "text": "D",
-   "seconds": 0.51,
+   "seconds": 0.62,
    "earCheck": "PASS"
   },
   "y0005": {
    "file": "y0005.mp3",
    "text": "Ð",
-   "seconds": 0.44,
+   "seconds": 0.59,
    "earCheck": "PASS"
   },
   "y0006": {
@@ -32383,19 +32383,19 @@
   "y0008": {
    "file": "y0008.mp3",
    "text": "F",
-   "seconds": 0.43,
+   "seconds": 0.65,
    "earCheck": "PASS"
   },
   "y0009": {
    "file": "y0009.mp3",
    "text": "G",
-   "seconds": 0.41,
+   "seconds": 0.58,
    "earCheck": "PASS"
   },
   "y0010": {
    "file": "y0010.mp3",
    "text": "H",
-   "seconds": 0.34,
+   "seconds": 0.62,
    "earCheck": "PASS"
   },
   "y0011": {
@@ -32413,31 +32413,31 @@
   "y0013": {
    "file": "y0013.mp3",
    "text": "J",
-   "seconds": 0.42,
+   "seconds": 0.72,
    "earCheck": "PASS"
   },
   "y0014": {
    "file": "y0014.mp3",
    "text": "K",
-   "seconds": 0.38,
+   "seconds": 0.63,
    "earCheck": "PASS"
   },
   "y0015": {
    "file": "y0015.mp3",
    "text": "L",
-   "seconds": 0.45,
+   "seconds": 0.59,
    "earCheck": "PASS"
   },
   "y0016": {
    "file": "y0016.mp3",
    "text": "M",
-   "seconds": 0.47,
+   "seconds": 0.55,
    "earCheck": "PASS"
   },
   "y0017": {
    "file": "y0017.mp3",
    "text": "N",
-   "seconds": 0.37,
+   "seconds": 0.45,
    "earCheck": "PASS"
   },
   "y0018": {
@@ -32455,25 +32455,25 @@
   "y0020": {
    "file": "y0020.mp3",
    "text": "P",
-   "seconds": 0.51,
+   "seconds": 0.63,
    "earCheck": "PASS"
   },
   "y0021": {
    "file": "y0021.mp3",
    "text": "R",
-   "seconds": 0.44,
+   "seconds": 0.54,
    "earCheck": "PASS"
   },
   "y0022": {
    "file": "y0022.mp3",
    "text": "S",
-   "seconds": 0.51,
+   "seconds": 0.62,
    "earCheck": "PASS"
   },
   "y0023": {
    "file": "y0023.mp3",
    "text": "T",
-   "seconds": 0.44,
+   "seconds": 0.61,
    "earCheck": "PASS"
   },
   "y0024": {
@@ -32491,31 +32491,31 @@
   "y0026": {
    "file": "y0026.mp3",
    "text": "V",
-   "seconds": 0.57,
+   "seconds": 0.71,
    "earCheck": "PASS"
   },
   "y0027": {
    "file": "y0027.mp3",
    "text": "X",
-   "seconds": 0.48,
+   "seconds": 0.6,
    "earCheck": "PASS"
   },
   "y0028": {
    "file": "y0028.mp3",
    "text": "Y",
-   "seconds": 0.44,
+   "seconds": 0.8,
    "earCheck": "PASS"
   },
   "y0029": {
    "file": "y0029.mp3",
    "text": "Ý",
-   "seconds": 0.43,
+   "seconds": 1.07,
    "earCheck": "PASS"
   },
   "y0030": {
    "file": "y0030.mp3",
    "text": "Þ",
-   "seconds": 0.42,
+   "seconds": 0.44,
    "earCheck": "PASS"
   },
   "y0031": {
@@ -32683,7 +32683,7 @@
   "y0058": {
    "file": "y0058.mp3",
    "text": "Hæ! H, Æ.",
-   "seconds": 1.98,
+   "seconds": 2.25,
    "earCheck": "PASS"
   },
   "y0059": {
@@ -32743,7 +32743,7 @@
   "y0068": {
    "file": "y0068.mp3",
    "text": "Halló! Takk.",
-   "seconds": 2.05,
+   "seconds": 2.06,
    "earCheck": "PASS"
   },
   "y0069": {
@@ -32809,13 +32809,13 @@
   "y0079": {
    "file": "y0079.mp3",
    "text": "Halló!",
-   "seconds": 0.58,
+   "seconds": 0.55,
    "earCheck": "PASS"
   },
   "y0080": {
    "file": "y0080.mp3",
    "text": "Halló. Hina Qureshi.",
-   "seconds": 2.32,
+   "seconds": 2.33,
    "earCheck": "PASS"
   },
   "y0081": {
@@ -32863,25 +32863,25 @@
   "y0088": {
    "file": "y0088.mp3",
    "text": "Þ, Ð, D, T, B, P.",
-   "seconds": 1.56,
+   "seconds": 2.72,
    "earCheck": "PASS"
   },
   "y0089": {
    "file": "y0089.mp3",
    "text": "F, V, G, K, H, J.",
-   "seconds": 1.55,
+   "seconds": 2.86,
    "earCheck": "PASS"
   },
   "y0090": {
    "file": "y0090.mp3",
    "text": "L, M, S, X, Y, Ý.",
-   "seconds": 1.54,
+   "seconds": 3,
    "earCheck": "PASS"
   },
   "y0091": {
    "file": "y0091.mp3",
    "text": "Halló! Einar: e, i, enn, a, err.",
-   "seconds": 3.67,
+   "seconds": 3.68,
    "earCheck": "PASS"
   },
   "y0092": {
@@ -32923,7 +32923,7 @@
   "y0098": {
    "file": "y0098.mp3",
    "text": "Gott kvöld! Hlustaðu: A, Á, B.",
-   "seconds": 3.58,
+   "seconds": 3.67,
    "earCheck": "PASS"
   },
   "y0099": {
@@ -33553,7 +33553,7 @@
   "y0203": {
    "file": "y0203.mp3",
    "text": "Yusuf er fimm ára.",
-   "seconds": 1.24,
+   "seconds": 1.27,
    "earCheck": "PASS"
   },
   "y0204": {
@@ -33589,7 +33589,7 @@
   "y0209": {
    "file": "y0209.mp3",
    "text": "Barnið heitir Yusuf.",
-   "seconds": 1.23,
+   "seconds": 1.42,
    "earCheck": "PASS"
   },
   "y0210": {
@@ -33607,7 +33607,7 @@
   "y0212": {
    "file": "y0212.mp3",
    "text": "Sonur hennar heitir Yusuf.",
-   "seconds": 1.54,
+   "seconds": 1.6,
    "earCheck": "PASS"
   },
   "y0213": {
@@ -33697,7 +33697,7 @@
   "y0227": {
    "file": "y0227.mp3",
    "text": "Ég á son. Hann heitir Yusuf.",
-   "seconds": 2.36,
+   "seconds": 2.39,
    "earCheck": "PASS"
   },
   "y0228": {
@@ -33727,7 +33727,7 @@
   "y0232": {
    "file": "y0232.mp3",
    "text": "Rania og Yusuf. Takk, Khalid!",
-   "seconds": 3.12,
+   "seconds": 3.14,
    "earCheck": "PASS"
   },
   "y0233": {
@@ -34045,7 +34045,7 @@
   "y0285": {
    "file": "y0285.mp3",
    "text": "Halló! Hvað heitir þú?",
-   "seconds": 2.34,
+   "seconds": 2.69,
    "earCheck": "PASS"
   },
   "y0286": {
@@ -34141,7 +34141,7 @@
   "y0301": {
    "file": "y0301.mp3",
    "text": "Halló! Hvað heitir þú?",
-   "seconds": 2.34,
+   "seconds": 2.69,
    "earCheck": "PASS"
   },
   "y0302": {
@@ -36853,7 +36853,7 @@
   "y0753": {
    "file": "y0753.mp3",
    "text": "Halló.",
-   "seconds": 0.58,
+   "seconds": 0.55,
    "earCheck": "PASS"
   },
   "y0754": {
@@ -37009,7 +37009,7 @@
   "y0779": {
    "file": "y0779.mp3",
    "text": "Halló, þetta er Einar. Á hvaða hæð er íbúðin?",
-   "seconds": 3.77,
+   "seconds": 3.74,
    "earCheck": "PASS"
   },
   "y0780": {

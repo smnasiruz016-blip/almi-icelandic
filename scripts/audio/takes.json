@@ -177,5 +177,21 @@
  "y1092": {
   "rate": "-10%",
   "evidence": "written: en gaman og nú borðum við saman; 2.98 s, rendered again 2.98 s; against Enn gaman! Og nú borðum við saman!: clip +6.6, its own recording +2.6"
+ },
+ "y0079": {
+  "say": "Halló.",
+  "evidence": "with an exclamation mark the listener heard ha nú; the same word with a full stop (y0753) passed"
+ },
+ "y0209": {
+  "rate": "-10%",
+  "evidence": "written: barnið heitir júsúf; 1.25 s, rendered again 1.25 s; against Barnið heiti Yusuf.: clip +2.2, its own recording -0.4"
+ },
+ "y0285": {
+  "rate": "-20%",
+  "evidence": "written: halló hvað heitir þú; 2.57 s, rendered again 2.57 s; against Halló! Hvað heiti þú?: clip +10.6, its own recording +5.3"
+ },
+ "y0301": {
+  "rate": "-20%",
+  "evidence": "written: halló hvað heitir þú; 2.57 s, rendered again 2.57 s; against Halló! Hvað heiti þú?: clip +10.3, its own recording +5.3"
  }
 }
