@@ -13,6 +13,7 @@
 //   engine      src/teach names a product or language, or imports anything from outside itself
 // Every part is loaded separately, so on code without the teacher each part says itself that it is missing.
 // Run: npx tsx scripts/gates/teach-gate.mts [--red]
+import { forVoice } from "../audio/voice-spelling";
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
@@ -36,6 +37,7 @@ const world = async () => ({
   guest: await load("src/lib/teach/guest.ts"), inside: await load("src/lib/teach/inside.ts"),
   served: JSON.parse(JSON.stringify((await load("src/lib/teach/product.ts"))?.LESSONS?.lessons ?? [])) as Mod[], // the real lessons, also when a plant swaps the bundle
   clips: existsSync(join(ROOT, "scripts/teach/audio/jobs.json")) ? (JSON.parse(readFileSync(join(ROOT, "scripts/teach/audio/jobs.json"), "utf8")).jobs as Mod[]) : null,
+  renders: existsSync(join(ROOT, "scripts/teach/audio/renders.json")) ? (JSON.parse(readFileSync(join(ROOT, "scripts/teach/audio/renders.json"), "utf8")) as Record<string, Mod>) : {},
   clip: (f: string) => once(`clip ${f}`, () => existsSync(join(ROOT, "public/teach/audio", f))),
   // (a clip that waits for the owner's ear is named, with its file, in scripts/audio/owner-listens.json: 110 at most, what was left after every retake; it may only go down)
   // what the ear check really heard: a clip counts only with its own report, for this very file and this very text
@@ -171,6 +173,9 @@ async function check(w: World): Promise<string[]> {
     // Iceland has two Edge voices: a role that shares one needs its own pitch
     const ONE = [["Gudrun"], ["Gunnar"]], real = (v: string) => { const n = V[v].replace(/^is-IS-|Neural$/g, ""), k = ONE.findIndex((g) => g.includes(n)); return `${k < 0 ? V[v] : k} ${PITCH[v] ?? ""}`; };
     need("scene", new Set(Object.keys(V).map(real)).size === Object.keys(V).length, "two people have the same voice");
+    // a letter is read by its name, and a word the voice says wrongly in its voice spelling, in EVERY clip; and the file was recorded from exactly that
+    for (const c of w.clips!) { const l = c.lines[0], said = l.say ?? l.text; need("scene", forVoice(l.text) === l.text || said !== l.text, `${c.id}: "${l.text}" is given to the voice without its voice spelling`); need("scene", forVoice(said) === said, `${c.id}: the voice is given "${said}", the list says "${forVoice(said)}"`); need("scene", !w.renders[c.id]?.asked || JSON.stringify(w.renders[c.id].asked) === JSON.stringify(c.lines), `${c.id}: the file was recorded before its spelling, speed or voice was changed`); }
+    need("scene", forVoice("Ð") === "eð" && forVoice("A, Á, B.") === "a, á, bé." && forVoice("Á hvaða hæð er íbúðin?") === "Á hvaða hæð er íbúðin?", "the letter names are wrong, or a word of one letter is read as a letter");
     // a word that the first voice says unclearly is read by the second one: only the ids listed in scripts/audio/takes.json
     const RETAKES = (existsSync(join(ROOT, "scripts/audio/takes.json")) ? JSON.parse(readFileSync(join(ROOT, "scripts/audio/takes.json"), "utf8")) : {}) as Record<string, Mod>;
     const model = [...w.served.flatMap((l) => [...l.words, ...l.grammar.flatMap((g: Mod) => g.examples), ...l.speaking]), ...w.product!.LESSONS.placement.flatMap((i: Mod) => i.hear ?? [])] as Mod[];
@@ -264,6 +269,9 @@ const PLANTS: [string, string, (w: World) => void][] = [
   ["Hina speaks with the model voice", "scene", (w) => { w.product!.TEACH_PITCH = {}; for (const c of w.clips!) delete c.lines[0].pitch; }],
   ["Lesson 0 is not offered after a failed A1", "placement", (w) => src(w, R, "s.passed === 0 ? LESSONS", "s.passed === 9 ? LESSONS")],
   ["Khalid speaks with Imran's voice", "scene", (w) => { for (const c of w.clips!) if (c.lines[0].voice === "is-IS-GunnarNeural" && c.lines[0].pitch === "+12Hz") delete c.lines[0].pitch; }],
+  ["the letter Ð is given to the voice bare", "scene", (w) => { delete w.clips!.find((c) => c.lines[0].text === "Ð")!.lines[0].say; }],
+  ["one sentence has Yusuf without its voice spelling", "scene", (w) => { delete w.clips!.find((c) => /Hann heitir Yusuf/.test(c.lines[0].text))!.lines[0].say; }],
+  ["a clip was recorded before its spelling was changed", "scene", (w) => { const c = w.clips!.find((x) => x.lines[0].text === "J")!; w.renders = { ...w.renders, [c.id]: { ...w.renders[c.id], asked: [{ ...c.lines[0], say: "J" }] } }; }],
   ["a word is read by a Norwegian voice", "scene", (w) => { w.clips!.find((c) => c.id === w.served[1].words[0].audio)!.lines[0].voice = "nb-NO-PernilleNeural"; }],
   ["the guest's cookie grows past 4 KB", "guest", (w) => { w.guest!.pack = (s: unknown) => JSON.stringify(s); w.guest!.unpack = (s: string) => JSON.parse(s); }],
   ["the guest's cookie forgets a miss", "guest", (w) => { const f = w.guest!.unpack; w.guest!.unpack = (s: string) => { const o = f(s); for (const x of Object.values(o.w) as number[][]) x[2] = 0; return o; }; }],

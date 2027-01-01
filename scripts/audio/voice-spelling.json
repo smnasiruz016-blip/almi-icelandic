@@ -1,0 +1,42 @@
+{
+ "what": "What the voice is given instead of the written text (scripts/audio/voice-spelling.ts). The owner heard on 1 January 2027 that the voice said bare letters, halló and Yusuf wrongly.",
+ "letters": {
+  "A": "a",
+  "Á": "á",
+  "B": "bé",
+  "D": "dé",
+  "Ð": "eð",
+  "E": "e",
+  "É": "é",
+  "F": "eff",
+  "G": "ge",
+  "H": "há",
+  "I": "i",
+  "Í": "í",
+  "J": "joð",
+  "K": "ká",
+  "L": "ell",
+  "M": "emm",
+  "N": "enn",
+  "O": "o",
+  "Ó": "ó",
+  "P": "pé",
+  "R": "err",
+  "S": "ess",
+  "T": "té",
+  "U": "u",
+  "Ú": "ú",
+  "V": "vaff",
+  "X": "ex",
+  "Y": "ufsilon",
+  "Ý": "ufsilon ý",
+  "Þ": "þorn",
+  "Æ": "æ",
+  "Ö": "ö"
+ },
+ "words": {
+  "Yusuf": "Júsúf",
+  "Halló": "Haló",
+  "halló": "haló"
+ }
+}

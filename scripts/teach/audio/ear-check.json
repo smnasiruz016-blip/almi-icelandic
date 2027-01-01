@@ -32,8 +32,8 @@
   },
   "y0003": {
    "pass": false,
-   "sha": "7c6ad59ebf6957e4",
-   "seconds": 0.53,
+   "sha": "6dced08c24f8ea65",
+   "seconds": 0.62,
    "lengthOk": true,
    "lines": [
     {
@@ -47,8 +47,8 @@
   },
   "y0004": {
    "pass": false,
-   "sha": "d1890aac2e9b3ae0",
-   "seconds": 0.51,
+   "sha": "1ff23e1a6879b873",
+   "seconds": 0.62,
    "lengthOk": true,
    "lines": [
     {
@@ -62,16 +62,16 @@
   },
   "y0005": {
    "pass": false,
-   "sha": "7644f4c26f17b148",
-   "seconds": 0.44,
+   "sha": "de206c45c227985d",
+   "seconds": 0.59,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ð",
-     "heard": "það",
+     "heard": "ef",
      "pass": false,
      "model": "small@6",
-     "evidence": "written: það"
+     "evidence": "written: ef"
     }
    ]
   },
@@ -108,45 +108,47 @@
   },
   "y0008": {
    "pass": true,
-   "sha": "c23837bd4dc17a67",
-   "seconds": 0.43,
+   "sha": "faf3d3c98c0b0cf0",
+   "seconds": 0.65,
    "lengthOk": true,
    "lines": [
     {
      "text": "F",
-     "heard": "F.",
+     "heard": "F",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
   "y0009": {
-   "pass": false,
-   "sha": "11d5b29bd0f404ef",
-   "seconds": 0.41,
+   "pass": true,
+   "sha": "cc998b860bfeffdf",
+   "seconds": 0.58,
    "lengthOk": true,
    "lines": [
     {
      "text": "G",
-     "heard": "í",
-     "pass": false,
+     "heard": "g",
+     "pass": true,
      "model": "small@6",
-     "evidence": "written: í"
+     "evidence": "written: g; 0.45 s, rendered again 0.45 s; against e: clip +3.1, its own recording -2.5",
+     "by": "the Icelandic listener: length, text and nearest rival"
     }
    ]
   },
   "y0010": {
-   "pass": false,
-   "sha": "32f66c4b5be398bc",
-   "seconds": 0.34,
+   "pass": true,
+   "sha": "668bff8107c7c873",
+   "seconds": 0.62,
    "lengthOk": true,
    "lines": [
     {
      "text": "H",
-     "heard": "ha",
-     "pass": false,
+     "heard": "h",
+     "pass": true,
      "model": "small@6",
-     "evidence": "written: ha"
+     "evidence": "written: h; 0.49 s, rendered again 0.49 s; against á: clip +6.5, its own recording -2.0",
+     "by": "the Icelandic listener: length, text and nearest rival"
     }
    ]
   },
@@ -180,75 +182,73 @@
    ]
   },
   "y0013": {
-   "pass": false,
-   "sha": "3309793b043be976",
-   "seconds": 0.42,
+   "pass": true,
+   "sha": "9a1ccf3b88f1d627",
+   "seconds": 0.72,
    "lengthOk": true,
    "lines": [
     {
      "text": "J",
-     "heard": "í",
-     "pass": false,
-     "model": "small@6",
-     "evidence": "written: í"
+     "heard": "Jóð.",
+     "pass": true,
+     "model": "small@6"
     }
    ]
   },
   "y0014": {
    "pass": true,
-   "sha": "c8f8f7990a8ae231",
-   "seconds": 0.38,
+   "sha": "cf0afc3534aa5745",
+   "seconds": 0.63,
    "lengthOk": true,
    "lines": [
     {
      "text": "K",
-     "heard": "Tiff.",
+     "heard": "k",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 83: K -5.3, X -6.3, Já -6.4; against X: clip +1.1, its own recording -3.4; against Já: clip +1.1, its own recording -6.9; against ég: clip +1.5, its own recording -5.9; against Tiff: clip +2.9, its own recording -5.2; 0.25 s, rendered again 0.25 s",
-     "by": "chosen against its rivals"
+     "model": "small@6",
+     "evidence": "written: k; 0.49 s, rendered again 0.49 s; against á: clip +1.1, its own recording -4.4",
+     "by": "the Icelandic listener: length, text and nearest rival"
     }
    ]
   },
   "y0015": {
-   "pass": true,
-   "sha": "b431f7424411972f",
-   "seconds": 0.45,
+   "pass": false,
+   "sha": "dddda2e9c5f74d5e",
+   "seconds": 0.59,
    "lengthOk": true,
    "lines": [
     {
      "text": "L",
-     "heard": "1.",
-     "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 83: L -5.4, Þ -5.9, Y -6.4; against Þ: clip +0.5, its own recording -4.5; against Y: clip +1.0, its own recording -3.8; against Ö: clip +1.5, its own recording -4.8; against 1: clip +2.7, its own recording -4.1; 0.33 s, rendered again 0.33 s",
-     "by": "chosen against its rivals"
+     "heard": "öll",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: öll"
     }
    ]
   },
   "y0016": {
    "pass": true,
-   "sha": "a625955ba2ab6ab4",
-   "seconds": 0.47,
+   "sha": "1f75ef4a569bc6f7",
+   "seconds": 0.55,
    "lengthOk": true,
    "lines": [
     {
      "text": "M",
      "heard": "M",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
   "y0017": {
    "pass": true,
-   "sha": "a0c1f8232056ee92",
-   "seconds": 0.37,
+   "sha": "21d59c6bb1667d27",
+   "seconds": 0.45,
    "lengthOk": true,
    "lines": [
     {
      "text": "N",
-     "heard": "Enn.",
+     "heard": "N.",
      "pass": true,
      "model": "small@6"
     }
@@ -285,61 +285,62 @@
   },
   "y0020": {
    "pass": true,
-   "sha": "4acfdc464b06bd29",
-   "seconds": 0.51,
+   "sha": "7b12f8070c6c539a",
+   "seconds": 0.63,
    "lengthOk": true,
    "lines": [
     {
      "text": "P",
-     "heard": "P.",
+     "heard": "p",
      "pass": true,
-     "model": "small@6"
+     "model": "small@6",
+     "evidence": "written: p; 0.49 s, rendered again 0.49 s; against é: clip +9.7, its own recording -3.0",
+     "by": "the Icelandic listener: length, text and nearest rival"
     }
    ]
   },
   "y0021": {
-   "pass": true,
-   "sha": "74987c169eab5d40",
-   "seconds": 0.44,
+   "pass": false,
+   "sha": "d8dad131a2c72543",
+   "seconds": 0.54,
    "lengthOk": true,
    "lines": [
     {
      "text": "R",
-     "heard": "F",
-     "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 80: R -5.1, F -5.2, Þ -5.7; against F: clip +0.1, its own recording -4.8; against Þ: clip +0.7, its own recording -1.8; against V: clip +1.8, its own recording -4.1; 0.30 s, rendered again 0.30 s",
-     "by": "chosen against its rivals"
+     "heard": "erf",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: erf"
     }
    ]
   },
   "y0022": {
-   "pass": false,
-   "sha": "b23078e83fd18f9d",
-   "seconds": 0.51,
+   "pass": true,
+   "sha": "635456d06efcfa0f",
+   "seconds": 0.62,
    "lengthOk": true,
    "lines": [
     {
      "text": "S",
-     "heard": "vissir",
-     "pass": false,
-     "model": "small@6",
-     "evidence": "written: vissir"
+     "heard": "S",
+     "pass": true,
+     "model": "medium@6"
     }
    ]
   },
   "y0023": {
-   "pass": false,
-   "sha": "1e19f6e057e64184",
-   "seconds": 0.44,
+   "pass": true,
+   "sha": "a3f7c3d71b55f69e",
+   "seconds": 0.61,
    "lengthOk": true,
    "lines": [
     {
      "text": "T",
-     "heard": "þig",
-     "pass": false,
+     "heard": "t",
+     "pass": true,
      "model": "small@6",
-     "evidence": "written: þig"
+     "evidence": "written: t; 0.48 s, rendered again 0.48 s; against é: clip +10.8, its own recording -5.8",
+     "by": "the Icelandic listener: length, text and nearest rival"
     }
    ]
   },
@@ -374,75 +375,74 @@
   },
   "y0026": {
    "pass": true,
-   "sha": "3b120d9134bb6f49",
-   "seconds": 0.57,
+   "sha": "c7288e21440f8a6a",
+   "seconds": 0.71,
    "lengthOk": true,
    "lines": [
     {
      "text": "V",
-     "heard": "Það",
-     "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 84: V -4.3, F -4.9, Þ -5.3; against F: clip +0.6, its own recording -2.9; against Þ: clip +1.0, its own recording -4.9; against við: clip +1.0, its own recording -2.9; against Það: clip +1.5, its own recording -6.0; 0.44 s, rendered again 0.44 s",
-     "by": "chosen against its rivals"
-    }
-   ]
-  },
-  "y0027": {
-   "pass": false,
-   "sha": "b8b47969cc5433a8",
-   "seconds": 0.48,
-   "lengthOk": true,
-   "lines": [
-    {
-     "text": "X",
-     "heard": "eins",
-     "pass": false,
-     "model": "small@6",
-     "evidence": "written: eins"
-    }
-   ]
-  },
-  "y0028": {
-   "pass": false,
-   "sha": "0e130bbeb79ab163",
-   "seconds": 0.44,
-   "lengthOk": true,
-   "lines": [
-    {
-     "text": "Y",
-     "heard": "í",
-     "pass": false,
-     "model": "small@6",
-     "evidence": "written: í"
-    }
-   ]
-  },
-  "y0029": {
-   "pass": true,
-   "sha": "f796e6bab2951b3e",
-   "seconds": 0.43,
-   "lengthOk": true,
-   "lines": [
-    {
-     "text": "Ý",
-     "heard": "í",
+     "heard": "Vaf.",
      "pass": true,
      "model": "small@6"
     }
    ]
   },
-  "y0030": {
+  "y0027": {
    "pass": true,
-   "sha": "2dd29da330128656",
-   "seconds": 0.42,
+   "sha": "daf40a9e754259d6",
+   "seconds": 0.6,
+   "lengthOk": true,
+   "lines": [
+    {
+     "text": "X",
+     "heard": "x",
+     "pass": true,
+     "model": "small@6"
+    }
+   ]
+  },
+  "y0028": {
+   "pass": false,
+   "sha": "f92b9dd23c8b6cfb",
+   "seconds": 0.8,
+   "lengthOk": true,
+   "lines": [
+    {
+     "text": "Y",
+     "heard": "ufsilan",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: ufsilan"
+    }
+   ]
+  },
+  "y0029": {
+   "pass": false,
+   "sha": "789b511957974aad",
+   "seconds": 1.07,
+   "lengthOk": true,
+   "lines": [
+    {
+     "text": "Ý",
+     "heard": "uppsilon í",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: uppsilon í"
+    }
+   ]
+  },
+  "y0030": {
+   "pass": false,
+   "sha": "e7904c1e482d3b69",
+   "seconds": 0.44,
    "lengthOk": true,
    "lines": [
     {
      "text": "Þ",
-     "heard": "Þ.",
-     "pass": true,
-     "model": "large-v3"
+     "heard": "þor",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: þor"
     }
    ]
   },
@@ -476,17 +476,15 @@
   },
   "y0033": {
    "pass": true,
-   "sha": "ba2747746d30e55a",
+   "sha": "e04353e43ef1f57b",
    "seconds": 0.73,
    "lengthOk": true,
    "lines": [
     {
      "text": "halló",
-     "heard": "halló",
+     "heard": "Halló.",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "written: halló; 0.60 s, rendered again 0.60 s; against halal: clip +18.2, its own recording -6.2; against Hattló: clip +9.1, its own recording +1.6",
-     "by": "the Icelandic listener: length, text and nearest rival"
+     "model": "small@6"
     }
    ]
   },
@@ -852,16 +850,17 @@
    ]
   },
   "y0058": {
-   "pass": true,
-   "sha": "f0057f2aed1d7dce",
-   "seconds": 1.98,
+   "pass": false,
+   "sha": "59762ad12af3aff9",
+   "seconds": 2.25,
    "lengthOk": true,
    "lines": [
     {
      "text": "Hæ! H, Æ.",
-     "heard": "Hæ? Hæ?",
-     "pass": true,
-     "model": "medium"
+     "heard": "hæ há æ",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: hæ há æ"
     }
    ]
   },
@@ -1002,17 +1001,15 @@
   },
   "y0068": {
    "pass": true,
-   "sha": "1db5feb7e504134a",
-   "seconds": 2.05,
+   "sha": "6bd53ed76fb1b523",
+   "seconds": 2.06,
    "lengthOk": true,
    "lines": [
     {
      "text": "Halló! Takk.",
-     "heard": "halló takk",
+     "heard": "Halló. Takk.",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "written: halló takk; 1.93 s, rendered again 1.93 s; against Halal! Takk.: clip +21.1, its own recording -6.1; against Hattló. Takk: clip +9.8, its own recording +1.1",
-     "by": "the Icelandic listener: length, text and nearest rival"
+     "model": "small@6"
     }
    ]
   },
@@ -1167,33 +1164,30 @@
   },
   "y0079": {
    "pass": true,
-   "sha": "4948ac3905867ae0",
-   "seconds": 0.58,
+   "sha": "cb27a1a8fa47ab0f",
+   "seconds": 0.55,
    "lengthOk": true,
    "lines": [
     {
      "text": "Halló!",
-     "heard": "halló",
+     "heard": "Halló.",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "written: halló; 0.45 s, rendered again 0.45 s; against Halal!: clip +18.2, its own recording -2.2; against Hattló: clip +8.6, its own recording +0.9",
-     "by": "the Icelandic listener: length, text and nearest rival"
+     "model": "small@6"
     }
    ]
   },
   "y0080": {
-   "pass": true,
-   "sha": "60378a7d2ca610cb",
-   "seconds": 2.32,
+   "pass": false,
+   "sha": "a4cde389428663fe",
+   "seconds": 2.33,
    "lengthOk": true,
    "lines": [
     {
      "text": "Halló. Hina Qureshi.",
-     "heard": "Hattló. Hinn að kúra sé.",
-     "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 80: Halló -8.9, Já -10.1, X -10.5; against Halló: clip -1.9, its own recording -15.7; against Já: clip -0.7, its own recording -19.6; against X: clip -0.3, its own recording -17.1; 2.19 s, rendered again 2.19 s",
-     "by": "chosen against its rivals"
+     "heard": "halló hina kúrusi",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: halló hina kúrusi"
     }
    ]
   },
@@ -1273,7 +1267,7 @@
   },
   "y0086": {
    "pass": false,
-   "sha": "4f204452992d9aac",
+   "sha": "65c0968d57f9b11a",
    "seconds": 1.69,
    "lengthOk": true,
    "lines": [
@@ -1288,7 +1282,7 @@
   },
   "y0087": {
    "pass": false,
-   "sha": "fec5073d9fec4956",
+   "sha": "de49e899bb5075f0",
    "seconds": 1.79,
    "lengthOk": true,
    "lines": [
@@ -1303,61 +1297,60 @@
   },
   "y0088": {
    "pass": false,
-   "sha": "94b7b5819bf50078",
-   "seconds": 1.56,
+   "sha": "c1ded11e007b7f97",
+   "seconds": 2.72,
    "lengthOk": true,
    "lines": [
     {
      "text": "Þ, Ð, D, T, B, P.",
-     "heard": "þurfti til til píu pí",
+     "heard": "þorn t t b p",
      "pass": false,
      "model": "small@6",
-     "evidence": "written: þurfti til til píu pí"
+     "evidence": "written: þorn t t b p"
     }
    ]
   },
   "y0089": {
    "pass": false,
-   "sha": "6c0b736a4aef88d8",
-   "seconds": 1.55,
+   "sha": "c58427d845605ee6",
+   "seconds": 2.86,
    "lengthOk": true,
    "lines": [
     {
      "text": "F, V, G, K, H, J.",
-     "heard": "þig veki kei",
+     "heard": "f vafgi k há joð",
      "pass": false,
      "model": "small@6",
-     "evidence": "written: þig veki kei"
+     "evidence": "written: f vafgi k há joð"
     }
    ]
   },
   "y0090": {
    "pass": false,
-   "sha": "19d0672e0812e968",
-   "seconds": 1.54,
+   "sha": "6692654ea5f9804d",
+   "seconds": 3.0,
    "lengthOk": true,
    "lines": [
     {
      "text": "L, M, S, X, Y, Ý.",
-     "heard": "liminn sex í í",
+     "heard": "lmsx uxilon uxilon í",
      "pass": false,
      "model": "small@6",
-     "evidence": "written: liminn sex í í"
+     "evidence": "written: lmsx uxilon uxilon í"
     }
    ]
   },
   "y0091": {
-   "pass": false,
-   "sha": "211147a780e60bdd",
-   "seconds": 3.67,
+   "pass": true,
+   "sha": "2379da4ee4086ec3",
+   "seconds": 3.68,
    "lengthOk": true,
    "lines": [
     {
      "text": "Halló! Einar: e, i, enn, a, err.",
-     "heard": "halló einar ír",
-     "pass": false,
-     "model": "small@6",
-     "evidence": "written: halló einar ír"
+     "heard": "Halló, Einar, Einar.",
+     "pass": true,
+     "model": "medium"
     }
    ]
   },
@@ -1455,8 +1448,8 @@
   },
   "y0098": {
    "pass": false,
-   "sha": "f96942eb8e935c1c",
-   "seconds": 3.58,
+   "sha": "64480e419c3723df",
+   "seconds": 3.67,
    "lengthOk": true,
    "lines": [
     {
@@ -3027,18 +3020,17 @@
    ]
   },
   "y0203": {
-   "pass": true,
-   "sha": "a880b4d0cb03b9f2",
-   "seconds": 1.24,
+   "pass": false,
+   "sha": "cf58eba305d21385",
+   "seconds": 1.27,
    "lengthOk": true,
    "lines": [
     {
      "text": "Yusuf er fimm ára.",
-     "heard": "Ísjöf FM ára.",
-     "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 81: Ísjöf FM ára -9.2, gera -9.9, Já -9.9; against Ísjöf FM ára: clip -0.9, its own recording -9.8; against gera: clip -0.3, its own recording -20.1; against Já: clip -0.2, its own recording -22.2; 1.10 s, rendered again 1.10 s",
-     "by": "chosen against its rivals"
+     "heard": "jú sú fer fimm ára",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: jú sú fer fimm ára"
     }
    ]
   },
@@ -3121,18 +3113,17 @@
    ]
   },
   "y0209": {
-   "pass": true,
-   "sha": "f0d46a273b491dc3",
-   "seconds": 1.23,
+   "pass": false,
+   "sha": "0356a641bdbc9240",
+   "seconds": 1.42,
    "lengthOk": true,
    "lines": [
     {
      "text": "Barnið heitir Yusuf.",
-     "heard": "Pártne heit Ríšif.",
-     "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 81: T -8.8, X -9.1, Á -9.5; against T: clip -1.5, its own recording -21.8; against X: clip -1.1, its own recording -20.1; against Á: clip -0.8, its own recording -22.9; against Pártne heit Ríšif: clip +4.6, its own recording +0.2; 1.09 s, rendered again 1.09 s",
-     "by": "chosen against its rivals"
+     "heard": "barnið heitir júsúf",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: barnið heitir júsúf; 1.26 s, rendered again 1.25 s; against Barnið heiti Yusuf.: clip +2.5, its own recording +0.9 TOO NEAR"
     }
    ]
   },
@@ -3166,16 +3157,16 @@
   },
   "y0212": {
    "pass": false,
-   "sha": "0eb00d5c4d315052",
-   "seconds": 1.54,
+   "sha": "b0d50ed8b17c141a",
+   "seconds": 1.6,
    "lengthOk": true,
    "lines": [
     {
      "text": "Sonur hennar heitir Yusuf.",
-     "heard": "sonur hennar heitir ísif",
+     "heard": "sonur hennar heitir júsúr",
      "pass": false,
      "model": "small@6",
-     "evidence": "written: sonur hennar heitir ísif"
+     "evidence": "written: sonur hennar heitir júsúr"
     }
    ]
   },
@@ -3394,16 +3385,16 @@
   },
   "y0227": {
    "pass": false,
-   "sha": "e47b7c387d7fb4d0",
-   "seconds": 2.36,
+   "sha": "6271cbfde8403fc4",
+   "seconds": 2.39,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ég á son. Hann heitir Yusuf.",
-     "heard": "ég á son hann heitir ísif",
+     "heard": "ég á son hann heitir júsúr",
      "pass": false,
      "model": "small@6",
-     "evidence": "written: ég á son hann heitir ísif"
+     "evidence": "written: ég á son hann heitir júsúr"
     }
    ]
   },
@@ -3467,16 +3458,17 @@
    ]
   },
   "y0232": {
-   "pass": true,
-   "sha": "ee9095d0468c2310",
-   "seconds": 3.12,
+   "pass": false,
+   "sha": "77d69063d937db43",
+   "seconds": 3.14,
    "lengthOk": true,
    "lines": [
     {
      "text": "Rania og Yusuf. Takk, Khalid!",
-     "heard": "Rania og Yusuf. Takk, Khalid.",
-     "pass": true,
-     "model": "medium"
+     "heard": "ranía og júsúf takk kaleit",
+     "pass": false,
+     "model": "small@6",
+     "evidence": "written: ranía og júsúf takk kaleit"
     }
    ]
   },
@@ -4254,17 +4246,18 @@
    ]
   },
   "y0285": {
-   "pass": false,
-   "sha": "ec34c0ae51461415",
-   "seconds": 2.34,
+   "pass": true,
+   "sha": "a1431f91685cf572",
+   "seconds": 2.69,
    "lengthOk": true,
    "lines": [
     {
      "text": "Halló! Hvað heitir þú?",
      "heard": "halló hvað heitir þú",
-     "pass": false,
+     "pass": true,
      "model": "small@6",
-     "evidence": "written: halló hvað heitir þú; 2.21 s, rendered again 2.21 s; against Halló! Hvað heiti þú?: clip +8.3, its own recording +5.6 TOO NEAR; against Hattló. Hvað heiti þú: clip +17.9, its own recording +6.6"
+     "evidence": "written: halló hvað heitir þú; 2.57 s, rendered again 2.57 s; against Halló! Hvað heiti þú?: clip +10.1, its own recording +5.6",
+     "by": "the Icelandic listener: length, text and nearest rival"
     }
    ]
   },
@@ -4495,17 +4488,18 @@
    ]
   },
   "y0301": {
-   "pass": false,
-   "sha": "c08df426186d78ee",
-   "seconds": 2.34,
+   "pass": true,
+   "sha": "60ae8f9a5df929e0",
+   "seconds": 2.69,
    "lengthOk": true,
    "lines": [
     {
      "text": "Halló! Hvað heitir þú?",
      "heard": "halló hvað heitir þú",
-     "pass": false,
+     "pass": true,
      "model": "small@6",
-     "evidence": "written: halló hvað heitir þú; 2.21 s, rendered again 2.21 s; against Halló! Hvað heiti þú?: clip +8.3, its own recording +5.1 TOO NEAR; against Hadló. Hvað heiti þú: clip +12.9, its own recording +9.7 TOO NEAR"
+     "evidence": "written: halló hvað heitir þú; 2.57 s, rendered again 2.57 s; against Halló! Hvað heiti þú?: clip +10.4, its own recording +5.6",
+     "by": "the Icelandic listener: length, text and nearest rival"
     }
    ]
   },
@@ -11390,17 +11384,15 @@
   },
   "y0753": {
    "pass": true,
-   "sha": "edb4733360a42100",
-   "seconds": 0.58,
+   "sha": "cb27a1a8fa47ab0f",
+   "seconds": 0.55,
    "lengthOk": true,
    "lines": [
     {
      "text": "Halló.",
-     "heard": "halló",
+     "heard": "Halló.",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "written: halló; 0.45 s, rendered again 0.45 s; against Halal.: clip +18.3, its own recording -4.1",
-     "by": "the Icelandic listener: length, text and nearest rival"
+     "model": "small@6"
     }
    ]
   },
@@ -11787,16 +11779,16 @@
   },
   "y0779": {
    "pass": true,
-   "sha": "ce5fd11c92856ef5",
-   "seconds": 3.77,
+   "sha": "b341a9370a833281",
+   "seconds": 3.74,
    "lengthOk": true,
    "lines": [
     {
      "text": "Halló, þetta er Einar. Á hvaða hæð er íbúðin?",
      "heard": "halló þetta er einar á hvaða hæð er íbúðin",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "written: halló þetta er einar á hvaða hæð er íbúðin; 3.64 s, rendered again 3.64 s; against Halló, þetta er Einar. Á hvaðan hæð er íbúðin?: clip +5.2, its own recording -1.8",
+     "model": "small@6",
+     "evidence": "written: halló þetta er einar á hvaða hæð er íbúðin; 3.62 s, rendered again 3.62 s; against Halló, þetta er Einar. Á hvaðan hæð er íbúðin?: clip +5.3, its own recording -1.4",
      "by": "the Icelandic listener: length, text and nearest rival"
     }
    ]

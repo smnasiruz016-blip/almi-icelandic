@@ -71,11 +71,33 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--red", type=int, default=0)
     ap.add_argument("--retake", action="store_true")
+    ap.add_argument("--only", default="", help="id,id")
     a = ap.parse_args()
     read = lambda p: json.loads(p.read_text(encoding="utf-8"))
     jobs, renders, report = read(A / "jobs.json")["jobs"], read(A / "renders.json"), read(A / "ear-check.json")
     clips = report["clips"]
     vocab = sorted({strip(w).lower() for j in jobs for x in j["lines"] for w in x["text"].split() if strip(w).isalpha() and len(strip(w)) > 1})
+
+    SPELL = read(pathlib.Path(__file__).with_name("voice-spelling.json"))
+    NAMES = [n for n in SPELL["letters"].values() if " " not in n]
+    letters_in = lambda line: bool(re.search(r"(?:^|[,.:!?] )[^\W\d_](?=$|[,.])", line["text"])) and "say" in line
+    # a letter is judged by its NAME (S = ess): that is what must be heard
+    target = lambda line: line["say"] if letters_in(line) else line["text"]
+
+    def voiced(z):
+        """a rival is spoken with the same voice spellings as the clips"""
+        return re.sub(r"[^\W\d_]+", lambda m: SPELL["words"].get(m[0], m[0]), z)
+
+    def other_name(text):
+        """the row of letters with one letter name replaced by the nearest other one"""
+        ws, best = re.findall(r"[^\W\d_]+", text), (-1, None)
+        for w in ws:
+            if w in NAMES:
+                for v in NAMES:
+                    r = difflib.SequenceMatcher(None, w, v).ratio() + (0.5 if len(w) == len(v) == 1 else 0)
+                    if v != w and r > best[0]:
+                        best = (r, re.sub(rf"(?<!\w){w}(?!\w)", v, text, count=1))
+        return best[1]
 
     def nearest(text):
         """the text with one word replaced by its closest neighbour that is another sound"""
@@ -92,13 +114,15 @@ def main():
         return best[1]
 
     def rivals(i, line, old):
+        if letters_in(line):
+            return [other_name(target(line))]
         found = [nearest(line["text"]), *re.findall(r"against (.+?): clip", old.get("evidence", ""))[:2], *([old["heard"]] if a.retake and not old["pass"] and old.get("heard") else [])]
         return [z for z in dict.fromkeys(found) if z and plain(z) and not E.same(line["text"], z)]
 
     def fetch(i, q, line, old):
         """everything the voice service has to say for one line"""
         zs = rivals(i, line, old)
-        return speak(line.get("say", line["text"]), line), {z: speak(z, line) for z in zs}
+        return speak(line.get("say", line["text"]), line), {z: speak(voiced(z), line) for z in zs}
 
     ear = Listener(a.model)
 
@@ -111,7 +135,7 @@ def main():
             return False, f"written: {heard}", heard
         if not control:
             return False, "no rival to compare with", heard
-        t, ev, good = line["text"], f"written: {heard}; {n:.2f} s, rendered again {m:.2f} s", True
+        t, ev, good = target(line), f"written: {heard}; {n:.2f} s, rendered again {m:.2f} s", True
         of = ear.scores(x, [t, *control])
         for z, y in control.items():
             c = ear.scores(y, [t, z])
@@ -121,7 +145,8 @@ def main():
             good = good and ok
         return good, ev, heard
 
-    lines = [(j["id"], q, x, clips[j["id"]]["lines"][q]) for j in jobs if j["id"] in renders for q, x in enumerate(j["lines"])]
+    only = set(filter(None, a.only.split(",")))
+    lines = [(j["id"], q, x, clips[j["id"]]["lines"][q]) for j in jobs if j["id"] in renders and (not only or j["id"] in only) for q, x in enumerate(j["lines"])]
     piece = lambda i, q: trim(load(ROOT / renders[i]["pieces"][q]))
     voices = concurrent.futures.ThreadPoolExecutor(5)
 
@@ -177,7 +202,7 @@ def main():
             return [{"rate": "-10%"}, {"rate": "-20%"}, {"rate": "+0%"}, *([{"rate": "-10%", "say": calm}] if calm != t else []), {"rate": "-15%", "say": t.replace(", ", " ") if ", " in t else t.rstrip(".!?") + "..."}]
 
         def take(l, c):
-            line = {**l[2], "rate": c["rate"], **({"voice": roles[c["role"]]} if "role" in c else {}), **({"say": c["say"]} if "say" in c else {})}
+            line = {**l[2], "rate": c["rate"], **({"voice": roles[c["role"]]} if "role" in c else {}), **({"say": voiced(c["say"])} if "say" in c else {})}
             return line, speak(line.get("say", line["text"]), line)
 
         rival_voices = concurrent.futures.ThreadPoolExecutor(4)
