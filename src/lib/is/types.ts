@@ -4,7 +4,7 @@
 
 export type IcelandicTrack = "CITIZENSHIP" | "UNIVERSITY" | "CEFR";
 
-// Track A — Ríkisborgarapróf (citizenship test, A2, four skills).
+// Track A — Ríkisborgarapróf (citizenship test, A1–A2, four skills).
 export type CitizenshipExam = "RIKISBORGARAPROF_A2";
 // Track B — University of Iceland (HÍ) Icelandic entrance exam.
 export type UniversityExam = "HI_ENTRANCE";

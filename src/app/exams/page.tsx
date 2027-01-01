@@ -13,7 +13,7 @@ export const metadata: Metadata = {
       "Icelandic exams — Ríkisborgarapróf, University of Iceland entrance & CEFR practice | AlmiIcelandic",
   },
   description:
-    "The Icelandic language exams for citizenship, university and general proficiency — Ríkisborgarapróf (A2), the University of Iceland entrance exam, and the CEFR ladder A1–C1. Honest per-skill readiness practice across all four skills.",
+    "The Icelandic language exams for citizenship, university and general proficiency — Ríkisborgarapróf (A1–A2), the University of Iceland entrance exam, and the CEFR ladder A1–C1. Honest per-skill readiness practice across all four skills.",
   alternates: { canonical: "/exams" },
 };
 
@@ -57,7 +57,7 @@ export default function IcelandicExamsHub() {
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-almi-ink">Citizenship — Ríkisborgarapróf</h2>
           <p className="mt-1 text-sm text-almi-text-muted">
-            The Icelandic language test for citizenship at A2 across all four skills. Passing is the
+            The Icelandic language test for citizenship at A1–A2 across all four skills. Passing is the
             language requirement — confirm the current residency requirement with Útlendingastofnun.
           </p>
           <ExamList exams={CITIZENSHIP_EXAMS} />

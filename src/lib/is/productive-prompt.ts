@@ -61,7 +61,7 @@ export function criteriaOf(item: IcelandicItemSeed): string[] {
  *
  * Iceland is the opposite case, and the difference is worth stating rather than
  * inheriting a warning that does not apply. Every one of this product's seven exams
- * declares a SINGLE valid CEFR level — Ríkisborgarapróf A2, HÍ entrance B2, and the
+ * has a SINGLE valid CEFR level to mark at — Ríkisborgarapróf A2 (its goal; the test is A1–A2), HÍ entrance B2, and the
  * A1/A2/B1/B2/C1 ladder. So the fallback always resolves to a real level, which matters
  * because most items in this bank carry no `cefr` of their own yet. `isCefrLevel` is
  * still the guard: if a future exam is added with a range or a non-level label, this
@@ -75,8 +75,8 @@ export function buildGradePrompt(
   const examName = exam?.name ?? "the Icelandic exam";
   const cefr: CefrLevel | null = isCefrLevel(item.cefr)
     ? (item.cefr as CefrLevel)
-    : isCefrLevel(exam?.cefr)
-      ? (exam!.cefr as CefrLevel)
+    : isCefrLevel(exam?.goalCefr ?? exam?.cefr) // the citizenship test is A1–A2; its tasks are marked at the goal, A2
+      ? ((exam!.goalCefr ?? exam!.cefr) as CefrLevel)
       : null;
   const levelPhrase = cefr ?? "the task's own criteria";
   const isSpeaking = item.taskType === "SPEAKING_PROMPT";

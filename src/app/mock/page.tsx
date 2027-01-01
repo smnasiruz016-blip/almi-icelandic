@@ -7,7 +7,7 @@ import { MOCK_FORMS, mockItemsOf } from "@/lib/is/mocks";
 export const metadata: Metadata = {
   title: "Ríkisborgarapróf-style practice tests and timed Icelandic mocks",
   description:
-    "Two practice tests in the style of the Icelandic test for citizenship (A2): Hlustun, Lestur, Ritun and Tal, timed, with model answers. Plus short timed mocks for the University of Iceland entrance exam and CEFR A1–C1. Original AlmiIcelandic material.",
+    "Two practice tests in the style of the Icelandic test for citizenship (A1–A2): Hlustun, Lestur, Ritun and Tal, timed, with model answers. Plus short timed mocks for the University of Iceland entrance exam and CEFR A1–C1. Original AlmiIcelandic material.",
 };
 
 export default function MockListPage() {
