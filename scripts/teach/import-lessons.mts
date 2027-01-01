@@ -34,6 +34,20 @@ const man = j<{ packVersion: string; lessons: string[]; placement: string; place
 if (!/^\d{4}-\d{2}-\d{2}[.-][\w-]+$/.test(man.packVersion ?? "")) die('manifest.packVersion must look like "2026-12-28.1"');
 const raw = man.lessons.flatMap((f) => j<RawLesson[]>(join(PACK, f))), declared = j<DeclaredFile>(join(PACK, man.declared ?? "declared.json"));
 
+/** CORRECTIONS: a fact that changed after the pack was written, by a lead decision. The pack is not edited; the sentence is replaced here, and the import
+ *  stops when the old sentence is not found exactly once (then the pack was changed, and this entry must go). The same words stand in course-intro.json.
+ *  1 Jan 2027: the level of the citizenship test, https://island.is/en/icelandic-test-for-citizenship/what-is-tested, read 31 Dec 2026. */
+const CORRECTIONS: { lesson: string; note: number; from: Explain; to: Explain }[] = [{
+  lesson: "a1-13-eydublad", note: 0,
+  from: {"en": "island.is says the test is at level A2 and has four parts (listening, reading, writing and speaking).", "ur-Latn": "island.is kehta hai ke yeh test A2 level par hai aur is ke chaar hisse hain (sunna, parhna, likhna aur bolna).", "ar": "ويقول موقع «island.is» إنّ الاختبار في المستوى «A2» وله أربعة أجزاء (الاستماع والقراءة والكتابة والمحادثة)."},
+  to: {"en": "island.is says the test assesses proficiency in the A1–A2 range (page “What is tested?”, read on 31 December 2026), and that it has four parts (listening, reading, writing and speaking).", "ur-Latn": "island.is kehta hai ke yeh test A1–A2 ki range mein maharat jaanchta hai (safha “What is tested?”, 31 December 2026 ko parha gaya), aur is ke chaar hisse hain (sunna, parhna, likhna aur bolna).", "ar": "ويقول موقع «island.is» إنّ الاختبار يقيّم الكفاءة في النطاق «A1–A2» (صفحة «What is tested?»، قُرئت في 31 ديسمبر 2026)، وإنّ له أربعة أجزاء (الاستماع والقراءة والكتابة والمحادثة)."},
+}];
+for (const c of CORRECTIONS) for (const k of UI_LANGS) {
+  const text = raw.find((l) => l.id === c.lesson)?.notes?.[c.note]?.text;
+  if (!text || text[k].split(c.from[k]).length !== 2) die(`correction ${c.lesson}.notes[${c.note}].${k}: the old sentence is not there exactly once`);
+  text![k] = text![k].replace(c.from[k], () => c.to[k]);
+}
+
 /** THE VOICE PAIRS (the pack's rule): ◆B is Imran with Khalid, ◆C is Hina with Kristín, the teacher. Each pair is ONE Edge voice at two pitches. A pair that a
  *  listener cannot clearly tell apart is refused, and the dialogue the pack wrote for that case is used. Measured with scripts/audio/voice-pairs.py;
  *  the decision and its numbers: scripts/audio/voice-pairs.json. */
