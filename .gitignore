@@ -10,3 +10,10 @@ dist/
 
 .vercel
 .env*.local
+
+# Per-sentence audio pieces for the ear check (scripts/audio/render-teach.py). Regenerable; the clips in public/teach/audio are committed
+.audio-pieces/
+__pycache__/
+# working notes of a running ear check
+scripts/teach/audio/*.heard*.jsonl
+scripts/teach/audio/*.part*
