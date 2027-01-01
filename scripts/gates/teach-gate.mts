@@ -191,6 +191,7 @@ async function check(w: World): Promise<string[]> {
   await part("honesty", [w.strings, w.bundle, w.cap, w.inside], () => {
     const I = w.inside!, count = w.served.filter((l) => l.kind !== "review").length;
     if (count) need("honesty", I.COURSE_LINE.includes(`: ${count} A1 lessons`) && I.TALK_LINE.includes(`up to ${w.cap!.DAILY_TURNS} messages a day`), "the course lines name other numbers than the code gives");
+    if (count) need("honesty", String(I.COURSE_ABOUT).startsWith(`${w.served.length} lessons, `) && ["{COURSE_TITLE}", "{COURSE_ABOUT}"].every((x) => w.files["src/app/page.tsx"].includes(x)), "the course section of the home page is missing, or names another number of lessons than is served");
     need("honesty", /only the A1 \(beginner\) level for now/.test(I.ONLY_A1) && /AI-written, AI-reviewed/.test(I.ONLY_A1) && ["src/app/page.tsx", "src/app/pricing/page.tsx"].every((f) => /ONLY_A1\}/.test(w.files[f]) && /COURSE_LINE/.test(w.files[f])), "a visitor or a buyer is not told that there is only the A1 course, or who wrote it");
     need("honesty", w.served.every((l) => l.level === "A1"), "lessons above A1 are served: the texts that say there is only A1 must change");
     const claim = /\b(teachers?|native[- ]speakers?|humans?|experts?|linguists?|professionals?|professors?|tutors?)\b[^.]{0,40}\b(checked|verified|reviewed|approved|written|made|proofread)\b|\b(checked|verified|reviewed|approved|written|made|proofread)\b[^.]{0,20}\bby\b[^.]{0,25}\b(teachers?|native|humans?|experts?|linguists?|professionals?|professors?|tutors?)\b|(ustad|ahl-e-zaban|mahir\w*)\b[^.]{0,30}\b(check|verify|tasdeeq)|راجعه?ا? (معلم|مدرس|متحدث|خبير)|دققه?ا? (معلم|مدرس|متحدث|خبير)/iu;
@@ -294,6 +295,8 @@ const PLANTS: [string, string, (w: World) => void][] = [
   ["the Arabic screen shows the old price", "honesty", (w) => { const S = w.strings!.STRINGS; w.strings!.STRINGS = { ...S, ar: { ...S.ar, pro: S.ar.pro.replace("15", "12") } }; }],
   ["the price page is silent about A1", "honesty", (w) => src(w, "src/app/pricing/page.tsx", "ONLY_A1}", "COURSE_LINE}")],
   ["the course line promises 30 lessons", "honesty", (w) => { w.inside = { ...w.inside!, COURSE_LINE: "Icelandic course for beginners: 30 A1 lessons" }; }],
+  ["the home page promises 30 lessons", "honesty", (w) => { w.inside = { ...w.inside!, COURSE_ABOUT: "30 lessons, from the alphabet to everyday conversations." }; }],
+  ["the home page loses the course section", "honesty", (w) => src(w, "src/app/page.tsx", "{COURSE_TITLE}", "")],
   ["another quality line", "honesty", (w) => { const S = w.strings!.STRINGS; w.strings!.STRINGS = { ...S, en: { ...S.en, quality: "Verified lessons" } }; }],
   ["the guest exists in production", "guest", (w) => { w.guest!.guestsAllowed = () => true; }],
   ["the finished mark is counted as a right answer", "guest", (w) => { w.guest!.lessonRows = (l: Record<string, Record<string, 0 | 1>>) => Object.entries(l).map(([lessonId, answers]) => ({ lessonId, answers, done: "" in answers })) as never; }],
