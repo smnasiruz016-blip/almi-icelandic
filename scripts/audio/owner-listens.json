@@ -1,0 +1,665 @@
+{
+ "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "clips": {
+  "y0003": {
+   "text": "B",
+   "sha": "7c6ad59ebf6957e4",
+   "heardBySoftware": "fé",
+   "evidence": "written: fé"
+  },
+  "y0004": {
+   "text": "D",
+   "sha": "d1890aac2e9b3ae0",
+   "heardBySoftware": "fé",
+   "evidence": "written: fé"
+  },
+  "y0005": {
+   "text": "Ð",
+   "sha": "7644f4c26f17b148",
+   "heardBySoftware": "það",
+   "evidence": "written: það"
+  },
+  "y0007": {
+   "text": "É",
+   "sha": "3c8b67982ef63a08",
+   "heardBySoftware": "ég",
+   "evidence": "written: ég"
+  },
+  "y0009": {
+   "text": "G",
+   "sha": "11d5b29bd0f404ef",
+   "heardBySoftware": "í",
+   "evidence": "written: í"
+  },
+  "y0010": {
+   "text": "H",
+   "sha": "32f66c4b5be398bc",
+   "heardBySoftware": "ha",
+   "evidence": "written: ha"
+  },
+  "y0011": {
+   "text": "I",
+   "sha": "cbd502d47d169732",
+   "heardBySoftware": "í",
+   "evidence": "written: í"
+  },
+  "y0013": {
+   "text": "J",
+   "sha": "3309793b043be976",
+   "heardBySoftware": "í",
+   "evidence": "written: í"
+  },
+  "y0018": {
+   "text": "O",
+   "sha": "2f81016a37e9ad81",
+   "heardBySoftware": "og",
+   "evidence": "written: og"
+  },
+  "y0022": {
+   "text": "S",
+   "sha": "b23078e83fd18f9d",
+   "heardBySoftware": "vissir",
+   "evidence": "written: vissir"
+  },
+  "y0023": {
+   "text": "T",
+   "sha": "1e19f6e057e64184",
+   "heardBySoftware": "þig",
+   "evidence": "written: þig"
+  },
+  "y0024": {
+   "text": "U",
+   "sha": "a8726a284c069ae0",
+   "heardBySoftware": "ið",
+   "evidence": "written: ið"
+  },
+  "y0027": {
+   "text": "X",
+   "sha": "b8b47969cc5433a8",
+   "heardBySoftware": "eins",
+   "evidence": "written: eins"
+  },
+  "y0028": {
+   "text": "Y",
+   "sha": "0e130bbeb79ab163",
+   "heardBySoftware": "í",
+   "evidence": "written: í"
+  },
+  "y0034": {
+   "text": "hæ",
+   "sha": "2df7b05535262c55",
+   "heardBySoftware": "hæ",
+   "evidence": "written: hæ; 0.51 s, rendered again 0.50 s; against hæð: clip +7.1, its own recording -3.3; against Hæi: clip +8.3, its own recording +8.1 TOO NEAR"
+  },
+  "y0042": {
+   "text": "velkominn",
+   "sha": "8b35404c81449d24",
+   "heardBySoftware": "velkomin",
+   "evidence": "written: velkomin"
+  },
+  "y0056": {
+   "text": "níu",
+   "sha": "74d726fc46d3b804",
+   "heardBySoftware": "níu",
+   "evidence": "written: níu; 0.51 s, rendered again 0.49 s; against tíu: clip +10.3, its own recording -5.3; against Nýju: clip +2.3, its own recording +2.2 TOO NEAR"
+  },
+  "y0061": {
+   "text": "Fimm, sex, sjö.",
+   "sha": "4bf866b91bd34974",
+   "heardBySoftware": "fimm sex sjö",
+   "evidence": "written: fimm sex sjö; 1.35 s, rendered again 1.35 s; against Fimmtíu, sex, sjö.: clip +11.1, its own recording -16.3; against Fim, sex, sjö: clip +1.7, its own recording -0.1 TOO NEAR"
+  },
+  "y0073": {
+   "text": "Velkominn!",
+   "sha": "25e67032f96a1bfa",
+   "heardBySoftware": "velkomin",
+   "evidence": "written: velkomin"
+  },
+  "y0086": {
+   "text": "A, Á, O, Ó, U, Ú.",
+   "sha": "4f204452992d9aac",
+   "heardBySoftware": "a á og ó ú",
+   "evidence": "written: a á og ó ú"
+  },
+  "y0087": {
+   "text": "E, É, Æ, Ö, I, Í.",
+   "sha": "fec5073d9fec4956",
+   "heardBySoftware": "e ég æ öi í",
+   "evidence": "written: e ég æ öi í"
+  },
+  "y0088": {
+   "text": "Þ, Ð, D, T, B, P.",
+   "sha": "94b7b5819bf50078",
+   "heardBySoftware": "þurfti til til píu pí",
+   "evidence": "written: þurfti til til píu pí"
+  },
+  "y0089": {
+   "text": "F, V, G, K, H, J.",
+   "sha": "6c0b736a4aef88d8",
+   "heardBySoftware": "þig veki kei",
+   "evidence": "written: þig veki kei"
+  },
+  "y0090": {
+   "text": "L, M, S, X, Y, Ý.",
+   "sha": "19d0672e0812e968",
+   "heardBySoftware": "liminn sex í í",
+   "evidence": "written: liminn sex í í"
+  },
+  "y0091": {
+   "text": "Halló! Einar: e, i, enn, a, err.",
+   "sha": "211147a780e60bdd",
+   "heardBySoftware": "halló einar ír",
+   "evidence": "written: halló einar ír"
+  },
+  "y0098": {
+   "text": "Gott kvöld! Hlustaðu: A, Á, B.",
+   "sha": "f96942eb8e935c1c",
+   "heardBySoftware": "gott kvöld hlustaðu á á",
+   "evidence": "written: gott kvöld hlustaðu á á"
+  },
+  "y0118": {
+   "text": "nafn",
+   "sha": "1f3bc93ef569bf00",
+   "heardBySoftware": "nafn",
+   "evidence": "written: nafn; 0.21 s, rendered again 0.21 s; against safn: clip +4.4, its own recording -4.0; against Nabb: clip +3.8, its own recording +4.2 TOO NEAR"
+  },
+  "y0124": {
+   "text": "úrdú",
+   "sha": "84ea08ee03a19ee7",
+   "heardBySoftware": "úr því",
+   "evidence": "written: úr því"
+  },
+  "y0134": {
+   "text": "Khalid talar arabísku og ensku.",
+   "sha": "3b96606d43abac48",
+   "heardBySoftware": "kali talar arabísku og ensku",
+   "evidence": "written: kali talar arabísku og ensku"
+  },
+  "y0154": {
+   "text": "Hæ, ég heiti Hina.",
+   "sha": "4b91c25ac40085ed",
+   "heardBySoftware": "hæ ég heiti hina",
+   "evidence": "written: hæ ég heiti hina; 1.12 s, rendered again 1.12 s; against Hæ, ég heitir Hina.: clip +3.8, its own recording -0.1; against Hæi, ég heiti Hina: clip +8.1, its own recording +4.3 TOO NEAR"
+  },
+  "y0164": {
+   "text": "Khalid talar arabísku og ensku.",
+   "sha": "788ea12fbb79714e",
+   "heardBySoftware": "kali talar arabísku og ensku",
+   "evidence": "written: kali talar arabísku og ensku"
+  },
+  "y0191": {
+   "text": "ekki",
+   "sha": "f7fa79772db4166f",
+   "heardBySoftware": "ekki",
+   "evidence": "written: ekki; 0.53 s, rendered again 0.53 s; against drekk: clip +8.0, its own recording -3.2; against Ækki: clip +8.5, its own recording +6.7 TOO NEAR"
+  },
+  "y0212": {
+   "text": "Sonur hennar heitir Yusuf.",
+   "sha": "0eb00d5c4d315052",
+   "heardBySoftware": "sonur hennar heitir ísif",
+   "evidence": "written: sonur hennar heitir ísif"
+  },
+  "y0226": {
+   "text": "Nei, ekki ennþá. En þú?",
+   "sha": "f14f62fdcc0670d2",
+   "heardBySoftware": "nei ekki ennþá en þú",
+   "evidence": "written: nei ekki ennþá en þú; 2.44 s, rendered again 2.44 s; against Nei, ekki ennþá. Enn þú?: clip +6.3, its own recording +5.4 TOO NEAR"
+  },
+  "y0227": {
+   "text": "Ég á son. Hann heitir Yusuf.",
+   "sha": "e47b7c387d7fb4d0",
+   "heardBySoftware": "ég á son hann heitir ísif",
+   "evidence": "written: ég á son hann heitir ísif"
+  },
+  "y0231": {
+   "text": "Konan mín heitir Rania.",
+   "sha": "9d59409ebbc57629",
+   "heardBySoftware": "kona mín heitir rani",
+   "evidence": "written: kona mín heitir rani"
+  },
+  "y1034": {
+   "text": "Maðurinn minn er rafvirki. En þú, Khalid?",
+   "sha": "728ae6587ea6dbf5",
+   "heardBySoftware": "maðurinn minnir afverki en þú kalit",
+   "evidence": "written: maðurinn minnir afverki en þú kalit"
+  },
+  "y0285": {
+   "text": "Halló! Hvað heitir þú?",
+   "sha": "ec34c0ae51461415",
+   "heardBySoftware": "halló hvað heitir þú",
+   "evidence": "written: halló hvað heitir þú; 2.21 s, rendered again 2.21 s; against Halló! Hvað heiti þú?: clip +8.3, its own recording +5.6 TOO NEAR; against Hattló. Hvað heiti þú: clip +17.9, its own recording +6.6"
+  },
+  "y0293": {
+   "text": "Ég er rafvirki. Ég vinn hjá fyrirtæki.",
+   "sha": "adf31818617e1632",
+   "heardBySoftware": "ég rafvirki ég vinn hjá fyrirtæki",
+   "evidence": "written: ég rafvirki ég vinn hjá fyrirtæki"
+  },
+  "y0298": {
+   "text": "Ég bý í Reykjavík.",
+   "sha": "4cd15d52396227e3",
+   "heardBySoftware": "ég bý í reykjavík",
+   "evidence": "written: ég bý í reykjavík; 0.98 s, rendered again 0.97 s; against Ég býr í Reykjavík.: clip +5.5, its own recording -4.4; against Ég býi Reykjavík: clip +9.3, its own recording +7.9 TOO NEAR"
+  },
+  "y0301": {
+   "text": "Halló! Hvað heitir þú?",
+   "sha": "c08df426186d78ee",
+   "heardBySoftware": "halló hvað heitir þú",
+   "evidence": "written: halló hvað heitir þú; 2.21 s, rendered again 2.21 s; against Halló! Hvað heiti þú?: clip +8.3, its own recording +5.1 TOO NEAR; against Hadló. Hvað heiti þú: clip +12.9, its own recording +9.7 TOO NEAR"
+  },
+  "y0306": {
+   "text": "morgunn",
+   "sha": "fd212f44574871fb",
+   "heardBySoftware": "morgun",
+   "evidence": "written: morgun"
+  },
+  "y0333": {
+   "text": "Á morgnana borða ég morgunmat.",
+   "sha": "e6641e1c65a349b8",
+   "heardBySoftware": "á morgnana borða ég morgunmat",
+   "evidence": "written: á morgnana borða ég morgunmat; 1.66 s, rendered again 1.66 s; against Á morgnana borðað ég morgunmat.: clip +8.5, its own recording +7.6 TOO NEAR"
+  },
+  "y0339": {
+   "text": "Þú vaknar alltaf snemma!",
+   "sha": "3e2a61cac259fa3b",
+   "heardBySoftware": "þú vaknar alltaf snemma",
+   "evidence": "written: þú vaknar alltaf snemma; 1.10 s, rendered again 1.10 s; against Þú vakna alltaf snemma!: clip +8.8, its own recording +0.6; against Þú vatnar alltaf snemma: clip +0.3, its own recording -0.1 TOO NEAR"
+  },
+  "y0347": {
+   "text": "Takk. Vaknar þú snemma?",
+   "sha": "9091d38ea4020bbc",
+   "heardBySoftware": "takk vaknar þú snemma",
+   "evidence": "written: takk vaknar þú snemma; 2.52 s, rendered again 2.52 s; against Takk. Vakna þú snemma?: clip +0.5, its own recording -0.3 TOO NEAR; against Takk. Vatna þú snemma: clip +1.8, its own recording -1.0"
+  },
+  "y0373": {
+   "text": "maí",
+   "sha": "a95a7fa944c06d8a",
+   "heardBySoftware": "maí",
+   "evidence": "written: maí; 0.54 s, rendered again 0.54 s; against mín: clip +10.1, its own recording -6.6; against mæi: clip +5.6, its own recording +5.7 TOO NEAR"
+  },
+  "y0401": {
+   "text": "Ég á afmæli fjórða febrúar. En þú?",
+   "sha": "f9cc602326c28e1b",
+   "heardBySoftware": "ég á afmælið fjórða febrúar en þú",
+   "evidence": "written: ég á afmælið fjórða febrúar en þú"
+  },
+  "y1048": {
+   "text": "Já, það er kalt!",
+   "sha": "c178be6aed89b869",
+   "heardBySoftware": "já það er kalt",
+   "evidence": "written: já það er kalt; 1.12 s, rendered again 1.12 s; against Sjá, það er kalt!: clip +5.1, its own recording -0.2; against Já, það er kallt: clip +9.7, its own recording +9.5 TOO NEAR"
+  },
+  "y0418": {
+   "text": "Ég á afmæli fjórða febrúar.",
+   "sha": "d903cce1a3cd6348",
+   "heardBySoftware": "ég á afmæli fjórða febrúar",
+   "evidence": "written: ég á afmæli fjórða febrúar; 1.49 s, rendered again 1.49 s; against Ég á afmælið fjórða febrúar.: clip +0.6, its own recording -1.1 TOO NEAR"
+  },
+  "y0420": {
+   "text": "Ég á afmæli fjórða febrúar.",
+   "sha": "50b00f9da0f16d2b",
+   "heardBySoftware": "ég á afmælið fjórða febrúar",
+   "evidence": "written: ég á afmælið fjórða febrúar"
+  },
+  "y0427": {
+   "text": "apótek",
+   "sha": "af1d2c75c104429d",
+   "heardBySoftware": "apótek",
+   "evidence": "written: apótek; 0.77 s, rendered again 0.77 s; against apótekið: clip +6.9, its own recording -9.0; against Apotek: clip +10.7, its own recording +8.1 TOO NEAR"
+  },
+  "y0434": {
+   "text": "langt",
+   "sha": "72d40e815f9b27d7",
+   "heardBySoftware": "langt",
+   "evidence": "written: langt; 0.64 s, rendered again 0.64 s; against land: clip +4.5, its own recording -2.0; against Lant: clip +5.3, its own recording +3.4 TOO NEAR"
+  },
+  "y0436": {
+   "text": "hægri",
+   "sha": "010319e980fbf886",
+   "heardBySoftware": "hæri",
+   "evidence": "written: hæri"
+  },
+  "y0437": {
+   "text": "beint áfram",
+   "sha": "ac4d938937fa8081",
+   "heardBySoftware": "beint áfram",
+   "evidence": "written: beint áfram; 0.81 s, rendered again 0.81 s; against seint áfram: clip +3.9, its own recording -3.3; against Bengt áfram: clip +5.4, its own recording +4.9 TOO NEAR"
+  },
+  "y0439": {
+   "text": "á móti",
+   "sha": "62bcc4e389e27daa",
+   "heardBySoftware": "á móti",
+   "evidence": "written: á móti; 0.61 s, rendered again 0.61 s; against á dóttir: clip +17.1, its own recording -6.3; against Amóti: clip +6.7, its own recording +4.8 TOO NEAR"
+  },
+  "y0441": {
+   "text": "beygja",
+   "sha": "9ae8025fc0e443b4",
+   "heardBySoftware": "beygja",
+   "evidence": "written: beygja; 0.54 s, rendered again 0.54 s; against byrja: clip +3.1, its own recording -7.8; against Begja: clip +10.6, its own recording +10.8 TOO NEAR"
+  },
+  "y0449": {
+   "text": "Hvar er apótekið?",
+   "sha": "000aa1401776b64f",
+   "heardBySoftware": "hvar er apótekið",
+   "evidence": "written: hvar er apótekið; 0.94 s, rendered again 0.94 s; against Var er apótekið?: clip +7.4, its own recording -0.7; against Hvar er apotekið: clip +7.1, its own recording +6.9 TOO NEAR"
+  },
+  "y0453": {
+   "text": "Beygðu til hægri á horninu.",
+   "sha": "4983b9bfa4e60d51",
+   "heardBySoftware": "beiði til hægri á horninu",
+   "evidence": "written: beiði til hægri á horninu"
+  },
+  "y1054": {
+   "text": "Er moska hérna nálægt?",
+   "sha": "51a2e145964c8e7d",
+   "heardBySoftware": "er moska hérna nálægt",
+   "evidence": "written: er moska hérna nálægt; 1.16 s, rendered again 1.16 s; against Fer moska hérna nálægt?: clip +6.9, its own recording -3.7; against Er moska hérna nálegt: clip +2.6, its own recording +1.4 TOO NEAR"
+  },
+  "y0475": {
+   "text": "Beygðu til hægri á horninu.",
+   "sha": "5a58d1c47bfa8ed9",
+   "heardBySoftware": "beiði til hægri á horninu",
+   "evidence": "written: beiði til hægri á horninu"
+  },
+  "y0525": {
+   "text": "Leigubílar eru til hægri.",
+   "sha": "fd459edf3f80cb95",
+   "heardBySoftware": "leigubílar eru til hægri",
+   "evidence": "written: leigubílar eru til hægri; 1.43 s, rendered again 1.43 s; against Leigubílar eruð til hægri.: clip +9.0, its own recording +8.2 TOO NEAR"
+  },
+  "y0554": {
+   "text": "halal",
+   "sha": "5010eaaba1428388",
+   "heardBySoftware": "halar",
+   "evidence": "written: halar"
+  },
+  "y0567": {
+   "text": "Brauðið kostar sjö hundruð krónur.",
+   "sha": "5e048f47598dddad",
+   "heardBySoftware": "brauðið kostar sjö hundruð krónur",
+   "evidence": "written: brauðið kostar sjö hundruð krónur; 1.83 s, rendered again 1.83 s; against Brauðið kosta sjö hundruð krónur.: clip +3.7, its own recording +3.0 TOO NEAR"
+  },
+  "y0581": {
+   "text": "Hvað kostar poki af hrísgrjónum?",
+   "sha": "ea73c39fcfd27a85",
+   "heardBySoftware": "hvað kostar poki af frískrjónum",
+   "evidence": "written: hvað kostar poki af frískrjónum"
+  },
+  "y0586": {
+   "text": "Þetta eru þrettán hundruð krónur.",
+   "sha": "1e31291dba412505",
+   "heardBySoftware": "þetta eru þrettán hundruð krónur",
+   "evidence": "written: þetta eru þrettán hundruð krónur; 1.58 s, rendered again 1.58 s; against Þetta eruð þrettán hundruð krónur.: clip +4.5, its own recording +4.2 TOO NEAR"
+  },
+  "y0597": {
+   "text": "Er kjötið halal?",
+   "sha": "588fece20d7dd0a4",
+   "heardBySoftware": "er kjötið halað",
+   "evidence": "written: er kjötið halað"
+  },
+  "y0614": {
+   "text": "þjónn",
+   "sha": "b69c573f38fdfef5",
+   "heardBySoftware": "þjóð",
+   "evidence": "written: þjóð"
+  },
+  "y0622": {
+   "text": "Má ég borga með korti?",
+   "sha": "d6482f4bac49bf7a",
+   "heardBySoftware": "má ég borga mér korti",
+   "evidence": "written: má ég borga mér korti"
+  },
+  "y0624": {
+   "text": "Get ég borgað með korti?",
+   "sha": "9761ad7b676aaf1e",
+   "heardBySoftware": "get ég borgað mér korti",
+   "evidence": "written: get ég borgað mér korti"
+  },
+  "y0625": {
+   "text": "Ég borða ekki svínakjöt.",
+   "sha": "7aa218528efe9357",
+   "heardBySoftware": "ég borða ekki svínakjöt",
+   "evidence": "written: ég borða ekki svínakjöt; 1.35 s, rendered again 1.35 s; against Ég borðað ekki svínakjöt.: clip +12.2, its own recording +11.6 TOO NEAR"
+  },
+  "y0626": {
+   "text": "Ég drekk ekki áfengi.",
+   "sha": "503fe8ae91693be5",
+   "heardBySoftware": "ég drekk ekki áfengi",
+   "evidence": "written: ég drekk ekki áfengi; 1.12 s, rendered again 1.12 s; against Ég drekka ekki áfengi.: clip +3.3, its own recording +2.1 TOO NEAR"
+  },
+  "y0627": {
+   "text": "Te án sykurs, takk.",
+   "sha": "f29653009d021ff3",
+   "heardBySoftware": "til án sykurs takk",
+   "evidence": "written: til án sykurs takk"
+  },
+  "y0635": {
+   "text": "Já, te með mjólk.",
+   "sha": "005055abca20fa7d",
+   "heardBySoftware": "já temur mjólk",
+   "evidence": "written: já temur mjólk"
+  },
+  "y0637": {
+   "text": "Nei takk. Námskeiðið byrjar klukkan hálf sex.",
+   "sha": "b2e72c418897138b",
+   "heardBySoftware": "nei takk námskeiði byrjar klukkan hálfsex",
+   "evidence": "written: nei takk námskeiði byrjar klukkan hálfsex"
+  },
+  "y0645": {
+   "text": "Já. Viltu borga með korti?",
+   "sha": "e47df46fe4790be3",
+   "heardBySoftware": "já viltu borga mér korti",
+   "evidence": "written: já viltu borga mér korti"
+  },
+  "y0651": {
+   "text": "Ég drekk ekki áfengi.",
+   "sha": "25a4199fca63df11",
+   "heardBySoftware": "ég drekk ekki áfengi",
+   "evidence": "written: ég drekk ekki áfengi; 1.01 s, rendered again 1.01 s; against Ég drekka ekki áfengi.: clip +4.3, its own recording +2.8 TOO NEAR"
+  },
+  "y0652": {
+   "text": "Ég borða ekki svínakjöt.",
+   "sha": "1eb177770852f4ee",
+   "heardBySoftware": "ég borða ekki svínakjöt",
+   "evidence": "written: ég borða ekki svínakjöt; 1.35 s, rendered again 1.35 s; against Ég borðað ekki svínakjöt.: clip +12.2, its own recording +11.4 TOO NEAR"
+  },
+  "y0663": {
+   "text": "kjóll",
+   "sha": "346f4dd50a470a47",
+   "heardBySoftware": "tjót",
+   "evidence": "written: tjót"
+  },
+  "y0664": {
+   "text": "trefill",
+   "sha": "29659979752348c2",
+   "heardBySoftware": "tefill",
+   "evidence": "written: tefill"
+  },
+  "y0670": {
+   "text": "grænn",
+   "sha": "fe47857b71651765",
+   "heardBySoftware": "græn",
+   "evidence": "written: græn"
+  },
+  "y0672": {
+   "text": "ódýr",
+   "sha": "80b7a0225b1b6600",
+   "heardBySoftware": "og dýr",
+   "evidence": "written: og dýr"
+  },
+  "y0698": {
+   "text": "Hún kostar tuttugu og fimm þúsund krónur.",
+   "sha": "14fee642fedc1e96",
+   "heardBySoftware": "hún kostar tuttugu og fimm þúsund krónur",
+   "evidence": "written: hún kostar tuttugu og fimm þúsund krónur; 2.29 s, rendered again 2.29 s; against Hún kosta tuttugu og fimm þúsund krónur.: clip +3.3, its own recording +1.3 TOO NEAR"
+  },
+  "y0728": {
+   "text": "gluggi",
+   "sha": "38d62ee4e52dcd89",
+   "heardBySoftware": "klukki",
+   "evidence": "written: klukki"
+  },
+  "y0743": {
+   "text": "Sófinn er í stofunni.",
+   "sha": "3609e1b09b5c8fe2",
+   "heardBySoftware": "sófin er í stofunni",
+   "evidence": "written: sófin er í stofunni"
+  },
+  "y0759": {
+   "text": "Ég kem á morgun klukkan níu.",
+   "sha": "8148b2c6cf1ca5c1",
+   "heardBySoftware": "ég kem á morgun klukkan níu",
+   "evidence": "written: ég kem á morgun klukkan níu; 1.45 s, rendered again 1.45 s; against Ég kem á morgunn klukkan níu.: clip +7.2, its own recording +7.2 TOO NEAR"
+  },
+  "y0784": {
+   "text": "magi",
+   "sha": "bb7bce2a40da272d",
+   "heardBySoftware": "maggi",
+   "evidence": "written: maggi"
+  },
+  "y0823": {
+   "text": "Þú verður að drekka mikið te og sofa.",
+   "sha": "c3bd84c92e46ae00",
+   "heardBySoftware": "þú verður að drekka mikið til og sofa",
+   "evidence": "written: þú verður að drekka mikið til og sofa"
+  },
+  "y0854": {
+   "text": "opinn",
+   "sha": "f5c7fa684d47cb7b",
+   "heardBySoftware": "opin",
+   "evidence": "written: opin"
+  },
+  "y0860": {
+   "text": "Fornafn: Hina. Eftirnafn: Qureshi.",
+   "sha": "92df7a3d645e3b51",
+   "heardBySoftware": "fornafn hina eftirnafn kúrusi",
+   "evidence": "written: fornafn hina eftirnafn kúrusi"
+  },
+  "y0864": {
+   "text": "Á ég að skrifa heimilisfangið hér?",
+   "sha": "eb609a00c7d59e59",
+   "heardBySoftware": "á ég að skrifa heimilisfangið hér",
+   "evidence": "written: á ég að skrifa heimilisfangið hér; 1.80 s, rendered again 1.80 s; against Á ég að skrifað heimilisfangið hér?: clip +7.1, its own recording +6.7 TOO NEAR"
+  },
+  "y0868": {
+   "text": "Þú verður að fylla út þetta eyðublað.",
+   "sha": "3d575fc661726155",
+   "heardBySoftware": "þú verður að fylla út þetta eyðiblað",
+   "evidence": "written: þú verður að fylla út þetta eyðiblað"
+  },
+  "y0876": {
+   "text": "Ég er fædd fjórða febrúar í Faisalabad.",
+   "sha": "6af04f8202019a84",
+   "heardBySoftware": "ég er fædd fjórða febrúar í freysalabat",
+   "evidence": "written: ég er fædd fjórða febrúar í freysalabat"
+  },
+  "y0879": {
+   "text": "Góðan daginn. Þú verður að fylla út þetta eyðublað.",
+   "sha": "ad70e1cc9a8737be",
+   "heardBySoftware": "góðan daginn þú verður að fylla út þetta eyðiblað",
+   "evidence": "written: góðan daginn þú verður að fylla út þetta eyðiblað"
+  },
+  "y0887": {
+   "text": "Þú verður að fylla út eyðublaðið.",
+   "sha": "d5eed7970487fcba",
+   "heardBySoftware": "þú verður að fylla út eyðiblaðið",
+   "evidence": "written: þú verður að fylla út eyðiblaðið"
+  },
+  "y0888": {
+   "text": "Ég er fædd fjórða febrúar í Faisalabad.",
+   "sha": "52bcea192eb5ac6b",
+   "heardBySoftware": "ég er fædd fjórða febrúar í feysalabat",
+   "evidence": "written: ég er fædd fjórða febrúar í feysalabat"
+  },
+  "y0889": {
+   "text": "Ég er giftur og konan mín heitir Rania.",
+   "sha": "69b3c2b4cf4cc3f3",
+   "heardBySoftware": "ég er giftur og kona mín heitir rani",
+   "evidence": "written: ég er giftur og kona mín heitir rani"
+  },
+  "y0892": {
+   "text": "Ég er fæddur fjórða febrúar. / Ég er fædd fjórða febrúar.",
+   "sha": "557656e2a00181f1",
+   "heardBySoftware": "ég er fædd fjórða febrúar",
+   "evidence": "written: ég er fædd fjórða febrúar"
+  },
+  "y0919": {
+   "text": "Á morgun ætla ég að spila krikket.",
+   "sha": "6f903c4306ed67e8",
+   "heardBySoftware": "á morgun ætla ég að spila krikkið",
+   "evidence": "written: á morgun ætla ég að spila krikkið"
+  },
+  "y1075": {
+   "text": "Laugardaginn sjötta febrúar verðum við með veislu heima. Viljið þið Rania koma?",
+   "sha": "a845ee93ca1382e7",
+   "heardBySoftware": "laugardaginn sjötta febrúar verðum við með veislu heima viljið þið rani að koma",
+   "evidence": "written: laugardaginn sjötta febrúar verðum við með veislu heima viljið þið rani að koma"
+  },
+  "y0944": {
+   "text": "Á sunnudaginn ætla ég að spila krikket.",
+   "sha": "8475db75b3be338a",
+   "heardBySoftware": "á sunnudaginn ætla ég að spila krikkið",
+   "evidence": "written: á sunnudaginn ætla ég að spila krikkið"
+  },
+  "y0973": {
+   "text": "Hún hefur skrifað póstkort.",
+   "sha": "b504363accb4cb22",
+   "heardBySoftware": "hún hefur skrifað póstkort",
+   "evidence": "written: hún hefur skrifað póstkort; 1.44 s, rendered again 1.44 s; against Hún hefur skrifa póstkort.: clip +6.3, its own recording +5.8 TOO NEAR"
+  },
+  "y0977": {
+   "text": "Hæ Rania! Það var frábært.",
+   "sha": "e5d4f3d4903d7ddc",
+   "heardBySoftware": "hæranía það var frábært",
+   "evidence": "written: hæranía það var frábært"
+  },
+  "y0983": {
+   "text": "Ég hef spilað krikket með Imran.",
+   "sha": "0b2f288b29010e4b",
+   "heardBySoftware": "ég hef spilað krikki með imran",
+   "evidence": "written: ég hef spilað krikki með imran"
+  },
+  "y0994": {
+   "text": "Og ég skrifa skilaboð.",
+   "sha": "2d335943f2acaeb4",
+   "heardBySoftware": "og ég skrifa skilaboð",
+   "evidence": "written: og ég skrifa skilaboð; 1.19 s, rendered again 1.20 s; against Og ég skrifað skilaboð.: clip +5.2, its own recording +1.3 TOO NEAR"
+  },
+  "y0998": {
+   "text": "Ég hef spilað krikket með Imran.",
+   "sha": "63dacecb56534706",
+   "heardBySoftware": "ég hef spilað krikkinn með imran",
+   "evidence": "written: ég hef spilað krikkinn með imran"
+  },
+  "y0999": {
+   "text": "Við höfum borðað fisk og hrísgrjón.",
+   "sha": "3ebd0786d728ed22",
+   "heardBySoftware": "við höfum borðað fisk og hrísgrjón",
+   "evidence": "written: við höfum borðað fisk og hrísgrjón; 1.62 s, rendered again 1.62 s; against Við höfum borða fisk og hrísgrjón.: clip +4.1, its own recording +3.8 TOO NEAR"
+  },
+  "y1000": {
+   "text": "Hún hefur skrifað póstkort.",
+   "sha": "b5e63e747dc3ad5d",
+   "heardBySoftware": "hún hefur skrifað póstkort",
+   "evidence": "written: hún hefur skrifað póstkort; 1.44 s, rendered again 1.44 s; against Hún hefur skrifa póstkort.: clip +6.5, its own recording +5.8 TOO NEAR"
+  },
+  "y1003": {
+   "text": "Við höfum séð foss.",
+   "sha": "b42921f42b5515ca",
+   "heardBySoftware": "við höfum séð foss",
+   "evidence": "written: við höfum séð foss; 1.12 s, rendered again 1.12 s; against Við höfuð séð foss.: clip +7.5, its own recording +4.1 TOO NEAR"
+  },
+  "y1082": {
+   "text": "Velkominn, Khalid!",
+   "sha": "5c68a7d947455392",
+   "heardBySoftware": "velkominn kalit",
+   "evidence": "written: velkominn kalit; 1.20 s, rendered again 1.20 s; against Velkomin, Khalid!: clip +0.9, its own recording +1.3 TOO NEAR"
+  },
+  "y1090": {
+   "text": "Spilar þú krikket á morgun?",
+   "sha": "1f02831c3fcb0cc5",
+   "heardBySoftware": "spilar þú krikkið á morgun",
+   "evidence": "written: spilar þú krikkið á morgun"
+  }
+ }
+}

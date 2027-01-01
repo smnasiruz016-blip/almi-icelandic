@@ -1,0 +1,10259 @@
+{
+ "packVersion": "2026-12-29.2",
+ "jobs": [
+  {
+   "id": "y0001",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "A",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0002",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0003",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "B",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0004",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "D",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0005",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0006",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "E",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0007",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "É",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0008",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "F",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0009",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "G",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0010",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "H",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0011",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0012",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0013",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "J",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0014",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "K",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0015",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "L",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0016",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "M",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0017",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "N",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0018",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "O",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0019",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ó",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0020",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "P",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0021",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "R",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0022",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "S",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0023",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "T",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0024",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0025",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ú",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0026",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "V",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0027",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "X",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0028",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0029",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ý",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0030",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þ",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0031",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Æ",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0032",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ö",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0033",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "halló",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0034",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hæ",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0035",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "góðan dag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0036",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "gott kvöld",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0037",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bless",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0038",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "takk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0039",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "gjörðu svo vel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0040",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fyrirgefðu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0041",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "afsakið",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0042",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "velkominn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0043",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sæll",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0044",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "já",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0045",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "nei",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0046",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hlusta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0047",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "núll",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "y0048",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "einn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0049",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "tveir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0050",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þrír",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0051",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fjórir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0052",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fimm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0053",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sex",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0054",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sjö",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0055",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "átta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0056",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "níu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0057",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "tíu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0058",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hæ! H, Æ."
+    }
+   ]
+  },
+  {
+   "id": "y0059",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina: há, i, enn, a."
+    }
+   ]
+  },
+  {
+   "id": "y0060",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Einn, tveir, þrír."
+    }
+   ]
+  },
+  {
+   "id": "y0061",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Fimm, sex, sjö."
+    }
+   ]
+  },
+  {
+   "id": "y0062",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, takk."
+    }
+   ]
+  },
+  {
+   "id": "y0063",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld!"
+    }
+   ]
+  },
+  {
+   "id": "y0064",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk. — Gjörðu svo vel."
+    }
+   ]
+  },
+  {
+   "id": "y0065",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Barn, dagur, hafa."
+    }
+   ]
+  },
+  {
+   "id": "y0066",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Bless!"
+    }
+   ]
+  },
+  {
+   "id": "y0067",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ísland. Reykjavík. Afsakið."
+    }
+   ]
+  },
+  {
+   "id": "y0068",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Halló! Takk."
+    }
+   ]
+  },
+  {
+   "id": "y0069",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0070",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Gott kvöld.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0071",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Khalid Mansour?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0072",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0073",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Velkominn!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0074",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0075",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hlustaðu: einn, tveir, þrír.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0076",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Einn, tveir, þrír.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0077",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já! Gjörðu svo vel.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0078",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk fyrir.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0079",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Halló!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0080",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Halló. Hina Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0081",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Fyrirgefðu?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0082",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina: há, i, enn, a.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0083",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk. Velkomin!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0084",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk. Bless!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0085",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Bless!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0086",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "A, Á, O, Ó, U, Ú."
+    }
+   ]
+  },
+  {
+   "id": "y0087",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "E, É, Æ, Ö, I, Í."
+    }
+   ]
+  },
+  {
+   "id": "y0088",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þ, Ð, D, T, B, P."
+    }
+   ]
+  },
+  {
+   "id": "y0089",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "F, V, G, K, H, J."
+    }
+   ]
+  },
+  {
+   "id": "y0090",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "L, M, S, X, Y, Ý."
+    }
+   ]
+  },
+  {
+   "id": "y0091",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Halló! Einar: e, i, enn, a, err."
+    }
+   ]
+  },
+  {
+   "id": "y0092",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld! Hlustaðu: fimm, fjórir, sex, sjö."
+    }
+   ]
+  },
+  {
+   "id": "y0093",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Núll, átta, níu, tíu."
+    }
+   ]
+  },
+  {
+   "id": "y0094",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld!"
+    }
+   ]
+  },
+  {
+   "id": "y0095",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina: há, i, enn, a."
+    }
+   ]
+  },
+  {
+   "id": "y0096",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gjörðu svo vel. — Takk."
+    }
+   ]
+  },
+  {
+   "id": "y0097",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Fyrirgefðu! Bless!"
+    }
+   ]
+  },
+  {
+   "id": "y0098",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld! Hlustaðu: A, Á, B.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0099",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ég",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0100",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þú",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0101",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hann",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0102",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hún",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0103",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "það",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0104",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "við",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0105",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þið",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0106",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þeir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0107",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vera",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0108",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "heita",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0109",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "koma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0110",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "tala",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0111",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "frá",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0112",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hvaðan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0113",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hvað",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0114",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hvernig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0115",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "og",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0116",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "líka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0117",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0118",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "nafn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0119",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "tungumál",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0120",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "land",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0121",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "íslenska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0122",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "enska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0123",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "arabíska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0124",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "úrdú",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "y0125",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "svolítið",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0126",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "skilja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0127",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hvar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0128",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "jú",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0129",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er Hina. Hann er Khalid."
+    }
+   ]
+  },
+  {
+   "id": "y0130",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Við erum frá Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "y0131",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina og Imran? Þau eru frá Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "y0132",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað heitir þú? — Ég heiti Imran Qureshi."
+    }
+   ]
+  },
+  {
+   "id": "y0133",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég kem frá Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "y0134",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Khalid talar arabísku og ensku."
+    }
+   ]
+  },
+  {
+   "id": "y0135",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvaðan kemur þú?"
+    }
+   ]
+  },
+  {
+   "id": "y0136",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Talarðu íslensku? — Já, svolítið."
+    }
+   ]
+  },
+  {
+   "id": "y0137",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Talarðu ekki ensku? — Jú."
+    }
+   ]
+  },
+  {
+   "id": "y0138",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvaðan eruð þið?"
+    }
+   ]
+  },
+  {
+   "id": "y0139",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hæ Khalid! Hvernig hefurðu það?"
+    }
+   ]
+  },
+  {
+   "id": "y0140",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þið talið vel!"
+    }
+   ]
+  },
+  {
+   "id": "y0141",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Khalid kemur frá Egyptalandi.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y0142",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég tala úrdú og ensku.",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0143",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld! Hvað heitir þú?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0144",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég heiti Khalid Mansour.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0145",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hæ, Khalid. Hvaðan kemur þú?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0146",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég kem frá Egyptalandi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0147",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Talarðu arabísku?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0148",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já. Ég tala arabísku og ensku.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0149",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Talarðu líka íslensku?",
+     "pitch": "-14Hz",
+     "rate": "+0%"
+    }
+   ]
+  },
+  {
+   "id": "y0150",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, svolítið.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0151",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þú talar vel!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0152",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0153",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hæ, ég heiti Khalid.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0154",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hæ, ég heiti Hina.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0155",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvernig hefurðu það?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0156",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég hef það gott, takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0157",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvaðan kemur þú, Hina?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0158",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég kem frá Pakistan.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0159",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Talar þú úrdú?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0160",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já. Ég tala úrdú og ensku.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0161",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og við tölum líka íslensku!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0162",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, svolítið!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0163",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég heiti Hina. Ég kem frá Pakistan.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0164",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Khalid talar arabísku og ensku."
+    }
+   ]
+  },
+  {
+   "id": "y0165",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Talarðu íslensku?"
+    }
+   ]
+  },
+  {
+   "id": "y0166",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hann heitir Imran. Hann kemur frá Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "y0167",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég heiti Hina. Ég kem frá Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "y0168",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég tala úrdú og ensku.",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0169",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvaðan kemur þú?"
+    }
+   ]
+  },
+  {
+   "id": "y0170",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Talarðu ensku?"
+    }
+   ]
+  },
+  {
+   "id": "y0171",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld! Hvað heitir þú?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0172",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "eiga",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0173",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fjölskylda",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "y0174",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "pabbi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0175",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "mamma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0176",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bróðir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0177",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "systir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0178",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sonur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0179",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "dóttir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0180",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "barn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0181",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "maður",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0182",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kona",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0183",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "foreldrar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0184",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "gamall",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0185",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hver",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0186",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þetta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0187",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "minn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0188",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þinn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0189",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hans",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0190",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hennar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0191",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ekki",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0192",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ár",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0193",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ellefu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0194",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "tólf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0195",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þrettán",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0196",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fjórtán",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0197",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fimmtán",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0198",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sextán",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0199",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sautján",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0200",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "átján",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0201",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "nítján",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0202",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "tuttugu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0203",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Yusuf er fimm ára."
+    }
+   ]
+  },
+  {
+   "id": "y0204",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Khalid á son."
+    }
+   ]
+  },
+  {
+   "id": "y0205",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað ertu gamall? — Hvað ertu gömul?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y0206",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Maður, kona, barn."
+    }
+   ]
+  },
+  {
+   "id": "y0207",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Barnið? Það er fimm ára."
+    }
+   ]
+  },
+  {
+   "id": "y0208",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Maðurinn heitir Imran."
+    }
+   ]
+  },
+  {
+   "id": "y0209",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Barnið heitir Yusuf."
+    }
+   ]
+  },
+  {
+   "id": "y0210",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Maðurinn minn heitir Imran."
+    }
+   ]
+  },
+  {
+   "id": "y0211",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þetta er mamma mín og pabbi minn."
+    }
+   ]
+  },
+  {
+   "id": "y0212",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Sonur hennar heitir Yusuf."
+    }
+   ]
+  },
+  {
+   "id": "y0213",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Eitt barn, tvö börn."
+    }
+   ]
+  },
+  {
+   "id": "y0214",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég á tvær systur."
+    }
+   ]
+  },
+  {
+   "id": "y0215",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei, ég er ekki gömul."
+    }
+   ]
+  },
+  {
+   "id": "y0216",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Átt þú börn? — Nei, ekki ennþá."
+    }
+   ]
+  },
+  {
+   "id": "y0217",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þetta er fjölskyldan mín.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0218",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hver er þetta?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0219",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þetta er mamma mín. Og þetta er pabbi minn.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0220",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og hver er þetta?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0221",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Bróðir minn. Hann er nítján ára.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0222",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og þetta?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0223",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Systir mín. Hún er sautján ára.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0224",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk, Hina!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0225",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Átt þú börn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0226",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei, ekki ennþá. En þú?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0227",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég á son. Hann heitir Yusuf.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0228",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað er hann gamall?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0229",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hann er fimm ára.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0230",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Og hvað heitir konan þín?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0231",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Konan mín heitir Rania.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0232",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Rania og Yusuf. Takk, Khalid!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0233",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ellefu, tólf, þrettán, fjórtán."
+    }
+   ]
+  },
+  {
+   "id": "y0234",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Fimmtán, sextán, átján, tuttugu."
+    }
+   ]
+  },
+  {
+   "id": "y0235",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég á son. Hann er fimm ára.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0236",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina er tuttugu og sjö ára."
+    }
+   ]
+  },
+  {
+   "id": "y0237",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þetta er fjölskyldan mín."
+    }
+   ]
+  },
+  {
+   "id": "y0238",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég á bróður og tvær systur."
+    }
+   ]
+  },
+  {
+   "id": "y0239",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er tuttugu og sjö ára."
+    }
+   ]
+  },
+  {
+   "id": "y0240",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað ertu gamall? / Hvað ertu gömul?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y0241",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hæ! Átt þú börn?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0242",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vinna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0243",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "læra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0244",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "búa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0245",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "gera",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0246",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "í",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0247",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "á",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0248",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "rafvirki",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0249",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hjúkrunarfræðingur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0250",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kennari",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0251",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "nemandi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0252",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "forritari",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0253",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sjúkrahús",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0254",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fyrirtæki",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0255",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sími",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0256",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "númer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0257",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "gata",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0258",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "skóli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0259",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "nám",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0260",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þrjátíu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0261",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fjörutíu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0262",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fimmtíu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0263",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sextíu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0264",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sjötíu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0265",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "áttatíu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0266",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "níutíu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0267",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hundrað",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0268",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Imran vinnur hjá fyrirtæki."
+    }
+   ]
+  },
+  {
+   "id": "y0269",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað gerir þú?"
+    }
+   ]
+  },
+  {
+   "id": "y0270",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Við lærum íslensku."
+    }
+   ]
+  },
+  {
+   "id": "y0271",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Khalid er forritari."
+    }
+   ]
+  },
+  {
+   "id": "y0272",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Kristín er kennari."
+    }
+   ]
+  },
+  {
+   "id": "y0273",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég bý í Breiðholti, í Reykjavík."
+    }
+   ]
+  },
+  {
+   "id": "y0274",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina býr á Íslandi."
+    }
+   ]
+  },
+  {
+   "id": "y0275",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þrjátíu og fimm."
+    }
+   ]
+  },
+  {
+   "id": "y0276",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mamma mín er sextíu og fimm ára."
+    }
+   ]
+  },
+  {
+   "id": "y1033",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvað gerir maðurinn þinn, Hina?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1034",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Maðurinn minn er rafvirki. En þú, Khalid?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1035",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég er forritari, hjá fyrirtæki.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1036",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvar býrð þú?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1037",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég bý í Reykjavík.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1038",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Við búum líka í Reykjavík, í Breiðholti.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1039",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvar vinnur maðurinn þinn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1040",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hann vinnur hjá fyrirtæki í Reykjavík.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0285",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Halló! Hvað heitir þú?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0286",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég heiti Hina Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0287",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Vinnur þú?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0288",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei, ég vinn ekki. Ég er að læra íslensku.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0289",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvar býrð þú?",
+     "pitch": "-12Hz",
+     "rate": "+0%"
+    }
+   ]
+  },
+  {
+   "id": "y0290",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég bý í Breiðholti, í Reykjavík.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0291",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk. Velkomin!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0292",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk fyrir!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0293",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég er rafvirki. Ég vinn hjá fyrirtæki."
+    }
+   ]
+  },
+  {
+   "id": "y0294",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þrjátíu, fjörutíu, fimmtíu, sextíu."
+    }
+   ]
+  },
+  {
+   "id": "y0295",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég er forritari. Ég bý í Reykjavík.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0296",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Sjötíu, áttatíu, níutíu, hundrað."
+    }
+   ]
+  },
+  {
+   "id": "y0297",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er forritari. / Ég er að læra íslensku."
+    }
+   ]
+  },
+  {
+   "id": "y0298",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég bý í Reykjavík."
+    }
+   ]
+  },
+  {
+   "id": "y0299",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað gerir þú?"
+    }
+   ]
+  },
+  {
+   "id": "y0300",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég vinn hjá fyrirtæki."
+    }
+   ]
+  },
+  {
+   "id": "y0301",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Halló! Hvað heitir þú?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0302",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "klukkan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0303",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hálf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0304",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "korter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0305",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "yfir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0306",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "morgunn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0307",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "eftirmiðdagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0308",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kvöld",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0309",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "nótt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0310",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "núna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0311",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vakna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0312",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "borða",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0313",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "byrja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0314",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sofa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0315",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fara",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0316",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ganga",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0317",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "alltaf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0318",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "snemma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0319",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "morgunmatur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0320",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "klukkutími",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0321",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "til",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "y0322",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "svo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0323",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "heim",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0324",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "seint",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0325",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fyrst",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0326",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað er klukkan? — Hún er hálf níu."
+    }
+   ]
+  },
+  {
+   "id": "y0327",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Klukkan er korter í níu."
+    }
+   ]
+  },
+  {
+   "id": "y0328",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Námskeiðið byrjar klukkan hálf sex.",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0329",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Klukkan sex vaknar Imran.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y0330",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í dag vinn ég ekki."
+    }
+   ]
+  },
+  {
+   "id": "y0331",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Klukkan átta fer Kristín heim."
+    }
+   ]
+  },
+  {
+   "id": "y0332",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er heima í dag."
+    }
+   ]
+  },
+  {
+   "id": "y0333",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á morgnana borða ég morgunmat."
+    }
+   ]
+  },
+  {
+   "id": "y0334",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í kvöld fer ég á námskeiðið."
+    }
+   ]
+  },
+  {
+   "id": "y0335",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0336",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Góðan daginn. Ég fer í vinnuna."
+    }
+   ]
+  },
+  {
+   "id": "y0337",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Núna? Hvað er klukkan?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0338",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hún er hálf sjö."
+    }
+   ]
+  },
+  {
+   "id": "y0339",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þú vaknar alltaf snemma!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0340",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, ég vakna alltaf klukkan sex."
+    }
+   ]
+  },
+  {
+   "id": "y0341",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég sef til klukkan átta.",
+     "pitch": "+12Hz",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0342",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og í kvöld?"
+    }
+   ]
+  },
+  {
+   "id": "y0343",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í kvöld fer ég á námskeiðið. Það byrjar klukkan hálf sex.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0344",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég kem heim klukkan fjögur."
+    }
+   ]
+  },
+  {
+   "id": "y0345",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað er klukkan, Khalid?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0346",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hún er hálf átta.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0347",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk. Vaknar þú snemma?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0348",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, ég vakna alltaf klukkan sex.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0349",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Og hvað gerir þú svo?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0350",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Fyrst borða ég morgunmat. Svo fer ég í vinnuna.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0351",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Og klukkan fjögur?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0352",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Klukkan fjögur fer ég heim.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0353",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Klukkan er hálf níu."
+    }
+   ]
+  },
+  {
+   "id": "y0354",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Klukkan er korter í níu."
+    }
+   ]
+  },
+  {
+   "id": "y0355",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Klukkan er tvö."
+    }
+   ]
+  },
+  {
+   "id": "y0356",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Klukkan hálf sex byrjar námskeiðið."
+    }
+   ]
+  },
+  {
+   "id": "y0357",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég vakna klukkan sjö."
+    }
+   ]
+  },
+  {
+   "id": "y0358",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Fyrst borða ég morgunmat. Svo fer ég í vinnuna."
+    }
+   ]
+  },
+  {
+   "id": "y0359",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað er klukkan?"
+    }
+   ]
+  },
+  {
+   "id": "y0360",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Klukkan er hálf níu."
+    }
+   ]
+  },
+  {
+   "id": "y0361",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld! Hvað er klukkan?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0362",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "mánudagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0363",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þriðjudagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0364",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "miðvikudagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0365",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fimmtudagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0366",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "föstudagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0367",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "laugardagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0368",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sunnudagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0369",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "janúar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0370",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "febrúar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0371",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "mars",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0372",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "apríl",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0373",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "maí",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0374",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "júní",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0375",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "júlí",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0376",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ágúst",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0377",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "september",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0378",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "október",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0379",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "nóvember",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0380",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "desember",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0381",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vika",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0382",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "dagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0383",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "afmæli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0384",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hvenær",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0385",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "veður",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0386",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kaldur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0387",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hlýr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0388",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "rigna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0389",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vetur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0390",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sumar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0391",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sól",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0392",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina á afmæli fjórða febrúar."
+    }
+   ]
+  },
+  {
+   "id": "y0393",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvenær átt þú afmæli?"
+    }
+   ]
+  },
+  {
+   "id": "y0394",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina verður tuttugu og átta ára."
+    }
+   ]
+  },
+  {
+   "id": "y0395",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á sunnudögum vinnur Imran ekki."
+    }
+   ]
+  },
+  {
+   "id": "y0396",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Khalid á afmæli í júní."
+    }
+   ]
+  },
+  {
+   "id": "y0397",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það rignir og það er kalt."
+    }
+   ]
+  },
+  {
+   "id": "y0398",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mér er kalt."
+    }
+   ]
+  },
+  {
+   "id": "y0399",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á veturna er kalt."
+    }
+   ]
+  },
+  {
+   "id": "y0400",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvenær átt þú afmæli, Hina?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0401",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég á afmæli fjórða febrúar. En þú?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0402",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Í júní. Hvað verður þú gömul?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0403",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég verð tuttugu og átta ára.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0404",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og fjórði febrúar er fimmtudagur.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0405",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já! Námskeiðið er á þriðjudögum og fimmtudögum.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0406",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, klukkan hálf sex.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0407",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já. Bless, Khalid!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1041",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvernig er veðrið í dag?"
+    }
+   ]
+  },
+  {
+   "id": "y1042",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það er kalt og það rignir.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1043",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Verður hlýtt á sunnudaginn?"
+    }
+   ]
+  },
+  {
+   "id": "y1044",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei, það rignir líka á sunnudaginn.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1045",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Á veturna er alltaf kalt!"
+    }
+   ]
+  },
+  {
+   "id": "y1046",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, og á sumrin er hlýtt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1047",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Mér er kalt núna!"
+    }
+   ]
+  },
+  {
+   "id": "y1048",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, það er kalt!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0416",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í dag er þriðjudagurinn fyrsti september."
+    }
+   ]
+  },
+  {
+   "id": "y0417",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það rignir og það er kalt."
+    }
+   ]
+  },
+  {
+   "id": "y0418",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég á afmæli fjórða febrúar.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0419",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á sunnudögum vinnur Imran ekki."
+    }
+   ]
+  },
+  {
+   "id": "y0420",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég á afmæli fjórða febrúar."
+    }
+   ]
+  },
+  {
+   "id": "y0421",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í dag er þriðjudagur."
+    }
+   ]
+  },
+  {
+   "id": "y0422",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það rignir og það er kalt."
+    }
+   ]
+  },
+  {
+   "id": "y0423",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mér er kalt."
+    }
+   ]
+  },
+  {
+   "id": "y0424",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld! Hvernig er veðrið í dag?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0425",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bær",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0426",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "torg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0427",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "apótek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0428",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "banki",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0429",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "garður",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0430",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "moska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0431",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0432",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hér",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0433",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "nálægt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0434",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "langt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0435",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vinstri",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0436",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hægri",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0437",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "beint áfram",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0438",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "við hliðina á",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0439",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "á móti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0440",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "horn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0441",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "beygja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0442",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bókasafn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0443",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vegur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0444",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kirkja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0445",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sundlaug",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0446",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það er apótek á horninu."
+    }
+   ]
+  },
+  {
+   "id": "y0447",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það eru tveir bankar hérna."
+    }
+   ]
+  },
+  {
+   "id": "y0448",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Er apótek hérna nálægt?"
+    }
+   ]
+  },
+  {
+   "id": "y0449",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvar er apótekið?"
+    }
+   ]
+  },
+  {
+   "id": "y0450",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Apótekið er á móti bankanum."
+    }
+   ]
+  },
+  {
+   "id": "y0451",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Bankinn er við hliðina á kirkjunni."
+    }
+   ]
+  },
+  {
+   "id": "y0452",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Farðu beint áfram og beygðu til vinstri."
+    }
+   ]
+  },
+  {
+   "id": "y0453",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Beygðu til hægri á horninu."
+    }
+   ]
+  },
+  {
+   "id": "y0454",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gakktu beint áfram."
+    }
+   ]
+  },
+  {
+   "id": "y0455",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Afsakið, hvar er apótekið?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0456",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Farðu beint áfram og beygðu til vinstri á horninu.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0457",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Til vinstri á horninu?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0458",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já. Apótekið er við hliðina á bankanum.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0459",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Er það langt?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0460",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Nei, það er hérna nálægt.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0461",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk fyrir!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0462",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Bless!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y1049",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hér er torgið.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1050",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og hvar er bankinn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1051",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Bankinn er þar, við hliðina á apótekinu.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1052",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Er bókasafn hérna nálægt?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1053",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei, bókasafnið er langt í burtu.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1054",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Er moska hérna nálægt?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1055",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, það er moska hérna nálægt, og sundlaug.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1056",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk, Hina!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0471",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Farðu beint áfram og beygðu til vinstri."
+    }
+   ]
+  },
+  {
+   "id": "y0472",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það eru tveir bankar hérna."
+    }
+   ]
+  },
+  {
+   "id": "y0473",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Apótekið er á móti bankanum."
+    }
+   ]
+  },
+  {
+   "id": "y0474",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Sundlaugin er langt í burtu."
+    }
+   ]
+  },
+  {
+   "id": "y0475",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Beygðu til hægri á horninu."
+    }
+   ]
+  },
+  {
+   "id": "y0476",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Afsakið, hvar er apótekið?"
+    }
+   ]
+  },
+  {
+   "id": "y0477",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Farðu beint áfram og beygðu til vinstri."
+    }
+   ]
+  },
+  {
+   "id": "y0478",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það er banki hérna nálægt."
+    }
+   ]
+  },
+  {
+   "id": "y0479",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Er sundlaug hérna nálægt?"
+    }
+   ]
+  },
+  {
+   "id": "y0480",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Afsakið, hvar er bókasafnið?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0481",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "strætó",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0482",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "stoppistöð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0483",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "flugvöllur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0484",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hjól",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0485",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hjóla",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0486",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bíll",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0487",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "keyra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0488",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "miði",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0489",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "mínúta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0490",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hvaða",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0491",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "með",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0492",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "skipta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0493",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "app",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0494",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "taka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0495",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fara út",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0496",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "leigubíll",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "y0497",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "rúta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0498",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bílstjóri",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0499",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "leið",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0500",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "seinn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0501",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "næsti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0502",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég tek strætó í vinnuna."
+    }
+   ]
+  },
+  {
+   "id": "y0503",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Imran keyrir bíl."
+    }
+   ]
+  },
+  {
+   "id": "y0504",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvar fer ég út?"
+    }
+   ]
+  },
+  {
+   "id": "y0505",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er í bænum."
+    }
+   ]
+  },
+  {
+   "id": "y0506",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég fer í bæinn."
+    }
+   ]
+  },
+  {
+   "id": "y0507",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er í vinnunni."
+    }
+   ]
+  },
+  {
+   "id": "y0508",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég fer í vinnuna."
+    }
+   ]
+  },
+  {
+   "id": "y0509",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvaða strætó fer í miðbæinn?"
+    }
+   ]
+  },
+  {
+   "id": "y0510",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvaða strætó fer á flugvöllinn?"
+    }
+   ]
+  },
+  {
+   "id": "y0511",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað er klukkan?"
+    }
+   ]
+  },
+  {
+   "id": "y0512",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn. Fer þessi strætó í miðbæinn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0513",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, hann fer í miðbæinn. Ertu með miða?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0514",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, miðinn er í appinu.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0515",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0516",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvar fer ég út í miðbænum?",
+     "pitch": "+12Hz",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0517",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Farðu út á torginu.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0518",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á torginu. Takk fyrir!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0519",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Bless!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0520",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Afsakið, hvaða strætó fer á flugvöllinn?"
+    }
+   ]
+  },
+  {
+   "id": "y0521",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Rútan fer á flugvöllinn. Hún fer héðan."
+    }
+   ]
+  },
+  {
+   "id": "y0522",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Héðan? Og hvar er stoppistöðin?"
+    }
+   ]
+  },
+  {
+   "id": "y0523",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hún er þar, við hliðina á bankanum."
+    }
+   ]
+  },
+  {
+   "id": "y0524",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og leigubílar?"
+    }
+   ]
+  },
+  {
+   "id": "y0525",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Leigubílar eru til hægri."
+    }
+   ]
+  },
+  {
+   "id": "y0526",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk fyrir!"
+    }
+   ]
+  },
+  {
+   "id": "y0527",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Bless!"
+    }
+   ]
+  },
+  {
+   "id": "y0528",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Næsta stoppistöð er við torgið."
+    }
+   ]
+  },
+  {
+   "id": "y0529",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Strætó er seinn í dag."
+    }
+   ]
+  },
+  {
+   "id": "y0530",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Imran keyrir bíl og Khalid tekur strætó."
+    }
+   ]
+  },
+  {
+   "id": "y0531",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég tek strætó á námskeiðið.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0532",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það eru tíu mínútur í næsta strætó."
+    }
+   ]
+  },
+  {
+   "id": "y0533",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Fer þessi strætó í miðbæinn?"
+    }
+   ]
+  },
+  {
+   "id": "y0534",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég tek strætó í vinnuna."
+    }
+   ]
+  },
+  {
+   "id": "y0535",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvar fer ég út?"
+    }
+   ]
+  },
+  {
+   "id": "y0536",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Miðinn er í appinu."
+    }
+   ]
+  },
+  {
+   "id": "y0537",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Góðan daginn! Ertu með miða?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0538",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vilja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0539",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kaupa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0540",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kosta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0541",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "margir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0542",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "brauð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0543",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "hrísgrjón",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0544",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kjöt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0545",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kjúklingur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0546",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fiskur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0547",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "grænmeti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0548",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ávöxtur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0549",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "tómatur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0550",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "laukur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0551",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "mjólk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0552",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vatn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0553",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "egg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0554",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "halal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0555",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kíló",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0556",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "króna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0557",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "peningar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0558",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "poki",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0559",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "mikið",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0560",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "búð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0561",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kartafla",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0562",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég vil kaupa brauð."
+    }
+   ]
+  },
+  {
+   "id": "y0563",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Viltu kaupa mjólk?"
+    }
+   ]
+  },
+  {
+   "id": "y0564",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina vill kaupa kjúkling."
+    }
+   ]
+  },
+  {
+   "id": "y0565",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað kostar þetta?"
+    }
+   ]
+  },
+  {
+   "id": "y0566",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað kosta tómatarnir?"
+    }
+   ]
+  },
+  {
+   "id": "y0567",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Brauðið kostar sjö hundruð krónur."
+    }
+   ]
+  },
+  {
+   "id": "y0568",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég vil kaupa eitt kíló af tómötum."
+    }
+   ]
+  },
+  {
+   "id": "y0569",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það eru margir tómatar í búðinni."
+    }
+   ]
+  },
+  {
+   "id": "y0570",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hér er mikið grænmeti."
+    }
+   ]
+  },
+  {
+   "id": "y0571",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn. Er kjúklingurinn halal?",
+     "pitch": "+12Hz",
+     "rate": "-15%",
+     "say": "Góðan daginn. Er kjúklingurinn halal..."
+    }
+   ]
+  },
+  {
+   "id": "y0572",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, kjúklingurinn er halal.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0573",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað kostar hann?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0574",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hann kostar átján hundruð krónur.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0575",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég vil kaupa kjúklinginn, takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0576",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Viltu poka?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0577",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0578",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Gjörðu svo vel.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0579",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk fyrir. Bless!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0580",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Bless!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0581",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvað kostar poki af hrísgrjónum?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0582",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hann kostar fimm hundruð krónur.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0583",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og eitt kíló af tómötum?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0584",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Átta hundruð krónur.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0585",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég vil kaupa hrísgrjón og tómata.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0586",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þetta eru þrettán hundruð krónur.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0587",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Viltu líka mjólk?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0588",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei takk, við eigum mjólk heima.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0589",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og egg?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0590",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, sex egg, takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0591",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Kílóið af tómötum kostar átta hundruð krónur."
+    }
+   ]
+  },
+  {
+   "id": "y0592",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég vil kaupa brauð og mjólk."
+    }
+   ]
+  },
+  {
+   "id": "y0593",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég kaupi alltaf halal kjöt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0594",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það eru margir tómatar í búðinni."
+    }
+   ]
+  },
+  {
+   "id": "y0595",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég vil kaupa eitt kíló af tómötum."
+    }
+   ]
+  },
+  {
+   "id": "y0596",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað kostar þetta?"
+    }
+   ]
+  },
+  {
+   "id": "y0597",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Er kjötið halal?"
+    }
+   ]
+  },
+  {
+   "id": "y0598",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég kaupi mörg egg og mikið grænmeti."
+    }
+   ]
+  },
+  {
+   "id": "y0599",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Góðan daginn! Hvað viltu kaupa?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0600",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kaffi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0601",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "te",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0602",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sykur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0603",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "safi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0604",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "samloka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0605",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "súpa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0606",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "drekka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0607",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "geta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0608",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "fá",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0609",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "mega",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0610",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "smakkast",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0611",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "borga",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0612",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0613",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "reikningur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0614",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þjónn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0615",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "svínakjöt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0616",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "áfengi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0617",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "án",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0618",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "matseðill",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0619",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "góður",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0620",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "panta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0621",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "glas",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0622",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Má ég borga með korti?"
+    }
+   ]
+  },
+  {
+   "id": "y0623",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Get ég fengið reikninginn?"
+    }
+   ]
+  },
+  {
+   "id": "y0624",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Get ég borgað með korti?"
+    }
+   ]
+  },
+  {
+   "id": "y0625",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég borða ekki svínakjöt."
+    }
+   ]
+  },
+  {
+   "id": "y0626",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég drekk ekki áfengi."
+    }
+   ]
+  },
+  {
+   "id": "y0627",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Te án sykurs, takk."
+    }
+   ]
+  },
+  {
+   "id": "y0628",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég ætla að fá samloku og kaffi."
+    }
+   ]
+  },
+  {
+   "id": "y0629",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Má ég fá glas af vatni?"
+    }
+   ]
+  },
+  {
+   "id": "y0630",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Verði þér að góðu."
+    }
+   ]
+  },
+  {
+   "id": "y0631",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hæ Khalid! Viltu kaffi?",
+     "pitch": "-14Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y0632",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já takk. Ég ætla að fá kaffi án sykurs.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0633",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Og ég ætla að fá te.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0634",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Te með mjólk?",
+     "pitch": "+12Hz",
+     "rate": "-15%",
+     "say": "Te með mjólk..."
+    }
+   ]
+  },
+  {
+   "id": "y0635",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, te með mjólk.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0636",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Viltu líka samloku?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0637",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei takk. Námskeiðið byrjar klukkan hálf sex.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0638",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, og klukkan er fimm núna.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0639",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn. Hér er matseðillinn."
+    }
+   ]
+  },
+  {
+   "id": "y0640",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk. Er svínakjöt í súpunni?"
+    }
+   ]
+  },
+  {
+   "id": "y0641",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei, súpan er með kjúklingi."
+    }
+   ]
+  },
+  {
+   "id": "y0642",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Gott. Ég ætla að fá súpuna og vatn."
+    }
+   ]
+  },
+  {
+   "id": "y0643",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gjörðu svo vel."
+    }
+   ]
+  },
+  {
+   "id": "y0644",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Súpan smakkast vel! Get ég fengið reikninginn?"
+    }
+   ]
+  },
+  {
+   "id": "y0645",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já. Viltu borga með korti?"
+    }
+   ]
+  },
+  {
+   "id": "y0646",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, takk."
+    }
+   ]
+  },
+  {
+   "id": "y0647",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk fyrir. Bless!"
+    }
+   ]
+  },
+  {
+   "id": "y0648",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Bless!"
+    }
+   ]
+  },
+  {
+   "id": "y0649",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég ætla að fá kaffi án sykurs."
+    }
+   ]
+  },
+  {
+   "id": "y0650",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Má ég borga með korti?"
+    }
+   ]
+  },
+  {
+   "id": "y0651",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég drekk ekki áfengi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0652",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég borða ekki svínakjöt."
+    }
+   ]
+  },
+  {
+   "id": "y0653",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég ætla að fá kaffi án sykurs."
+    }
+   ]
+  },
+  {
+   "id": "y0654",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Get ég fengið reikninginn?"
+    }
+   ]
+  },
+  {
+   "id": "y0655",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Má ég borga með korti?"
+    }
+   ]
+  },
+  {
+   "id": "y0656",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég borða ekki svínakjöt."
+    }
+   ]
+  },
+  {
+   "id": "y0657",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn! Hvað viltu panta?"
+    }
+   ]
+  },
+  {
+   "id": "y0658",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "úlpa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0659",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "buxur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0660",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "skyrta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0661",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "peysa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0662",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "skór",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0663",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kjóll",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0664",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "trefill",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0665",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "stærð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0666",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hvítur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0667",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "svartur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0668",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "rauður",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0669",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "blár",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0670",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "grænn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0671",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "dýr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0672",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ódýr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0673",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "of",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0674",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "en",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0675",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fallegur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0676",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þessi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0677",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "mjög",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0678",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "verslun",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0679",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "máta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0680",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "passa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0681",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "litur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0682",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Úlpan er rauð."
+    }
+   ]
+  },
+  {
+   "id": "y0683",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Skórnir eru svartir."
+    }
+   ]
+  },
+  {
+   "id": "y0684",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Græna úlpan er falleg."
+    }
+   ]
+  },
+  {
+   "id": "y0685",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þessi úlpa er of dýr."
+    }
+   ]
+  },
+  {
+   "id": "y0686",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þessi trefill er fallegur."
+    }
+   ]
+  },
+  {
+   "id": "y0687",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þetta glas er ódýrt."
+    }
+   ]
+  },
+  {
+   "id": "y0688",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Úlpan er of dýr."
+    }
+   ]
+  },
+  {
+   "id": "y0689",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Peysan er mjög falleg."
+    }
+   ]
+  },
+  {
+   "id": "y0690",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Skórnir eru ódýrir, en úlpan er of dýr."
+    }
+   ]
+  },
+  {
+   "id": "y0691",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn. Ég vil kaupa úlpu.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0692",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já. Hvaða stærð?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0693",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þrjátíu og átta.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0694",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Þessi úlpa er í stærð þrjátíu og átta.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0695",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hún er falleg! Má ég máta hana?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0696",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, gjörðu svo vel.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0697",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hún passar vel. Hvað kostar hún?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0698",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hún kostar tuttugu og fimm þúsund krónur.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0699",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hún er dýr, en mjög falleg. Ég tek hana!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0700",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk fyrir!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y1057",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvaða úlpu viltu kaupa?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1058",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Græna úlpan er falleg, en hún er of dýr."
+    }
+   ]
+  },
+  {
+   "id": "y1059",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Og svarta úlpan?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1060",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hún er ódýr, en ekki falleg."
+    }
+   ]
+  },
+  {
+   "id": "y1061",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Og bláa úlpan?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1062",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Bláa úlpan er falleg og ekki dýr."
+    }
+   ]
+  },
+  {
+   "id": "y1063",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott. Taktu bláu úlpuna!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1064",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, ég tek hana."
+    }
+   ]
+  },
+  {
+   "id": "y0709",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Trefillinn er rauður og peysan er blá.",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0710",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Skórnir eru svartir."
+    }
+   ]
+  },
+  {
+   "id": "y0711",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þessi kjóll er mjög fallegur."
+    }
+   ]
+  },
+  {
+   "id": "y0712",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Úlpan er of dýr."
+    }
+   ]
+  },
+  {
+   "id": "y0713",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég vil kaupa úlpu."
+    }
+   ]
+  },
+  {
+   "id": "y0714",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Má ég máta hana?"
+    }
+   ]
+  },
+  {
+   "id": "y0715",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þessi peysa er of dýr."
+    }
+   ]
+  },
+  {
+   "id": "y0716",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Bláa úlpan er mjög falleg."
+    }
+   ]
+  },
+  {
+   "id": "y0717",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Góðan daginn! Hvaða stærð?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0718",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "íbúð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0719",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "herbergi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0720",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "svefnherbergi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0721",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "stofa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0722",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "eldhús",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0723",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "baðherbergi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0724",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "klósett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0725",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "rúm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0726",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "borð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0727",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "stóll",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0728",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "gluggi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0729",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hurð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0730",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "leiga",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0731",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "húsvörður",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0732",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hæð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0733",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hús",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0734",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "stór",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0735",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "lítill",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0736",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "undir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0737",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fyrsti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0738",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "annar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0739",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þriðji",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0740",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sófi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0741",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sturta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0742",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Rúmið er í svefnherberginu."
+    }
+   ]
+  },
+  {
+   "id": "y0743",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Sófinn er í stofunni."
+    }
+   ]
+  },
+  {
+   "id": "y0744",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Stóllinn er við hliðina á borðinu."
+    }
+   ]
+  },
+  {
+   "id": "y0745",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Við búum á þriðju hæð."
+    }
+   ]
+  },
+  {
+   "id": "y0746",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þetta er fyrsta hæð."
+    }
+   ]
+  },
+  {
+   "id": "y0747",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Íbúðin er á þriðju hæð."
+    }
+   ]
+  },
+  {
+   "id": "y0748",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Eldhúsið er lítið."
+    }
+   ]
+  },
+  {
+   "id": "y0749",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Stofan er stór."
+    }
+   ]
+  },
+  {
+   "id": "y0750",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Herbergið er stórt."
+    }
+   ]
+  },
+  {
+   "id": "y0751",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Íbúðin okkar er lítil."
+    }
+   ]
+  },
+  {
+   "id": "y0752",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Eldhúsið okkar er lítið."
+    }
+   ]
+  },
+  {
+   "id": "y0753",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Halló.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0754",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hæ Einar, þetta er Hina á þriðju hæð.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0755",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Sæl, Hina.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0756",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það er vandamál á baðherberginu.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0757",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Á baðherberginu? Er það sturtan?",
+     "pitch": "-12Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y0758",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei, það er klósettið.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0759",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég kem á morgun klukkan níu.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0760",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk, Einar! Bless!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0761",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Bless!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0762",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þetta er stofan. Hér er sófinn og borðið.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0763",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Stofan er stór!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0764",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, en eldhúsið er lítið.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0765",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvað eru herbergin mörg?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0766",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Tvö herbergi: stofan og svefnherbergið.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0767",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Á hvaða hæð er íbúðin ykkar?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0768",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hún er á þriðju hæð.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0769",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Íbúðin ykkar er falleg!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0770",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk, Khalid!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0771",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Rúmið er í svefnherberginu."
+    }
+   ]
+  },
+  {
+   "id": "y0772",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Íbúðin er á þriðju hæð."
+    }
+   ]
+  },
+  {
+   "id": "y0773",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Íbúðin okkar er lítil.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0774",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Stóllinn er við hliðina á borðinu."
+    }
+   ]
+  },
+  {
+   "id": "y0775",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Íbúðin okkar er á þriðju hæð."
+    }
+   ]
+  },
+  {
+   "id": "y0776",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Eldhúsið er lítið, en stofan er stór."
+    }
+   ]
+  },
+  {
+   "id": "y0777",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Rúmið er í svefnherberginu."
+    }
+   ]
+  },
+  {
+   "id": "y0778",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Það er vandamál á baðherberginu."
+    }
+   ]
+  },
+  {
+   "id": "y0779",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Halló, þetta er Einar. Á hvaða hæð er íbúðin?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0780",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "læknir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0781",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "heilsugæsla",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0782",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "veikur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0783",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "höfuð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0784",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "magi",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "y0785",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "háls",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0786",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bak",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0787",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "handleggur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0788",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fótur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0789",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hönd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0790",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "auga",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0791",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hiti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0792",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "verkur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0793",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "lyf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0794",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "lyfseðill",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0795",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "verða",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0796",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "af því að",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0797",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "af hverju",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0798",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þreyttur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0799",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "tími",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0800",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hjá",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0801",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þurfa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0802",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er með verk í hálsinum og ég er með hita."
+    }
+   ]
+  },
+  {
+   "id": "y0803",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mér líður ekki vel."
+    }
+   ]
+  },
+  {
+   "id": "y0804",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er með verk í bakinu."
+    }
+   ]
+  },
+  {
+   "id": "y0805",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þú verður að drekka mikið vatn."
+    }
+   ]
+  },
+  {
+   "id": "y0806",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þú mátt ekki vinna í dag."
+    }
+   ]
+  },
+  {
+   "id": "y0807",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þú þarft ekki að koma."
+    }
+   ]
+  },
+  {
+   "id": "y0808",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Af hverju kemur þú ekki?"
+    }
+   ]
+  },
+  {
+   "id": "y0809",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég kem ekki af því að ég er veikur."
+    }
+   ]
+  },
+  {
+   "id": "y0810",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er heima af því að ég er veik."
+    }
+   ]
+  },
+  {
+   "id": "y0811",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Heilsugæslan, góðan daginn.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0812",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn. Ég heiti Hina Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0813",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Viltu panta tíma?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0814",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, takk. Mér líður ekki vel.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0815",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er með verk í höfðinu og ég er með hita.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0816",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Getur þú komið á morgun klukkan tíu?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0817",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, á morgun klukkan tíu. Takk fyrir!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0818",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Bless, Hina.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0819",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn, Imran. Hvernig líður þér?"
+    }
+   ]
+  },
+  {
+   "id": "y0820",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ekki vel. Ég er með verk í hálsinum."
+    }
+   ]
+  },
+  {
+   "id": "y0821",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ertu með hita?"
+    }
+   ]
+  },
+  {
+   "id": "y0822",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, og ég er mjög þreyttur."
+    }
+   ]
+  },
+  {
+   "id": "y0823",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þú verður að drekka mikið te og sofa."
+    }
+   ]
+  },
+  {
+   "id": "y0824",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Þarf ég lyf?"
+    }
+   ]
+  },
+  {
+   "id": "y0825",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já. Hér er lyfseðillinn. Þú færð lyfið í apótekinu."
+    }
+   ]
+  },
+  {
+   "id": "y0826",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Má ég vinna á morgun?"
+    }
+   ]
+  },
+  {
+   "id": "y0827",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Nei, þú verður að vera heima á morgun."
+    }
+   ]
+  },
+  {
+   "id": "y0828",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk fyrir!"
+    }
+   ]
+  },
+  {
+   "id": "y0829",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er með verk í maganum."
+    }
+   ]
+  },
+  {
+   "id": "y0830",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég kem ekki í dag af því að ég er veik.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0831",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þú verður að drekka mikið vatn."
+    }
+   ]
+  },
+  {
+   "id": "y0832",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég er með verk í bakinu og í handleggnum."
+    }
+   ]
+  },
+  {
+   "id": "y0833",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er með verk í höfðinu."
+    }
+   ]
+  },
+  {
+   "id": "y0834",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mér líður ekki vel."
+    }
+   ]
+  },
+  {
+   "id": "y0835",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég vil panta tíma hjá lækni."
+    }
+   ]
+  },
+  {
+   "id": "y0836",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er veikur. / Ég er veik."
+    }
+   ]
+  },
+  {
+   "id": "y0837",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Heilsugæslan, góðan daginn! Viltu panta tíma?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0838",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sveitarfélag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0839",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "eyðublað",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0840",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fornafn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0841",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "eftirnafn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0842",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fæðingardagur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0843",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fæddur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0844",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "giftur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0845",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "heimilisfang",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0846",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vegabréf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0847",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "dvalarleyfi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0848",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "dagsetning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0849",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fylla út",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0850",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "undirskrift",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0851",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bíða",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0852",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "skrifa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0853",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bréf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0854",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "opinn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0855",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "lokaður",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0856",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kennitala",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0857",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "póstnúmer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0858",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "senda",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0859",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "skilríki",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0860",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Fornafn: Hina. Eftirnafn: Qureshi."
+    }
+   ]
+  },
+  {
+   "id": "y0861",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina er fædd fjórða febrúar."
+    }
+   ]
+  },
+  {
+   "id": "y0862",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hún er gift."
+    }
+   ]
+  },
+  {
+   "id": "y0863",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Getur þú skrifað undir hér?"
+    }
+   ]
+  },
+  {
+   "id": "y0864",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á ég að skrifa heimilisfangið hér?"
+    }
+   ]
+  },
+  {
+   "id": "y0865",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gjörðu svo vel að bíða hér."
+    }
+   ]
+  },
+  {
+   "id": "y0866",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég fylli út eyðublaðið."
+    }
+   ]
+  },
+  {
+   "id": "y0867",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Fylltu út eyðublaðið!",
+     "rate": "-10%",
+     "say": "Fylltu út eyðublaðið."
+    }
+   ]
+  },
+  {
+   "id": "y0868",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þú verður að fylla út þetta eyðublað."
+    }
+   ]
+  },
+  {
+   "id": "y0869",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Góðan daginn. Hvað er fornafnið þitt?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0870",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hina. Há, i, enn, a.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0871",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Og eftirnafnið?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0872",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0873",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk. Ertu gift?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0874",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, ég er gift.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0875",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvenær ertu fædd?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0876",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er fædd fjórða febrúar í Faisalabad.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0877",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk. Gjörðu svo vel að bíða hér.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0878",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk fyrir.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0879",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn. Þú verður að fylla út þetta eyðublað."
+    }
+   ]
+  },
+  {
+   "id": "y0880",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Á ég að skrifa heimilisfangið hér?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0881",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, og fæðingardaginn."
+    }
+   ]
+  },
+  {
+   "id": "y0882",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hvar á ég að skrifa undir?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0883",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hér, takk. Ertu með vegabréfið?"
+    }
+   ]
+  },
+  {
+   "id": "y0884",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, gjörðu svo vel.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0885",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk. Þú færð bréf."
+    }
+   ]
+  },
+  {
+   "id": "y0886",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk fyrir. Bless!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0887",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þú verður að fylla út eyðublaðið."
+    }
+   ]
+  },
+  {
+   "id": "y0888",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er fædd fjórða febrúar í Faisalabad.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0889",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég er giftur og konan mín heitir Rania.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0890",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gjörðu svo vel að bíða hér."
+    }
+   ]
+  },
+  {
+   "id": "y0891",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Fornafnið mitt er Hina og eftirnafnið mitt er Qureshi."
+    }
+   ]
+  },
+  {
+   "id": "y0892",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er fæddur fjórða febrúar. / Ég er fædd fjórða febrúar."
+    }
+   ]
+  },
+  {
+   "id": "y0893",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er giftur. / Ég er gift."
+    }
+   ]
+  },
+  {
+   "id": "y0894",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvar á ég að skrifa undir?"
+    }
+   ]
+  },
+  {
+   "id": "y0895",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn! Hvað er fornafnið þitt?"
+    }
+   ]
+  },
+  {
+   "id": "y0896",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "gaman",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0897",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "finnast",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0898",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "elska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0899",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "spila",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0900",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "krikket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0901",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fótbolti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0902",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "lesa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0903",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bók",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0904",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "tónlist",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0905",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "matur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0906",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "horfa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0907",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sjónvarp",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0908",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vinur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0909",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "vinkona",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0910",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "saman",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0911",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "helgi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0912",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "bjóða",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0913",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "veisla",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0914",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "gjöf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0915",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ætla",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0916",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mér finnst gaman að lesa."
+    }
+   ]
+  },
+  {
+   "id": "y0917",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mér finnst ekki gaman að horfa á sjónvarpið."
+    }
+   ]
+  },
+  {
+   "id": "y0918",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég elska tónlist."
+    }
+   ]
+  },
+  {
+   "id": "y0919",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á morgun ætla ég að spila krikket."
+    }
+   ]
+  },
+  {
+   "id": "y0920",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á laugardaginn ætlum við að fara á Þingvelli."
+    }
+   ]
+  },
+  {
+   "id": "y0921",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað ætlar þú að gera um helgina?"
+    }
+   ]
+  },
+  {
+   "id": "y0922",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Viltu koma í veisluna?"
+    }
+   ]
+  },
+  {
+   "id": "y0923",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk fyrir boðið!"
+    }
+   ]
+  },
+  {
+   "id": "y0924",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Því miður kemst ég ekki."
+    }
+   ]
+  },
+  {
+   "id": "y1065",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Khalid, Imran ætlar að spila krikket á sunnudaginn klukkan tíu.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1066",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "En gaman! Hvar?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1067",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hérna nálægt, á móti kirkjunni. Viltu koma?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1068",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, takk! Mér finnst gaman að spila krikket.",
+     "pitch": "+12Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y1069",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "En gaman!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1070",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk fyrir boðið!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1071",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Sjáumst á fimmtudaginn!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1072",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Sjáumst!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1073",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Khalid, fimmtudaginn fjórða febrúar á ég afmæli.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1074",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "En gaman, Hina!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1075",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Laugardaginn sjötta febrúar verðum við með veislu heima. Viljið þið Rania koma?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1076",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, takk! Hvenær er veislan?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1077",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Klukkan eitt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1078",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Kemur Kristín líka?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1079",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já, Kristín kemur líka.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1080",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk fyrir boðið! Sjáumst á laugardaginn.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1081",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Sjáumst!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0943",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mér finnst gaman að lesa."
+    }
+   ]
+  },
+  {
+   "id": "y0944",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Á sunnudaginn ætla ég að spila krikket."
+    }
+   ]
+  },
+  {
+   "id": "y0945",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mér finnst ekki gaman að horfa á fótbolta."
+    }
+   ]
+  },
+  {
+   "id": "y0946",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í kvöld ætlum við að horfa saman á sjónvarpið."
+    }
+   ]
+  },
+  {
+   "id": "y0947",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Mér finnst gaman að lesa."
+    }
+   ]
+  },
+  {
+   "id": "y0948",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Um helgina ætla ég að horfa á sjónvarpið."
+    }
+   ]
+  },
+  {
+   "id": "y0949",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Viltu koma í veisluna?"
+    }
+   ]
+  },
+  {
+   "id": "y0950",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Því miður kemst ég ekki."
+    }
+   ]
+  },
+  {
+   "id": "y0951",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld! Hvað finnst þér gaman að gera?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0952",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "í gær",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0953",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "síðasti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0954",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "skilaboð",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0955",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "póstkort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0956",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "heimsækja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0957",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ferðast",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0958",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "fjara",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0959",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "þjóðgarður",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0960",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "safn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0961",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "brúðkaup",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0962",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "hitta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0963",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "foss",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0964",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "frábær",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0965",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "allt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0966",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "ekkert",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0967",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "kveðja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0968",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "mynd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0969",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "aftur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0970",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "sjá",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "y0971",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég hef unnið mikið."
+    }
+   ]
+  },
+  {
+   "id": "y0972",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Við höfum borðað."
+    }
+   ]
+  },
+  {
+   "id": "y0973",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hún hefur skrifað póstkort."
+    }
+   ]
+  },
+  {
+   "id": "y0974",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í gær var ég heima."
+    }
+   ]
+  },
+  {
+   "id": "y0975",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Um síðustu helgi var kalt."
+    }
+   ]
+  },
+  {
+   "id": "y0976",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á laugardaginn vorum við á Þingvöllum."
+    }
+   ]
+  },
+  {
+   "id": "y0977",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hæ Rania! Það var frábært."
+    }
+   ]
+  },
+  {
+   "id": "y0978",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Kær kveðja, Hina.",
+     "rate": "-15%",
+     "say": "Kær kveðja Hina."
+    }
+   ]
+  },
+  {
+   "id": "y0979",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Bestu kveðjur, Khalid."
+    }
+   ]
+  },
+  {
+   "id": "y0980",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld, Khalid! Hvernig var helgin?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0981",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hún var frábær, takk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0982",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hvað hefur þú verið að gera?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0983",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég hef spilað krikket með Imran.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0984",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "En gaman! Hefur þú séð Þingvelli?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0985",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Nei, ekki ennþá. En Hina hefur séð Þingvelli.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0986",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hefur þú lesið bókina?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0987",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, ég hef lesið allt!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0988",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Frábært!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y0989",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Þetta var frábær dagur!"
+    }
+   ]
+  },
+  {
+   "id": "y0990",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já! Það var svo fallegt á Þingvöllum.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0991",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hefur þú séð myndirnar?"
+    }
+   ]
+  },
+  {
+   "id": "y0992",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Já. Myndin af fossinum er frábær.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0993",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég sendi myndirnar núna."
+    }
+   ]
+  },
+  {
+   "id": "y0994",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Og ég skrifa skilaboð.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0995",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Á þriðjudaginn ferð þú á námskeiðið, er það ekki?"
+    }
+   ]
+  },
+  {
+   "id": "y0996",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Jú, klukkan hálf sex.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0997",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Á laugardaginn vorum við Imran í þjóðgarðinum á Þingvöllum.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0998",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég hef spilað krikket með Imran.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y0999",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Við höfum borðað fisk og hrísgrjón."
+    }
+   ]
+  },
+  {
+   "id": "y1000",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Hún hefur skrifað póstkort."
+    }
+   ]
+  },
+  {
+   "id": "y1001",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í gær var ég heima."
+    }
+   ]
+  },
+  {
+   "id": "y1002",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég hef lesið bók."
+    }
+   ]
+  },
+  {
+   "id": "y1003",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Við höfum séð foss.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y1004",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Kær kveðja, Hina.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y1005",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Gott kvöld! Hvernig var helgin?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y1082",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Velkominn, Khalid!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1083",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk fyrir boðið, Hina! Til hamingju með afmælið!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1084",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk! Gjörðu svo vel, hér er kaffi og te.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1085",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk. Hvað ertu gömul núna?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1086",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er tuttugu og átta ára.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1087",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Hér er gjöf.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1088",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Takk fyrir! Viltu kaffi?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1089",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, takk. Kaffið er mjög gott!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1090",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Spilar þú krikket á morgun?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1091",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Já, klukkan tíu. Mér finnst gaman að spila krikket.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1092",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "En gaman! Og nú borðum við saman!",
+     "pitch": "+12Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "y1093",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Takk, Hina!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1018",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég tala úrdú og ensku.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "y1019",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Ég er rafvirki og ég vinn hjá fyrirtæki."
+    }
+   ]
+  },
+  {
+   "id": "y1020",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Í dag rignir og það er kalt."
+    }
+   ]
+  },
+  {
+   "id": "y1021",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Get ég fengið glas af vatni?"
+    }
+   ]
+  },
+  {
+   "id": "y1022",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er með verk í bakinu."
+    }
+   ]
+  },
+  {
+   "id": "y1023",
+   "lines": [
+    {
+     "voice": "is-IS-GunnarNeural",
+     "text": "Mér finnst gaman að spila krikket."
+    }
+   ]
+  },
+  {
+   "id": "y1024",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég heiti Hina. Ég kem frá Pakistan og bý í Reykjavík."
+    }
+   ]
+  },
+  {
+   "id": "y1025",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég er giftur. / Ég er gift."
+    }
+   ]
+  },
+  {
+   "id": "y1026",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ég tala úrdú og ensku og svolítið íslensku."
+    }
+   ]
+  },
+  {
+   "id": "y1027",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þetta er fjölskyldan mín. Ég á bróður og tvær systur."
+    }
+   ]
+  },
+  {
+   "id": "y1028",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Íbúðin okkar er á þriðju hæð. Eldhúsið er lítið, en stofan er stór."
+    }
+   ]
+  },
+  {
+   "id": "y1029",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Góðan daginn! Hvað heitir þú, og hvaðan kemur þú?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "y1030",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Strætó fer klukkan hálf níu."
+    }
+   ]
+  },
+  {
+   "id": "y1031",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Þegar ég bjó í Lahore vann ég í skóla."
+    }
+   ]
+  },
+  {
+   "id": "y1032",
+   "lines": [
+    {
+     "voice": "is-IS-GudrunNeural",
+     "text": "Ef ég hefði meiri tíma myndi ég læra íslensku á hverju kvöldi."
+    }
+   ]
+  }
+ ]
+}

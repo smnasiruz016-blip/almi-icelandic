@@ -1,0 +1,237 @@
+{
+ "what": "Several roles are ONE Edge voice at another pitch and speed: may two of them speak in the same dialogue? Asked by the pack before any clip is rendered (RENDER_LIST firstStep, blueprint 3.3).",
+ "measuredOn": "2026-12-31",
+ "with": "test sentences only (three fixed ones, and 20 dialogue sentences of the pack per role), Resemblyzer 0.1.4, local. toldApart = how often two clips of one role are more alike than a clip of each role: 0.5 is a guess, 1.0 is always.",
+ "yardstick": "two different real voices in the same measure: 0.91 (fr-CH Fabrice and fr-BE Gerard, 28 Dec 2026). A pair below 0.90 is refused. The pack also asks for an ear: no person has listened, so a pair that only the numbers approve is refused too.",
+ "pairs": {
+  "◆A": {
+   "roles": "F1 + F2 (female staff, Hina)",
+   "toldApart": 0.89,
+   "decision": "REFUSED: no person has listened (no dialogue that the course serves needs it)"
+  },
+  "◆B": {
+   "roles": "M1 + M2 (Imran, Khalid)",
+   "toldApart": 0.87,
+   "decision": "REFUSED: the pack's written fallback dialogues are used"
+  },
+  "◆C": {
+   "roles": "F2 + F3 (Hina, Kristín)",
+   "toldApart": 1.0,
+   "decision": "REFUSED: the numbers would approve it, but the pack asks for a listener as well and nobody has listened; its written fallback is used"
+  }
+ },
+ "refused": [
+  "◆A",
+  "◆B",
+  "◆C"
+ ],
+ "aliasTest": {
+  "voiceList": [
+   "is-IS-GudrunNeural (Female)",
+   "is-IS-GunnarNeural (Male)"
+  ],
+  "thirdIcelandicVoice": false,
+  "hashes": {
+   "F1": [
+    "2c5f0ca19909488e",
+    "43063d18bd0321e8",
+    "20c6560c814c5e39"
+   ],
+   "F2": [
+    "030b3aeabe2053cf",
+    "c03f4618533b8f84",
+    "c0d94270d3c2b6aa"
+   ],
+   "F3": [
+    "b811da5f76738683",
+    "3b836541b60c15ff",
+    "0d07f0a7942cfb53"
+   ],
+   "M1": [
+    "a2a3ac9641c51f48",
+    "74c0c795635cbdfb",
+    "870140623c5948c9"
+   ],
+   "M2": [
+    "bebdaae3d55e78c6",
+    "4aed3d602f3c5d6b",
+    "3bec83f9cb314df9"
+   ],
+   "M3": [
+    "24df83f2b237f3e5",
+    "88eeb5af252ef4b7",
+    "4e10b1b4e81c2678"
+   ]
+  },
+  "identicalFiles": 0,
+  "substitution": {
+   "verdict": "Gudrun and Gunnar are not the Norwegian (Pernille, Finn), the Danish (Christel, Jeppe) or the Swedish (Sofie, Mattias) voices: no file is identical, and every Icelandic role is told apart from them",
+   "pairs": {
+    "F1_nb-NO-PernilleNeural": {
+     "cosine": 0.587,
+     "toldApart": 1.0
+    },
+    "F1_nb-NO-FinnNeural": {
+     "cosine": 0.441,
+     "toldApart": 1.0
+    },
+    "F1_da-DK-ChristelNeural": {
+     "cosine": 0.703,
+     "toldApart": 0.998
+    },
+    "F1_da-DK-JeppeNeural": {
+     "cosine": 0.454,
+     "toldApart": 1.0
+    },
+    "F1_sv-SE-SofieNeural": {
+     "cosine": 0.69,
+     "toldApart": 0.998
+    },
+    "F1_sv-SE-MattiasNeural": {
+     "cosine": 0.428,
+     "toldApart": 1.0
+    },
+    "F2_nb-NO-PernilleNeural": {
+     "cosine": 0.501,
+     "toldApart": 1.0
+    },
+    "F2_nb-NO-FinnNeural": {
+     "cosine": 0.418,
+     "toldApart": 1.0
+    },
+    "F2_da-DK-ChristelNeural": {
+     "cosine": 0.653,
+     "toldApart": 1.0
+    },
+    "F2_da-DK-JeppeNeural": {
+     "cosine": 0.465,
+     "toldApart": 1.0
+    },
+    "F2_sv-SE-SofieNeural": {
+     "cosine": 0.695,
+     "toldApart": 0.995
+    },
+    "F2_sv-SE-MattiasNeural": {
+     "cosine": 0.436,
+     "toldApart": 1.0
+    },
+    "F3_nb-NO-PernilleNeural": {
+     "cosine": 0.652,
+     "toldApart": 0.999
+    },
+    "F3_nb-NO-FinnNeural": {
+     "cosine": 0.479,
+     "toldApart": 1.0
+    },
+    "F3_da-DK-ChristelNeural": {
+     "cosine": 0.653,
+     "toldApart": 0.999
+    },
+    "F3_da-DK-JeppeNeural": {
+     "cosine": 0.468,
+     "toldApart": 1.0
+    },
+    "F3_sv-SE-SofieNeural": {
+     "cosine": 0.617,
+     "toldApart": 1.0
+    },
+    "F3_sv-SE-MattiasNeural": {
+     "cosine": 0.457,
+     "toldApart": 1.0
+    },
+    "M1_nb-NO-PernilleNeural": {
+     "cosine": 0.596,
+     "toldApart": 1.0
+    },
+    "M1_nb-NO-FinnNeural": {
+     "cosine": 0.654,
+     "toldApart": 0.991
+    },
+    "M1_da-DK-ChristelNeural": {
+     "cosine": 0.523,
+     "toldApart": 1.0
+    },
+    "M1_da-DK-JeppeNeural": {
+     "cosine": 0.687,
+     "toldApart": 0.965
+    },
+    "M1_sv-SE-SofieNeural": {
+     "cosine": 0.495,
+     "toldApart": 1.0
+    },
+    "M1_sv-SE-MattiasNeural": {
+     "cosine": 0.672,
+     "toldApart": 0.944
+    },
+    "M2_nb-NO-PernilleNeural": {
+     "cosine": 0.655,
+     "toldApart": 0.995
+    },
+    "M2_nb-NO-FinnNeural": {
+     "cosine": 0.592,
+     "toldApart": 1.0
+    },
+    "M2_da-DK-ChristelNeural": {
+     "cosine": 0.555,
+     "toldApart": 1.0
+    },
+    "M2_da-DK-JeppeNeural": {
+     "cosine": 0.658,
+     "toldApart": 0.999
+    },
+    "M2_sv-SE-SofieNeural": {
+     "cosine": 0.54,
+     "toldApart": 1.0
+    },
+    "M2_sv-SE-MattiasNeural": {
+     "cosine": 0.651,
+     "toldApart": 0.981
+    },
+    "M3_nb-NO-PernilleNeural": {
+     "cosine": 0.572,
+     "toldApart": 1.0
+    },
+    "M3_nb-NO-FinnNeural": {
+     "cosine": 0.651,
+     "toldApart": 0.99
+    },
+    "M3_da-DK-ChristelNeural": {
+     "cosine": 0.524,
+     "toldApart": 1.0
+    },
+    "M3_da-DK-JeppeNeural": {
+     "cosine": 0.622,
+     "toldApart": 0.993
+    },
+    "M3_sv-SE-SofieNeural": {
+     "cosine": 0.479,
+     "toldApart": 1.0
+    },
+    "M3_sv-SE-MattiasNeural": {
+     "cosine": 0.62,
+     "toldApart": 0.984
+    }
+   }
+  },
+  "distances": {
+   "F1_F2": 0.781,
+   "F1_F3": 0.767,
+   "F2_F3": 0.629,
+   "M1_M2": 0.743,
+   "M1_M3": 0.727,
+   "M2_M3": 0.619,
+   "baselineF1": 0.834,
+   "baselineM1": 0.812,
+   "toldApart": {
+    "F1_F2": 0.892,
+    "F1_F3": 0.935,
+    "F2_F3": 1.0,
+    "M1_M2": 0.87,
+    "M1_M3": 0.879,
+    "M2_M3": 0.998
+   }
+  },
+  "earCheck": "by software only (scripts/teach/audio/ear-check.json); no person has listened",
+  "verdict": "PASS for the six roles; ◆A, ◆B and ◆C refused"
+ }
+}

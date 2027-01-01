@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CITIZENSHIP_EXAMS, UNIVERSITY_EXAMS, CEFR_EXAMS } from "@/lib/is/registry";
+import { COURSE_IN, COURSE_LINE, ONLY_A1 } from "@/lib/teach/inside";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 
 // Re-render hourly so newly approved testimonials appear without a redeploy.
@@ -170,6 +171,19 @@ export default function Home() {
           <ReadinessMockup />
         </div>
       </section>
+
+      {COURSE_IN && (
+        <section className="border-t border-almi-bg-peach px-6 py-12" data-testid="course">
+          <div className="mx-auto max-w-3xl rounded-3xl border border-almi-bg-peach bg-almi-paper p-6 sm:p-8">
+            <h2 className="text-2xl font-semibold text-almi-ink">New to Icelandic? Start from the beginning.</h2>
+            <p className="mt-3 text-base text-almi-text">{COURSE_LINE}. A short placement test shows you where to start.</p>
+            <p className="mt-2 text-sm text-almi-text-muted">{ONLY_A1}</p>
+            <Link href="/learn" className="mt-5 inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-coral/60 px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral/10">
+              Open the course
+            </Link>
+          </div>
+        </section>
+      )}
 
       {/* Honest hook */}
       <section className="border-t border-almi-bg-peach bg-almi-paper px-6 py-16">

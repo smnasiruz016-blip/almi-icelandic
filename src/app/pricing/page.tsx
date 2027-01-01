@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
 // Family GlobalHeader + GlobalFooter come from the root layout.
+import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
 export const metadata: Metadata = {
@@ -17,6 +18,7 @@ const FEATURES = [
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
   "All three tracks — Ríkisborgarapróf (citizenship, A2), the University of Iceland entrance exam, and CEFR levels A1–C1",
   "100% original material — never copied from official exam papers",
+  ...(COURSE_IN ? [COURSE_LINE, TALK_LINE] : []),
   "Cancel anytime from your account",
 ];
 
@@ -66,7 +68,7 @@ export default async function PricingPage({
         </div>
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
-          No card for the free 48 hours. When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.
+          No card for the free 48 hours. When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.{COURSE_IN && ` ${ONLY_A1}`}
         </p>
       </main>
     </div>
