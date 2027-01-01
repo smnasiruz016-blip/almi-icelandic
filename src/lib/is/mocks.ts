@@ -100,7 +100,7 @@ const S = (minutes: number): MockSectionMeta => ({ skill: "SPEAKING", labelIs: "
 
 const citizenship = (form: "A" | "B"): MockFormMeta => ({
   slug: `rikisborgaraprof-${form.toLowerCase()}`, exam: "RIKISBORGARAPROF_A2", form, name: `Ríkisborgarapróf-style mock ${form}`,
-  kind: "Icelandic test for citizenship (A2)", examSlug: "rikisborgaraprof", practiceLine: true,
+  kind: "Icelandic test for citizenship (A1–A2)", examSlug: "rikisborgaraprof", practiceLine: true,
   // the real test's order; practice timing (directional, not the real test's minutes)
   sections: [L(20), R(25), W(30), S(10)],
 });

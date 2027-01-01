@@ -40,7 +40,7 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
         <h1 className="mt-2 text-3xl font-semibold text-almi-ink">{form.name}</h1>
         {citizenship ? (
           <p className="mt-3 text-sm text-almi-text">
-            A practice test in the style of the Icelandic test for citizenship (Íslenskupróf vegna ríkisborgararéttar, A2), in
+            A practice test in the style of the Icelandic test for citizenship (Íslenskupróf vegna ríkisborgararéttar, A1–A2), in
             its order: Hlustun, Lestur, Ritun, Tal. {qCount} questions with three options plus 2 writing and 4 speaking tasks,
             {" "}{total}{" "}minutes of practice timing (not the real test&rsquo;s minutes). A visible countdown per part; at zero the
             part moves on. At the end: your result per part with the right answers and explanations, AI feedback on your

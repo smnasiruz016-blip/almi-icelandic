@@ -16,7 +16,7 @@ const FEATURES = [
   "Honest AI feedback on writing and speaking (speaking answers are typed and graded as text)",
   "Timed mocks with a countdown: two Ríkisborgarapróf-style practice tests in exam order and a short timed mock for each other exam",
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
-  "All three tracks — Ríkisborgarapróf (citizenship, A2), the University of Iceland entrance exam, and CEFR levels A1–C1",
+  "All three tracks — Ríkisborgarapróf (citizenship, A1–A2), the University of Iceland entrance exam, and CEFR levels A1–C1",
   "100% original material — never copied from official exam papers",
   ...(COURSE_IN ? [COURSE_LINE, TALK_LINE] : []),
   "Cancel anytime from your account",

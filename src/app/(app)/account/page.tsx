@@ -143,7 +143,7 @@ export default async function AccountPage({
       <section className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 shadow-sm">
         <h2 className="text-lg font-semibold text-almi-ink">Which exam are you preparing for?</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
-          Pick the Ríkisborgarapróf (citizenship, A2), the University of Iceland entrance exam, or a
+          Pick the Ríkisborgarapróf (citizenship, A1–A2), the University of Iceland entrance exam, or a
           general CEFR level (A1–C1). This sets the default for your practice. You can
           change it any time.
         </p>

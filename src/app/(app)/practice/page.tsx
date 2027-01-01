@@ -1,5 +1,5 @@
 // Practice hub — "Choose a Test". Three tracks: Citizenship (Ríkisborgarapróf,
-// A2), University (University of Iceland entrance exam) and General Icelandic
+// A1–A2), University (University of Iceland entrance exam) and General Icelandic
 // (CEFR A1–C1). Each card routes to /practice/<slug>. Reading + Listening are
 // free to taste; Writing, Speaking and the timed mock are Pro. Every readout is a
 // practice estimate — never an official University of Iceland or Ministry of
@@ -55,9 +55,9 @@ export default async function PracticePage() {
       </header>
 
       <section>
-        <h2 className="text-lg font-semibold text-almi-ink">Citizenship — Ríkisborgarapróf (A2)</h2>
+        <h2 className="text-lg font-semibold text-almi-ink">Citizenship — Ríkisborgarapróf (A1–A2)</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
-          The Icelandic language test for citizenship: A2 across Reading, Listening, Writing and
+          The Icelandic language test for citizenship: A1–A2 across Reading, Listening, Writing and
           Speaking. Overseen by the Ministry of Justice and run by the University of Iceland
           (Háskóli Íslands). Passing is the language
           requirement — confirm the current residency requirement with Útlendingastofnun.

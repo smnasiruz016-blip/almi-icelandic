@@ -47,15 +47,15 @@ export const SKILL_LABELS: Record<IcelandicSkill, { is: string; en: string }> = 
   SPEAKING: { is: "Tal", en: "Speaking" },
 };
 
-// Track A — Ríkisborgarapróf: the Icelandic language test for citizenship. A2
+// Track A — Ríkisborgarapróf: the Icelandic language test for citizenship. A1–A2 (island.is, 31 December 2026)
 // across all four skills. Overseen by the Ministry of Justice, delivered by the
 // Directorate of Education and School Services (Miðstöð menntunar og
 // skólaþjónustu). Passing it is the language requirement for Icelandic
 // citizenship — but confirm the current residency rule with Útlendingastofnun.
 export const CITIZENSHIP_EXAMS: ExamMeta[] = [
   {
-    exam: "RIKISBORGARAPROF_A2", track: "CITIZENSHIP", slug: "rikisborgaraprof", name: "Ríkisborgarapróf", cefr: "A2", goalCefr: "A2",
-    blurb: "The Icelandic language test for citizenship — A2 across Reading, Listening, Writing and Speaking.",
+    exam: "RIKISBORGARAPROF_A2", track: "CITIZENSHIP", slug: "rikisborgaraprof", name: "Ríkisborgarapróf", cefr: "A1–A2", goalCefr: "A2",
+    blurb: "The Icelandic language test for citizenship — A1–A2 across Reading, Listening, Writing and Speaking.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], lead: true, mockMinutes: 120,
   },
 ];
