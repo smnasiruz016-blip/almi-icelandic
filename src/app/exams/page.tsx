@@ -6,6 +6,7 @@ import {
   CEFR_EXAMS,
   type ExamMeta,
 } from "@/lib/is/registry";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   title: {
@@ -53,6 +54,9 @@ export default function IcelandicExamsHub() {
           CEFR ladder. Each tests Reading, Listening, Writing and Speaking. Pick a level for an honest
           readiness estimate — never a fabricated official result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
 
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-almi-ink">Citizenship — Ríkisborgarapróf</h2>

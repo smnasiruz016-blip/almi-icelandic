@@ -37,7 +37,7 @@ const FAQ = [
   },
   {
     q: "How does AlmiIcelandic help?",
-    a: "AlmiIcelandic is honest practice, not the official exam. You practise the four language skills (Reading, Listening, Writing, Speaking) at A2 and get a per-skill readiness band (Clear or Borderline) against the real task criteria — an estimate to guide your prep, never an official University of Iceland or Ministry of Justice result.",
+    a: "AlmiIcelandic is honest practice, not the official exam. You practise the four language skills (Reading, Listening, Writing, Speaking) at A1–A2 and get a per-skill readiness band (Clear or Borderline) against the real task criteria — an estimate to guide your prep, never an official University of Iceland or Ministry of Justice result.",
   },
 ] as const;
 
@@ -95,7 +95,7 @@ export default function Page() {
           </p>
           <p className="text-xs text-almi-text-muted">
             Who runs the test:{" "}
-            <a href="https://stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-11-16-samid-vid-haskola-islands-um-islenskuprof-vegna-umsokna-um-rikisborgararett/" target="_blank" rel="noopener noreferrer" className="text-almi-coral-text underline">Ministry of Justice, 16 November 2026</a>{" "}and{" "}
+            <a href="https://stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-11-16-samid-vid-haskola-islands-um-islenskuprof-vegna-umsokna-um-rikisborgararett/" target="_blank" rel="noopener noreferrer" className="text-almi-coral-text underline">Ministry of Justice, 17 November 2026</a>{" "}and{" "}
             <a href="https://island.is/s/midstod-menntunar-og-skolathjonustu/islenskuprof-vegna-rikisborgararettar" target="_blank" rel="noopener noreferrer" className="text-almi-coral-text underline">island.is, the test page</a>
             . Checked on 25 December 2026.
           </p>
@@ -124,7 +124,7 @@ export default function Page() {
         </section>
 
         <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 text-center shadow-sm">
-          <p className="text-base font-semibold text-almi-ink">Practise the four skills at A2 — honestly.</p>
+          <p className="text-base font-semibold text-almi-ink">Practise the four skills at A1–A2, honestly.</p>
           <Link
             href="/signup"
             className="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"

@@ -3,8 +3,10 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { MOCK_FORMS, mockItemsOf } from "@/lib/is/mocks";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/mock" },
   title: "Ríkisborgarapróf-style practice tests and timed Icelandic mocks",
   description:
     "Two practice tests in the style of the Icelandic test for citizenship (A1–A2): Hlustun, Lestur, Ritun and Tal, timed, with model answers. Plus short timed mocks for the University of Iceland entrance exam and CEFR A1–C1. Original AlmiIcelandic material.",
@@ -22,6 +24,9 @@ export default function MockListPage() {
           material is original AlmiIcelandic content. The mocks are part of the $15/month plan; they are practice tests in the
           style of the real ones, not real results.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         <div className="mt-8 space-y-4">
           {MOCK_FORMS.map((f) => {
             const its = mockItemsOf(f);
