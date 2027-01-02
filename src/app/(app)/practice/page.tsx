@@ -13,6 +13,7 @@ import {
   CEFR_EXAMS,
   type ExamMeta,
 } from "@/lib/is/registry";
+import { CourseLink } from "@/components/CourseLink";
 
 function ExamCard({ exam }: { exam: ExamMeta }) {
   return (
@@ -52,6 +53,10 @@ export default async function PracticePage() {
           with honest AI-style feedback against the level&apos;s criteria (speaking answers are typed and graded as text). Every readout is a practice
           estimate — never an official University of Iceland or Ministry of Justice result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
+        <p className="mt-3 text-sm"><Link href="/exams" className="inline-flex min-h-[44px] items-center font-semibold text-almi-ink underline">About each exam</Link></p>
       </header>
 
       <section>

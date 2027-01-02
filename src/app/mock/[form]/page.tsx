@@ -18,7 +18,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ form: string }> }): Promise<Metadata> {
   const f = mockFormBySlug((await params).form);
-  return f ? { title: `${f.name} · ${f.kind}` } : {};
+  return f ? { title: `${f.name} · ${f.kind}`, description: `${f.name} · ${f.kind}: a timed practice test with original AlmiIcelandic tasks. Practice only, never a result of the real exam.`, alternates: { canonical: `/mock/${f.slug}` } } : {};
 }
 
 export default async function MockFormPage({ params }: { params: Promise<{ form: string }> }) {

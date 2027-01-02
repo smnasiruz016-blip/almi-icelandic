@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CITIZENSHIP_EXAMS, UNIVERSITY_EXAMS, CEFR_EXAMS } from "@/lib/is/registry";
 import { COURSE_ABOUT, COURSE_IN, COURSE_LINE, COURSE_TITLE, ONLY_A1 } from "@/lib/teach/inside";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
+import { CourseLink } from "@/components/CourseLink";
 
 // Re-render hourly so newly approved testimonials appear without a redeploy.
 // HOLDING 2026-08-09 — was `3600`. Recurring regeneration is off under holding; content that used to
@@ -10,11 +11,12 @@ import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 export const revalidate = false;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: {
     absolute: "Icelandic Citizenship Test & CEFR Practice | AlmiIcelandic",
   },
   description:
-    "Practise the real Ríkisborgarapróf (A1–A2) citizenship exam and University of Iceland entrance formats — honest AI readiness bands, never a fake score.",
+    "Practise for the Ríkisborgarapróf (A1–A2) citizenship test and the University of Iceland entrance exams — honest AI readiness bands, never a fake score.",
   openGraph: {
     title: "AlmiIcelandic — honest Icelandic exam practice",
     description:
@@ -138,6 +140,9 @@ export default function Home() {
     <div className="flex flex-1 flex-col bg-almi-bg text-almi-text">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <div className="mx-auto max-w-6xl px-6 pt-4">
+        <CourseLink />
+      </div>
       {/* Hero */}
       <section className="relative isolate overflow-hidden bg-gradient-to-br from-almi-bg via-almi-bg to-almi-bg-peach px-6 pt-16 pb-20 sm:pt-20">
         <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 z-0 h-96 w-96 rounded-full bg-almi-accent/20 blur-3xl" />

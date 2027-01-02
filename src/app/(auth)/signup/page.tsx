@@ -1,9 +1,16 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { createHash, randomBytes } from "crypto";
 import { prisma } from "@/lib/prisma";
 import { createSession, getCurrentUser, hashPassword } from "@/lib/auth";
 import { sendEmailVerification } from "@/lib/email";
+
+export const metadata: Metadata = {
+  title: "Create your account",
+  description: "Create your AlmiIcelandic account: free for 48 hours, no card. Then $15/month, only if you choose to continue.",
+  alternates: { canonical: "/signup" },
+};
 
 const VERIFY_TTL_MS = 24 * 60 * 60 * 1000;
 
